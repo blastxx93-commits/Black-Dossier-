@@ -132,3 +132,4 @@ Começar só depois de entregar o es20.
 - (removido pelo dono: Por qué España tenía coches… — repetia o es11)
 - es23: Los autos SOVIÉTICOS de Latinoamérica (Cuba: Lada, Moskvitch, Polski Fiat; outros países)
 - es24: El auto MÁS vendido de tu país, década por década (España, México, Argentina, Colombia, Chile)
+- es26: El DeLorean: el auto de Volver al Futuro que fue un FRACASO (aprovado o tema em 29/11)
