@@ -398,11 +398,114 @@ html, body {{ margin: 0; background: #000; }}
 """
 
 
+# ---------------------------------------------------------------- NOIR cards (owner 29/11/2026: "cards mais minimalistas, na cor preta")
+# Same timing contract as the race cards, but: solid black panels, white/grey text, plain fades, no whip/blur/shake/red bars.
+class NoirComp(Comp):
+    def shake(self, t):
+        pass
+
+    def flash(self, t, dr):
+        pass
+
+    def rank(self, s, t, d, k):
+        i = self.id("rk")
+        src = self.asset(s["photo"])
+        cred = esc(s.get("credit", ""))
+        self.els.append(f"""<div class="clip" id="{i}" style="opacity:0">
+  <div class="ph" id="{i}p" style="background-image:url({src})"></div>
+  <div class="npanel" id="{i}b" style="left:110px;bottom:120px">
+    <div class="nnum">N.º {int(s["num"])}</div>
+    <div class="nname">{esc(s["name"])}</div>
+    <div class="nline"></div>
+    <div class="ntag">{esc(s.get("tag", ""))}</div>
+    <div class="nsub">{esc(s.get("sub", ""))}</div>
+  </div>{f'<div class="credit">{cred}</div>' if cred else ""}</div>""")
+        self.at(f"""tl.fromTo("#{i}",{{opacity:0}},{{opacity:1,duration:.6,ease:"power1.inOut"}},{t:.3f});
+tl.fromTo("#{i}p",{{scale:1.12}},{{scale:1.02,duration:{d + .6:.3f},ease:"none"}},{t:.3f});
+tl.fromTo("#{i}b",{{opacity:0,y:20}},{{opacity:1,y:0,duration:.6,ease:"power2.out"}},{t + .4:.3f});
+tl.to("#{i}",{{opacity:0,duration:.5,ease:"power1.inOut"}},{t + d:.3f});""")
+
+    def stat(self, s, t, d, k):
+        self._under(s, t, d, k)
+        ov = min(d, 3.6)
+        i = self.id("st")
+        fs = 150 if len(s["value"]) <= 8 else (110 if len(s["value"]) <= 14 else 80)
+        self.els.append(f"""<div class="clip" id="{i}" style="opacity:0"><div class="nbox" id="{i}b">
+  <div class="nval" style="font-size:{fs}px">{esc(s["value"])}</div>
+  <div class="nline c"></div>
+  <div class="nlab">{esc(s["label"])}</div>
+  {f'<div class="nsrc">Fuente: {esc(s.get("source"))}</div>' if s.get("source") else ""}</div></div>""")
+        self.at(f"""tl.fromTo("#{i}",{{opacity:0}},{{opacity:1,duration:.5,ease:"power1.inOut"}},{t:.3f});
+tl.fromTo("#{i}b",{{y:16}},{{y:0,duration:.6,ease:"power2.out"}},{t:.3f});
+tl.to("#{i}",{{opacity:0,duration:.5,ease:"power1.inOut"}},{t + ov - .5:.3f});""")
+
+    def statement(self, s, t, d, k):
+        self._under(s, t, d, k)
+        ov = min(d, 3.4)
+        i = self.id("sm")
+        fs = 92 if len(s["text"]) < 28 else (74 if len(s["text"]) < 46 else 58)
+        self.els.append(f'<div class="clip" id="{i}" style="opacity:0"><div class="nbox" id="{i}b"><div class="nstate" style="font-size:{fs}px">{esc(s["text"])}</div></div></div>')
+        self.at(f"""tl.fromTo("#{i}",{{opacity:0}},{{opacity:1,duration:.5,ease:"power1.inOut"}},{t:.3f});
+tl.to("#{i}",{{opacity:0,duration:.5,ease:"power1.inOut"}},{t + ov - .5:.3f});""")
+
+    def title(self, s, t, d, k):
+        if not s.get("bg"):
+            self._under(s, t, d, k)
+        i = self.id("tt")
+        bg = self.asset(s["bg"]) if s.get("bg") else ""
+        self.els.append(f"""<div class="clip" id="{i}" style="opacity:0;background:#000">
+  {f'<div class="ph" id="{i}p" style="background-image:url({bg});opacity:.35"></div>' if bg else ''}
+  <div class="ntitle" id="{i}x">{esc(s["title"])}</div>
+  <div class="nline c" style="position:absolute;left:810px;top:610px"></div>
+  <div class="nsubt" id="{i}s">{esc(s.get("subtitle", ""))}</div>
+  <div class="ntagc" id="{i}g">{esc(s.get("tag", ""))}</div></div>""")
+        self.at(f"""tl.fromTo("#{i}",{{opacity:0}},{{opacity:1,duration:.6,ease:"power1.inOut"}},{t:.3f});
+{f'tl.fromTo("#{i}p",{{scale:1.1}},{{scale:1.02,duration:{d:.3f},ease:"none"}},{t:.3f});' if bg else ''}
+tl.fromTo(["#{i}x","#{i}s","#{i}g"],{{opacity:0,y:14}},{{opacity:1,y:0,duration:.7,stagger:.2,ease:"power2.out"}},{t + .3:.3f});
+tl.to("#{i}",{{opacity:0,duration:.5,ease:"power1.inOut"}},{t + d - .5:.3f});""")
+
+    def cta(self, s, t, d, k):
+        self._under(s, t, d, k)
+        ov = min(d, 3.4)
+        i = self.id("ct")
+        self.els.append(f"""<div class="clip" id="{i}" style="opacity:0"><div class="nbox" id="{i}b">
+  <div class="nval" style="font-size:96px">{esc(s["text"])}</div><div class="nline c"></div>
+  <div class="nlab">{esc(s.get("sub", ""))}</div></div></div>""")
+        self.at(f"""tl.fromTo("#{i}",{{opacity:0}},{{opacity:1,duration:.5,ease:"power1.inOut"}},{t:.3f});
+tl.to("#{i}",{{opacity:0,duration:.5,ease:"power1.inOut"}},{t + ov - .5:.3f});""")
+        if s.get("tv"):
+            self.tvqr(t + float(s.get("tv_at", 3.0)), float(s.get("tv_dur", 8)), s.get("remote", False))
+
+
+NOIR_CSS = """
+#stripe, .hud, #speed {{ display: none !important; }}
+.chip {{ background: rgba(0,0,0,.82) !important; transform: none !important; font-family: InterB !important; font-size: 34px !important; letter-spacing: 2px; text-transform: none !important; }}
+.npanel {{ position: absolute; background: rgba(0,0,0,.86); padding: 34px 46px 34px 40px; min-width: 560px; }}
+.nnum {{ font-family: InterB; color: rgba(255,255,255,.6); font-size: 30px; letter-spacing: 6px; }}
+.nname {{ font-family: InterB; color: #fff; font-size: 76px; line-height: 1.05; margin-top: 8px; }}
+.nline {{ width: 90px; height: 3px; background: #fff; margin: 22px 0 18px; }}
+.nline.c {{ margin: 24px auto 20px; }}
+.ntag {{ font-family: InterB; color: #fff; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; }}
+.nsub {{ font-family: InterB; color: rgba(255,255,255,.65); font-size: 26px; margin-top: 6px; }}
+.nbox {{ position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); background: rgba(0,0,0,.88); padding: 52px 80px; text-align: center; max-width: 1500px; }}
+.nval {{ font-family: InterB; color: #fff; line-height: 1.05; }}
+.nlab {{ font-family: InterB; color: rgba(255,255,255,.8); font-size: 34px; }}
+.nsrc {{ font-family: InterB; color: rgba(255,255,255,.45); font-size: 20px; letter-spacing: 3px; margin-top: 18px; text-transform: uppercase; }}
+.nstate {{ font-family: InterB; color: #fff; line-height: 1.15; }}
+.ntitle {{ position: absolute; left: 0; width: {W}px; top: 430px; text-align: center; font-family: InterB; color: #fff; font-size: 120px; }}
+.nsubt {{ position: absolute; left: 0; width: {W}px; top: 650px; text-align: center; font-family: InterB; color: rgba(255,255,255,.85); font-size: 40px; }}
+.ntagc {{ position: absolute; left: 0; width: {W}px; top: 720px; text-align: center; font-family: InterB; color: rgba(255,255,255,.5); font-size: 26px; letter-spacing: 6px; text-transform: uppercase; }}
+.tvbox {{ border-left: 0 !important; background: rgba(0,0,0,.88) !important; }}
+.scan {{ background: #fff !important; }}
+""".format(W=W)
+
+
 def build(wd, ep, proj, t_from=0.0, t_to=None):
     os.makedirs(os.path.join(proj, "assets"), exist_ok=True)
     for f in ("Anton-Regular.ttf", "Inter-Bold.otf"):
         shutil.copy(os.path.join(HERE, "fonts", f), os.path.join(proj, "assets", f))
-    c = Comp(proj, wd, credits_map(wd))
+    noir = ep.get("cards") == "noir"
+    c = (NoirComp if noir else Comp)(proj, wd, credits_map(wd))
     c.hud = []
     flat = [sh for ch in ep["chapters"] for sh in ch["shots"]]
     pics = [(n, sh.get("src") if sh["type"] == "image" else sh.get("photo") if sh["type"] == "rank" else None) for n, sh in enumerate(flat)]
@@ -421,7 +524,7 @@ def build(wd, ep, proj, t_from=0.0, t_to=None):
             t += d; k += 1
     total = (t_to if t_to is not None else t) - t_from
     shutil.copy(gsap_path(), os.path.join(proj, "assets", "gsap.min.js"))
-    page = f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
+    page = f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}{NOIR_CSS if noir else ""}</style></head><body>
 <div id="root" data-composition-id="root" data-width="{W}" data-height="{H}" data-fps="{FPS}" data-duration="{total:.3f}">
 <div id="stage">{''.join(c.els)}<div id="vig"></div><div id="speed"></div></div>
 <div id="stripe"></div><div id="flash"></div></div>
