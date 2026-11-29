@@ -1,0 +1,99 @@
+[     0s] es25-impala: 14 planos, limite 35.0 min
+[     0s] m_imp58: '1958 Chevrolet Impala'
+[     0s]     commons: 11 candidatos em 0.4s
+[     1s]     openverse: 8 candidatos em 0.5s
+[    13s]     loc: 2 candidatos em 12.4s
+[    45s]     falhou download (loc) em 30.1s
+[    76s]     falhou download (loc) em 30.0s
+[    83s]   -> 14 imagens
+[    83s] m_imp59: '1959 Chevrolet Impala'
+[    83s]     commons: 12 candidatos em 0.5s
+[    84s]     openverse: 11 candidatos em 0.3s
+[   108s]   ! www.loc.gov: 429 rate limit
+[   108s]     loc: 0 candidatos em 24.0s
+[   117s]   -> 14 imagens
+[   117s] m_imp6064: '1962 Chevrolet Impala'
+[   117s]     commons: 11 candidatos em 0.2s
+[   117s]     openverse: 11 candidatos em 0.2s
+[   141s]   ! www.loc.gov: 429 rate limit
+[   141s]     loc: 0 candidatos em 24.0s
+[   150s]   -> 14 imagens
+[   150s] m_impss: 'Chevrolet Impala SS 409'
+[   151s]     commons: 12 candidatos em 0.5s
+[   151s]     openverse: 10 candidatos em 0.3s
+[   175s]   ! www.loc.gov: 429 rate limit
+[   175s]   ! www.loc.gov desligado nesta execucao (3 falhas seguidas)
+[   175s]     loc: 0 candidatos em 24.0s
+[   185s]   -> 14 imagens
+[   185s] m_imp65: '1965 Chevrolet Impala'
+[   186s]     commons: 12 candidatos em 0.6s
+[   186s]     openverse: 9 candidatos em 0.2s
+[   186s]     loc: 0 candidatos em 0.0s
+[   195s]   -> 14 imagens
+[   195s] m_imp64: '1964 Chevrolet Impala'
+[   195s]     commons: 12 candidatos em 0.6s
+[   196s]     openverse: 6 candidatos em 0.2s
+[   196s]     loc: 0 candidatos em 0.0s
+[   204s]   -> 14 imagens
+[   204s] m_lights: 'Chevrolet Impala tail lights'
+[   205s]     commons: 12 candidatos em 0.6s
+[   205s]     openverse: 12 candidatos em 0.3s
+[   205s]     loc: 0 candidatos em 0.0s
+[   212s]   -> 10 imagens
+[   212s] m_dash: 'Chevrolet Impala interior 1960s'
+[   212s]     commons: 0 candidatos em 0.4s
+[   213s]     openverse: 6 candidatos em 0.2s
+[   213s]     loc: 0 candidatos em 0.0s
+[   228s]     commons: 1 candidatos em 0.3s
+[   228s]     openverse: 1 candidatos em 0.1s
+[   228s]     loc: 0 candidatos em 0.0s
+[   258s]     falhou download (commons) em 30.0s
+[   259s]     commons: 0 candidatos em 0.4s
+[   259s]     openverse: 1 candidatos em 0.1s
+[   259s]     loc: 0 candidatos em 0.0s
+[   260s]   -> 8 imagens
+[   260s] m_lowrider: 'lowrider Impala'
+[   260s]     commons: 12 candidatos em 0.5s
+[   260s]     openverse: 11 candidatos em 0.2s
+[   260s]     loc: 0 candidatos em 0.0s
+[   299s]     falhou download (commons) em 30.0s
+[   299s]   -> 14 imagens
+[   299s] m_lowrider2: 'lowrider car'
+[   300s]     commons: 12 candidatos em 0.2s
+[   300s]     openverse: 12 candidatos em 0.2s
+[   300s]     loc: 0 candidatos em 0.0s
+[   309s]   -> 14 imagens
+[   309s] m_hydra: 'lowrider hydraulic pumps'
+[   309s]     commons: 0 candidatos em 0.5s
+[   309s]     openverse: 0 candidatos em 0.1s
+[   309s]     loc: 0 candidatos em 0.0s
+[   310s]     commons: 0 candidatos em 0.4s
+[   310s]     openverse: 0 candidatos em 0.1s
+[   310s]     loc: 0 candidatos em 0.0s
+[   310s]     commons: 12 candidatos em 0.3s
+[   311s]     openverse: 12 candidatos em 0.3s
+[   311s]     loc: 0 candidatos em 0.0s
+[   344s]     falhou download (commons) em 30.0s
+[   376s]     falhou download (commons) em 30.0s
+[   377s]   -> 10 imagens
+[   377s] m_whittier: 'Whittier Boulevard East Los Angeles'
+[   377s]     commons: 11 candidatos em 0.3s
+[   377s]     openverse: 11 candidatos em 0.2s
+[   377s]     loc: 0 candidatos em 0.0s
+[   382s]   -> 8 imagens
+[   382s] m_galaxie: 'Ford Galaxie 1965'
+[   383s]     commons: 11 candidatos em 0.5s
+[   383s]     openverse: 4 candidatos em 0.4s
+[   383s]     loc: 0 candidatos em 0.0s
+[   384s]     falhou download (openverse) em 0.0s
+[   389s]   -> 8 imagens
+[   389s] m_imp77: '1977 Chevrolet Impala'
+[   389s]     commons: 11 candidatos em 0.5s
+[   389s]     openverse: 12 candidatos em 0.2s
+[   389s]     loc: 0 candidatos em 0.0s
+[   391s]     falhou download (commons) em 0.0s
+[   393s]     falhou download (commons) em 0.0s
+[   393s]     falhou download (openverse) em 0.0s
+[   393s]     falhou download (commons) em 0.0s
+[   396s]   -> 10 imagens
+[   400s] fim: 166 imagens
