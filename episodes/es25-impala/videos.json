@@ -1,0 +1,45 @@
+{
+ "defaults": {
+  "n": 4,
+  "clip": 8,
+  "per_film": 2,
+  "sources": [
+   "commons",
+   "archive",
+   "pexels",
+   "pixabay"
+  ]
+ },
+ "shots": [
+  {
+   "id": "c_impala",
+   "query": "Chevrolet Impala",
+   "alt": [
+    "1960s Chevrolet",
+    "Chevrolet commercial 1960s",
+    "1964 Impala driving"
+   ],
+   "n": 5
+  },
+  {
+   "id": "c_lowrider",
+   "query": "lowrider",
+   "alt": [
+    "lowrider hopping",
+    "lowrider car show",
+    "lowrider cruise"
+   ],
+   "n": 5
+  },
+  {
+   "id": "c_60sroad",
+   "query": "1960s American cars highway",
+   "alt": [
+    "1950s traffic America",
+    "1960s car dealership",
+    "American freeway 1960s"
+   ],
+   "n": 5
+  }
+ ]
+}

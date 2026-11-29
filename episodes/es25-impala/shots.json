@@ -1,0 +1,142 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_imp58",
+   "query": "1958 Chevrolet Impala",
+   "alt": [
+    "Chevrolet Bel Air Impala 1958",
+    "1958 Impala convertible"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_imp59",
+   "query": "1959 Chevrolet Impala",
+   "alt": [
+    "1959 Impala batwing",
+    "1959 Chevrolet Impala convertible"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_imp6064",
+   "query": "1962 Chevrolet Impala",
+   "alt": [
+    "1961 Chevrolet Impala",
+    "1963 Chevrolet Impala",
+    "1960 Chevrolet Impala"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_impss",
+   "query": "Chevrolet Impala SS 409",
+   "alt": [
+    "1962 Impala SS",
+    "1964 Impala SS",
+    "Impala Super Sport"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_imp65",
+   "query": "1965 Chevrolet Impala",
+   "alt": [
+    "1966 Chevrolet Impala",
+    "1967 Chevrolet Impala",
+    "1965 Impala SS"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_imp64",
+   "query": "1964 Chevrolet Impala",
+   "alt": [
+    "1964 Impala convertible",
+    "Impala 64"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_lights",
+   "query": "Chevrolet Impala tail lights",
+   "alt": [
+    "Impala triple tail lights",
+    "1964 Impala rear"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_dash",
+   "query": "Chevrolet Impala interior 1960s",
+   "alt": [
+    "1964 Impala dashboard",
+    "Impala bench seat"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_lowrider",
+   "query": "lowrider Impala",
+   "alt": [
+    "lowrider car show",
+    "lowrider Chevrolet",
+    "lowrider hydraulics"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_lowrider2",
+   "query": "lowrider car",
+   "alt": [
+    "lowrider Los Angeles",
+    "lowrider cruise",
+    "lowrider paint"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_hydra",
+   "query": "lowrider hydraulic pumps",
+   "alt": [
+    "lowrider hydraulics trunk",
+    "lowrider hopping"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_whittier",
+   "query": "Whittier Boulevard East Los Angeles",
+   "alt": [
+    "East Los Angeles 1970s",
+    "East LA"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_galaxie",
+   "query": "Ford Galaxie 1965",
+   "alt": [
+    "Ford Galaxie 500"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_imp77",
+   "query": "1977 Chevrolet Impala",
+   "alt": [
+    "1980 Chevrolet Impala",
+    "1985 Chevrolet Impala"
+   ],
+   "n": 10
+  }
+ ]
+}
