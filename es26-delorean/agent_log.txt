@@ -1,0 +1,81 @@
+[     0s] es26-delorean: 10 planos, limite 35.0 min
+[     0s] m_dmc: 'DeLorean DMC-12'
+[     1s]     commons: 12 candidatos em 0.6s
+[     2s]     openverse: 12 candidatos em 1.3s
+[    36s]   ! www.loc.gov: HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=15)
+[    36s]     loc: 0 candidatos em 34.1s
+[    47s]   -> 14 imagens
+[    47s] m_dmcdoors: 'DeLorean gullwing doors open'
+[    47s]     commons: 0 candidatos em 0.4s
+[    47s]     openverse: 1 candidatos em 0.5s
+[    52s]     loc: 0 candidatos em 5.0s
+[    54s]     commons: 3 candidatos em 0.4s
+[    54s]     openverse: 3 candidatos em 0.6s
+[    78s]   ! www.loc.gov: 429 rate limit
+[    78s]     loc: 0 candidatos em 24.0s
+[    83s]     commons: 11 candidatos em 0.6s
+[    84s]     openverse: 9 candidatos em 0.6s
+[   108s]   ! www.loc.gov: 429 rate limit
+[   108s]     loc: 0 candidatos em 24.0s
+[   110s]   -> 10 imagens
+[   110s] m_dmcint: 'DeLorean interior'
+[   110s]     commons: 12 candidatos em 0.8s
+[   111s]     openverse: 11 candidatos em 0.6s
+[   135s]   ! www.loc.gov: 429 rate limit
+[   135s]   ! www.loc.gov desligado nesta execucao (3 falhas seguidas)
+[   135s]     loc: 0 candidatos em 24.0s
+[   141s]   -> 8 imagens
+[   141s] m_dmcengine: 'DeLorean engine PRV V6'
+[   141s]     commons: 0 candidatos em 0.3s
+[   142s]     openverse: 0 candidatos em 0.5s
+[   142s]     loc: 0 candidatos em 0.0s
+[   142s]     commons: 11 candidatos em 0.6s
+[   143s]     openverse: 12 candidatos em 0.5s
+[   143s]     loc: 0 candidatos em 0.0s
+[   148s]   -> 8 imagens
+[   148s] m_jzd: 'John DeLorean'
+[   149s]     commons: 8 candidatos em 0.4s
+[   149s]     openverse: 7 candidatos em 0.6s
+[   149s]     loc: 0 candidatos em 0.0s
+[   153s]   -> 6 imagens
+[   153s] m_gto: '1964 Pontiac GTO'
+[   154s]     commons: 12 candidatos em 0.4s
+[   154s]     openverse: 12 candidatos em 0.6s
+[   154s]     loc: 0 candidatos em 0.0s
+[   204s]     falhou download (commons) em 30.1s
+[   234s]     falhou download (openverse) em 30.1s
+[   265s]     falhou download (openverse) em 30.1s
+[   265s]   -> 14 imagens
+[   265s] m_firebird: '1967 Pontiac Firebird'
+[   266s]     commons: 12 candidatos em 0.5s
+[   266s]     openverse: 10 candidatos em 0.5s
+[   266s]     loc: 0 candidatos em 0.0s
+[   296s]     falhou download (commons) em 30.1s
+[   300s]     falhou download (commons) em 0.0s
+[   303s]     falhou download (openverse) em 0.0s
+[   304s]   -> 10 imagens
+[   304s] m_dunmurry: 'Dunmurry DeLorean factory'
+[   305s]     commons: 2 candidatos em 0.4s
+[   305s]     openverse: 2 candidatos em 0.7s
+[   305s]     loc: 0 candidatos em 0.0s
+[   306s]     falhou download (openverse) em 0.0s
+[   307s]     falhou download (openverse) em 0.0s
+[   307s]     commons: 2 candidatos em 0.4s
+[   308s]     openverse: 12 candidatos em 0.4s
+[   308s]     loc: 0 candidatos em 0.0s
+[   312s]   -> 8 imagens
+[   312s] m_bttf: 'Back to the Future DeLorean time machine'
+[   313s]     commons: 11 candidatos em 0.5s
+[   313s]     openverse: 11 candidatos em 0.5s
+[   313s]     loc: 0 candidatos em 0.0s
+[   315s]     falhou download (openverse) em 0.0s
+[   316s]     falhou download (openverse) em 0.0s
+[   317s]     falhou download (openverse) em 0.0s
+[   322s]     falhou download (commons) em 0.0s
+[   325s]   -> 14 imagens
+[   325s] m_dmcshow: 'DeLorean car show'
+[   325s]     commons: 11 candidatos em 0.7s
+[   326s]     openverse: 12 candidatos em 0.6s
+[   326s]     loc: 0 candidatos em 0.0s
+[   335s]   -> 10 imagens
+[   337s] fim: 102 imagens
