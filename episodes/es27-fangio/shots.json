@@ -1,0 +1,110 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_fangio",
+   "query": "Juan Manuel Fangio",
+   "alt": [
+    "Fangio 1950s",
+    "Fangio Mercedes",
+    "Fangio portrait"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_alfetta",
+   "query": "Alfa Romeo 158 Alfetta",
+   "alt": [
+    "Alfa Romeo 159 Alfetta",
+    "Alfetta Grand Prix"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_w196",
+   "query": "Mercedes-Benz W196",
+   "alt": [
+    "Mercedes W196 streamliner",
+    "Mercedes W196R"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_250f",
+   "query": "Maserati 250F",
+   "alt": [
+    "Maserati 250F 1957",
+    "Maserati 250 F"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_d50",
+   "query": "Lancia-Ferrari D50",
+   "alt": [
+    "Ferrari D50",
+    "Lancia D50"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_fangiochev",
+   "query": "Fangio Chevrolet Turismo Carretera",
+   "alt": [
+    "Chevrolet coupé 1940 Turismo Carretera",
+    "Fangio Chevrolet"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_museo",
+   "query": "Museo Fangio Balcarce",
+   "alt": [
+    "Museo Juan Manuel Fangio",
+    "Balcarce museo"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_nurb",
+   "query": "Nürburgring Nordschleife",
+   "alt": [
+    "Nurburgring 1950s",
+    "Nordschleife"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_balcarce",
+   "query": "Balcarce Buenos Aires",
+   "alt": [
+    "Balcarce Argentina"
+   ],
+   "n": 6
+  },
+  {
+   "id": "m_collins",
+   "query": "Peter Collins racing driver",
+   "alt": [
+    "Mike Hawthorn"
+   ],
+   "n": 6
+  },
+  {
+   "id": "m_f150s",
+   "query": "1950s Formula 1 race",
+   "alt": [
+    "Grand Prix 1950s",
+    "1955 Grand Prix"
+   ],
+   "n": 10
+  }
+ ]
+}

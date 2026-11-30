@@ -1,0 +1,101 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_dmc",
+   "query": "DeLorean DMC-12",
+   "alt": [
+    "DMC DeLorean",
+    "DeLorean car",
+    "DeLorean gullwing"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_dmcdoors",
+   "query": "DeLorean gullwing doors open",
+   "alt": [
+    "DeLorean doors up",
+    "DMC-12 doors"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_dmcint",
+   "query": "DeLorean interior",
+   "alt": [
+    "DMC-12 interior",
+    "DeLorean dashboard"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_dmcengine",
+   "query": "DeLorean engine PRV V6",
+   "alt": [
+    "DMC-12 engine",
+    "PRV V6 engine"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_jzd",
+   "query": "John DeLorean",
+   "alt": [
+    "John Z. DeLorean"
+   ],
+   "n": 6
+  },
+  {
+   "id": "m_gto",
+   "query": "1964 Pontiac GTO",
+   "alt": [
+    "Pontiac GTO 1965",
+    "Pontiac GTO classic"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_firebird",
+   "query": "1967 Pontiac Firebird",
+   "alt": [
+    "Pontiac Firebird 1969"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_dunmurry",
+   "query": "Dunmurry DeLorean factory",
+   "alt": [
+    "DeLorean factory Belfast",
+    "Belfast 1980s"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_bttf",
+   "query": "Back to the Future DeLorean time machine",
+   "alt": [
+    "DeLorean time machine replica",
+    "DeLorean flux capacitor"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_dmcshow",
+   "query": "DeLorean car show",
+   "alt": [
+    "DeLorean meeting",
+    "DeLorean club"
+   ],
+   "n": 10
+  }
+ ]
+}
