@@ -1,0 +1,24 @@
+{
+ "lang": "es",
+ "tagline": "Historia real del automóvil, con fuentes.",
+ "compact_credits": true,
+ "credits_file": "episodes/es26-delorean/publish/creditos_completos.txt",
+ "other_line": "Imágenes: Wikimedia Commons y Openverse. Todas las imágenes son fotografías reales.",
+ "intro": "El DeLorean DMC-12 tenía puertas de alas de gaviota, carrocería de acero inoxidable y un creador que había triunfado en General Motors. Aun así, según las fuentes, fue uno de los mayores fracasos de la industria… hasta que una película lo convirtió en leyenda.",
+ "chapters": [
+  "Un auto del futuro que fracasó",
+  "John DeLorean, el rebelde de General Motors",
+  "La fábrica de Dunmurry",
+  "Los cuatro problemas del DeLorean",
+  "El escándalo y el final de la empresa",
+  "Volver al Futuro y el legado"
+ ],
+ "sources": [
+  "Wikipedia: DeLorean DMC-12 y DeLorean Motor Company",
+  "Hagerty y Car and Driver: historia del DMC-12",
+  "BBC: la fábrica de Dunmurry y el dinero del gobierno británico",
+  "DeLorean Motor Company (Texas): historia de la marca desde 1995"
+ ],
+ "tags_line": "#delorean #volveralfuturo #autosclasicos #historia #dmc12",
+ "music": "Música: \"Investigations\" — Kevin MacLeod (incompetech.com). Licencia: Creative Commons: By Attribution 4.0 — http://creativecommons.org/licenses/by/4.0/"
+}

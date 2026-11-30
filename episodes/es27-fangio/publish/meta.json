@@ -1,0 +1,24 @@
+{
+ "lang": "es",
+ "tagline": "Historia real del automóvil, con fuentes.",
+ "compact_credits": true,
+ "credits_file": "episodes/es27-fangio/publish/creditos_completos.txt",
+ "other_line": "Imágenes: Wikimedia Commons y Openverse. Todas las imágenes son fotografías reales.",
+ "intro": "Juan Manuel Fangio fue cinco veces campeón del mundo de Fórmula 1 y, según las fuentes, el único piloto que lo logró con cuatro marcas distintas: Alfa Romeo, Maserati, Mercedes-Benz y Ferrari. Esta es su historia a través de sus autos, desde las rutas de tierra de Argentina hasta Nürburgring 1957.",
+ "chapters": [
+  "Nürburgring 1957",
+  "El Chueco de Balcarce y el Turismo Carretera",
+  "Alfa Romeo, Maserati y las Flechas de Plata",
+  "Ferrari y el Maserati 250F",
+  "La carrera más grande de su vida",
+  "Retiro, legado y el Museo Fangio"
+ ],
+ "sources": [
+  "Museo Fangio (Balcarce): biografía y autos",
+  "Formula1.com: Juan Manuel Fangio, estadísticas",
+  "Wikipedia: Juan Manuel Fangio, Mercedes-Benz W196, Maserati 250F",
+  "Motor Sport Magazine: GP de Alemania 1957 y GP de Francia 1958"
+ ],
+ "tags_line": "#fangio #formula1 #autosclasicos #argentina #historia",
+ "music": "Música: \"Inspired\" — Kevin MacLeod (incompetech.com). Licencia: Creative Commons: By Attribution 4.0 — http://creativecommons.org/licenses/by/4.0/"
+}
