@@ -1,0 +1,125 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_simca",
+   "query": "Simca 1000",
+   "alt": [
+    "Simca 1000 Barreiros",
+    "Simca 1000 GLS"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_seat127",
+   "query": "SEAT 127",
+   "alt": [
+    "Seat 127 car",
+    "Fiat 127"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_dodge1500",
+   "query": "Dodge 1500 Argentina",
+   "alt": [
+    "Volkswagen 1500 Argentina",
+    "Hillman Avenger",
+    "Chrysler Avenger"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_torino",
+   "query": "IKA Torino",
+   "alt": [
+    "Torino 380W",
+    "Torino 300 Argentina",
+    "Renault Torino"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_falcon",
+   "query": "Ford Falcon Argentina",
+   "alt": [
+    "Ford Falcon Sprint",
+    "Ford Falcon Futura Argentina",
+    "Ford Falcon 1962"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_r12",
+   "query": "Renault 12",
+   "alt": [
+    "Renault 12 break",
+    "Renault 12 TS",
+    "Dacia 1300"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_opala",
+   "query": "Chevrolet Opala",
+   "alt": [
+    "Opala SS",
+    "Chevrolet Opala Diplomata",
+    "Chevrolet Caravan Brazil"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_datsun",
+   "query": "Datsun Bluebird",
+   "alt": [
+    "Datsun 1200",
+    "Datsun 510",
+    "Nissan Tsuru"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_r4",
+   "query": "Renault 4",
+   "alt": [
+    "Renault 4L",
+    "Renault 4 GTL"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_fiat147",
+   "query": "Fiat 147",
+   "alt": [
+    "Fiat 147 Brazil",
+    "Fiat Spazio"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_brasilia",
+   "query": "Volkswagen Brasilia",
+   "alt": [
+    "VW Brasília"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_meet",
+   "query": "classic car show vintage cars",
+   "alt": [
+    "oldtimer meeting",
+    "classic car meet"
+   ],
+   "n": 10
+  }
+ ]
+}

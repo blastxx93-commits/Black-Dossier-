@@ -1,0 +1,111 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_2cv",
+   "query": "Citroën 2CV",
+   "alt": [
+    "Citroen 2CV Charleston",
+    "2CV interior"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_mehari",
+   "query": "Citroën Méhari",
+   "alt": [
+    "Citroen Mehari",
+    "Mehari beach"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_isetta",
+   "query": "Romi-Isetta",
+   "alt": [
+    "Romi Isetta Brazil",
+    "Iso Isetta",
+    "BMW Isetta door open"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_ami6",
+   "query": "Citroën Ami 6",
+   "alt": [
+    "Citroen Ami 6 Break",
+    "Ami 6 rear window"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_pacer",
+   "query": "AMC Pacer",
+   "alt": [
+    "AMC Pacer 1975",
+    "AMC Pacer wagon"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_gurgel",
+   "query": "Gurgel BR-800",
+   "alt": [
+    "Gurgel Supermini",
+    "Gurgel BR800",
+    "Gurgel X-12"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_multipla",
+   "query": "Fiat Multipla 1998",
+   "alt": [
+    "Fiat Multipla front",
+    "Fiat Multipla first generation"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_multipla600",
+   "query": "Fiat 600 Multipla",
+   "alt": [
+    "Fiat 600 Multipla taxi",
+    "Seat 600 Multipla"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_r4f",
+   "query": "Renault 4 F4 van",
+   "alt": [
+    "Renault 4 Fourgonnette",
+    "Renault 4 furgoneta"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_dyane",
+   "query": "Citroën Dyane",
+   "alt": [
+    "Citroen Dyane 6"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_brasilia",
+   "query": "Volkswagen Brasilia",
+   "alt": [
+    "VW Brasília"
+   ],
+   "n": 8
+  }
+ ]
+}
