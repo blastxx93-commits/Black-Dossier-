@@ -96,6 +96,27 @@
     "DeLorean club"
    ],
    "n": 10
+  },
+  {
+   "id": "m_dmc2",
+   "query": "DeLorean DMC-12 1981",
+   "alt": [
+    "DeLorean stainless steel car",
+    "DeLorean rear view",
+    "DeLorean car show",
+    "DeLorean 1982",
+    "DeLorean 1983"
+   ],
+   "n": 20
+  },
+  {
+   "id": "m_dmcdoors2",
+   "query": "DeLorean gull-wing doors open",
+   "alt": [
+    "DeLorean doors up",
+    "DeLorean open doors"
+   ],
+   "n": 12
   }
  ]
 }
