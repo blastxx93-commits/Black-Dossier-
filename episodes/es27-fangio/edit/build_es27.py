@@ -17,7 +17,7 @@ FALLBACK.update({"fan": ["museo", "era", "w196", "m250", "d50", "alfa", "chev"],
                  "alfa": ["fan"], "d50": ["fan"]})
 RES = ["m_fangio/3", "m_w196/7", "m_250f/2", "m_alfetta/14"]
 A.setup(sys.argv[1], os.path.join(HERE, "skip.json"), PHOTOS, CLIPS, GENERIC, FALLBACK, [], reserved=RES)
-A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 14.0, 10.0
+A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 16.0, 11.0
 A.ARCHIVE_OK = True; A.STRICT_POOLS = True; A.SPLIT_BY_SUBJECT = True
 chapters = []
 
