@@ -1,0 +1,172 @@
+[     0s] es27-fangio: 11 planos, limite 35.0 min
+[     0s] m_fangio: 'Juan Manuel Fangio'
+[     1s]     commons: 7 candidatos em 0.5s
+[     1s]     openverse: 7 candidatos em 0.7s
+[     8s]     loc: 0 candidatos em 7.1s
+[    28s]     falhou download (openverse) em 6.2s
+[    45s]     commons: 9 candidatos em 0.5s
+[    45s]     openverse: 9 candidatos em 0.5s
+[    69s]   ! www.loc.gov: 429 rate limit
+[    69s]     loc: 0 candidatos em 24.0s
+[    99s]     falhou download (commons) em 30.0s
+[   100s]   -> 14 imagens
+[   100s] m_alfetta: 'Alfa Romeo 158 Alfetta'
+[   101s]     commons: 11 candidatos em 0.7s
+[   102s]     openverse: 10 candidatos em 0.6s
+[   126s]   ! www.loc.gov: 429 rate limit
+[   126s]     loc: 0 candidatos em 24.0s
+[   157s]     falhou download (openverse) em 30.0s
+[   188s]     falhou download (openverse) em 30.0s
+[   218s]     falhou download (openverse) em 30.0s
+[   218s]     falhou download (commons) em 0.0s
+[   218s]     falhou download (openverse) em 0.0s
+[   219s]     falhou download (openverse) em 0.0s
+[   220s]     falhou download (openverse) em 0.0s
+[   221s]     falhou download (openverse) em 0.0s
+[   227s]     commons: 11 candidatos em 0.9s
+[   228s]     openverse: 11 candidatos em 0.7s
+[   252s]   ! www.loc.gov: 429 rate limit
+[   252s]   ! www.loc.gov desligado nesta execucao (3 falhas seguidas)
+[   252s]     loc: 0 candidatos em 24.0s
+[   253s]   -> 14 imagens
+[   253s] m_w196: 'Mercedes-Benz W196'
+[   253s]     commons: 11 candidatos em 0.6s
+[   254s]     openverse: 11 candidatos em 0.6s
+[   254s]     loc: 0 candidatos em 0.0s
+[   254s]     falhou download (commons) em 0.0s
+[   255s]     falhou download (openverse) em 0.0s
+[   256s]     falhou download (openverse) em 0.0s
+[   257s]     falhou download (commons) em 0.0s
+[   265s]     falhou download (commons) em 0.0s
+[   265s]     falhou download (openverse) em 0.0s
+[   265s]     falhou download (commons) em 0.0s
+[   265s]     falhou download (openverse) em 0.0s
+[   265s]     commons: 10 candidatos em 0.6s
+[   266s]     openverse: 9 candidatos em 0.5s
+[   266s]     loc: 0 candidatos em 0.0s
+[   267s]   -> 14 imagens
+[   267s] m_250f: 'Maserati 250F'
+[   267s]     commons: 12 candidatos em 0.5s
+[   268s]     openverse: 10 candidatos em 0.6s
+[   268s]     loc: 0 candidatos em 0.0s
+[   268s]     falhou download (commons) em 0.0s
+[   269s]     falhou download (openverse) em 0.0s
+[   270s]     falhou download (openverse) em 0.0s
+[   273s]     falhou download (openverse) em 0.0s
+[   274s]     falhou download (commons) em 0.0s
+[   275s]     falhou download (commons) em 0.0s
+[   278s]     falhou download (openverse) em 0.0s
+[   279s]   -> 14 imagens
+[   279s] m_d50: 'Lancia-Ferrari D50'
+[   280s]     commons: 12 candidatos em 0.5s
+[   280s]     openverse: 12 candidatos em 0.6s
+[   280s]     loc: 0 candidatos em 0.0s
+[   281s]     falhou download (openverse) em 0.0s
+[   282s]     falhou download (openverse) em 0.0s
+[   283s]     falhou download (openverse) em 0.0s
+[   284s]     falhou download (openverse) em 0.0s
+[   284s]     falhou download (openverse) em 0.0s
+[   285s]     falhou download (openverse) em 0.0s
+[   286s]     falhou download (openverse) em 0.0s
+[   287s]     falhou download (openverse) em 0.0s
+[   288s]     falhou download (openverse) em 0.0s
+[   289s]     falhou download (openverse) em 0.0s
+[   291s]     falhou download (openverse) em 0.0s
+[   292s]     falhou download (openverse) em 0.0s
+[   292s]     commons: 11 candidatos em 0.5s
+[   293s]     openverse: 10 candidatos em 0.5s
+[   293s]     loc: 0 candidatos em 0.0s
+[   295s]   -> 14 imagens
+[   295s] m_fangiochev: 'Fangio Chevrolet Turismo Carretera'
+[   295s]     commons: 3 candidatos em 0.5s
+[   295s]     openverse: 0 candidatos em 0.4s
+[   295s]     loc: 0 candidatos em 0.0s
+[   296s]     falhou download (commons) em 0.0s
+[   298s]     commons: 0 candidatos em 0.5s
+[   298s]     openverse: 0 candidatos em 0.4s
+[   298s]     loc: 0 candidatos em 0.0s
+[   299s]     commons: 10 candidatos em 0.5s
+[   299s]     openverse: 11 candidatos em 0.5s
+[   299s]     loc: 0 candidatos em 0.0s
+[   301s]     falhou download (commons) em 0.0s
+[   306s]   -> 10 imagens
+[   306s] m_museo: 'Museo Fangio Balcarce'
+[   306s]     commons: 12 candidatos em 0.4s
+[   306s]     openverse: 8 candidatos em 0.5s
+[   306s]     loc: 0 candidatos em 0.0s
+[   306s]     falhou download (commons) em 0.0s
+[   306s]     falhou download (openverse) em 0.0s
+[   308s]     falhou download (openverse) em 0.0s
+[   308s]     falhou download (openverse) em 0.0s
+[   309s]     falhou download (openverse) em 0.0s
+[   310s]     falhou download (openverse) em 0.0s
+[   311s]     falhou download (openverse) em 0.0s
+[   312s]     falhou download (openverse) em 0.0s
+[   313s]     falhou download (openverse) em 0.0s
+[   318s]     commons: 12 candidatos em 0.7s
+[   319s]     openverse: 12 candidatos em 0.6s
+[   319s]     loc: 0 candidatos em 0.0s
+[   319s]     falhou download (openverse) em 0.0s
+[   319s]     falhou download (openverse) em 0.0s
+[   319s]     falhou download (openverse) em 0.0s
+[   319s]     falhou download (openverse) em 0.0s
+[   321s]   -> 14 imagens
+[   321s] m_nurb: 'Nürburgring Nordschleife'
+[   322s]     commons: 12 candidatos em 0.4s
+[   322s]     openverse: 12 candidatos em 0.5s
+[   322s]     loc: 0 candidatos em 0.0s
+[   326s]     falhou download (openverse) em 0.0s
+[   326s]     falhou download (commons) em 0.0s
+[   326s]     falhou download (commons) em 0.0s
+[   327s]     falhou download (commons) em 0.0s
+[   330s]   -> 10 imagens
+[   330s] m_balcarce: 'Balcarce Buenos Aires'
+[   330s]     commons: 10 candidatos em 0.9s
+[   331s]     openverse: 9 candidatos em 0.6s
+[   331s]     loc: 0 candidatos em 0.0s
+[   334s]     falhou download (openverse) em 0.0s
+[   336s]   -> 6 imagens
+[   336s] m_collins: 'Peter Collins racing driver'
+[   337s]     commons: 8 candidatos em 0.7s
+[   337s]     openverse: 4 candidatos em 0.4s
+[   337s]     loc: 0 candidatos em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   339s]     falhou download (openverse) em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   339s]     falhou download (openverse) em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   339s]     falhou download (openverse) em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   339s]     falhou download (commons) em 0.0s
+[   340s]     commons: 9 candidatos em 0.5s
+[   341s]     openverse: 11 candidatos em 0.5s
+[   341s]     loc: 0 candidatos em 0.0s
+[   341s]     falhou download (commons) em 0.0s
+[   341s]     falhou download (openverse) em 0.0s
+[   342s]     falhou download (openverse) em 0.0s
+[   343s]     falhou download (openverse) em 0.0s
+[   343s]   -> 6 imagens
+[   343s] m_f150s: '1950s Formula 1 race'
+[   353s]     commons: 10 candidatos em 9.0s
+[   353s]     openverse: 6 candidatos em 0.5s
+[   353s]     loc: 0 candidatos em 0.0s
+[   353s]     falhou download (commons) em 0.0s
+[   355s]     falhou download (commons) em 0.0s
+[   355s]     falhou download (openverse) em 0.0s
+[   355s]     falhou download (openverse) em 0.0s
+[   355s]     falhou download (commons) em 0.0s
+[   355s]     falhou download (openverse) em 0.0s
+[   355s]     falhou download (commons) em 0.0s
+[   355s]     falhou download (openverse) em 0.0s
+[   355s]     falhou download (commons) em 0.0s
+[   355s]     falhou download (commons) em 0.0s
+[   356s]     commons: 4 candidatos em 0.5s
+[   357s]     openverse: 10 candidatos em 0.8s
+[   357s]     loc: 0 candidatos em 0.0s
+[   359s]     falhou download (commons) em 0.0s
+[   359s]     falhou download (openverse) em 0.0s
+[   359s]     falhou download (commons) em 0.0s
+[   360s]     falhou download (openverse) em 0.0s
+[   362s]   -> 10 imagens
+[   366s] fim: 126 imagens
