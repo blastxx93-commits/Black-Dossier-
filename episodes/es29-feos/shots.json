@@ -106,6 +106,29 @@
     "VW Brasília"
    ],
    "n": 8
+  },
+  {
+   "id": "m_gurgel2",
+   "query": "Gurgel BR 800",
+   "alt": [
+    "Gurgel Supermini",
+    "Gurgel Itaipu",
+    "Gurgel Motomachine",
+    "Gurgel carro brasileiro",
+    "Gurgel Tocantins"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_multipla2",
+   "query": "Fiat Multipla 1999",
+   "alt": [
+    "Fiat Multipla interior",
+    "Fiat Multipla 2000",
+    "Fiat Multipla JTD",
+    "Fiat Multipla Bipower"
+   ],
+   "n": 14
   }
  ]
 }
