@@ -8,14 +8,14 @@ from aus_kit import P, photo, stat, say, cta, title, ch, rank
 
 PHOTOS = {"simca": ["m_simca"], "s127": ["m_seat127"], "d1500": ["m_dodge1500"], "torino": ["m_torino"],
           "falcon": ["m_falcon"], "r12": ["m_r12"], "opala": ["m_opala"], "datsun": ["m_datsun"],
-          "r4": ["m_r4"], "f147": ["m_fiat147"], "bras": ["m_brasilia"], "meet": ["m_meet"]}
+          "r4": ["m_r4"], "f147": ["m_fiat147"], "bras": ["m_brasilia"], "meet": []}
 CLIPS = json.load(open(os.path.join(HERE, "clips.json")))
 GENERIC = CLIPS.pop("_generic", [])
 FALLBACK = {k: [] for k in PHOTOS}
 FALLBACK.update({"meet": ["r12", "falcon", "opala", "simca", "s127", "torino", "datsun", "d1500"]})
 RES = ["m_simca/3", "m_seat127/1", "m_dodge1500/9", "m_torino/2", "m_falcon/3", "m_r12/3", "m_opala/1", "m_datsun/9", "m_r4/9", "m_fiat147/3", "m_brasilia/3"]
 A.setup(sys.argv[1], os.path.join(HERE, "skip.json"), PHOTOS, CLIPS, GENERIC, FALLBACK, [], reserved=RES)
-A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 12.0, 8.0
+A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 14.0, 10.0
 A.ARCHIVE_OK = True; A.STRICT_POOLS = True; A.SPLIT_BY_SUBJECT = True
 chapters = []
 
@@ -84,7 +84,7 @@ c.at("Pero en los años ochenta", P("datsun"))
 chapters.append(c)
 
 c = ch("ch05", 2.5)
-c.at(0, P("meet"))
+c.at(0, P("r12"))
 c.at("El primero es el Renault cuatro", photo("m_r4", 9, "in", cap="Renault 4"))
 c.at("Su palanca de cambios", P("r4"))
 c.at("El segundo es el Fiat", photo("m_fiat147", 3, "in", cap="Fiat 147"))
@@ -93,12 +93,12 @@ c.at("Y el tercero es el Volkswagen Brasilia", photo("m_brasilia", 3, "in", cap=
 c.at("Si te fijas, los ocho autos", P("s127"))
 c.at("Y por eso, cuando desaparecen", P("r12"))
 c.at("Muchos de estos autos desaparecieron", P("simca"))
-c.at("Hoy, muchos de estos autos", P("meet"))
+c.at("Hoy, muchos de estos autos", P("torino"))
 c.at("Y hay un dato que sorprende", P("torino"))
 c.at("Un Torino o un Opala", P("opala"))
 c.at("Y ahora te pregunto a ti", P("falcon"))
 c.at("Y si has llegado hasta aquí", cta("Gracias por llegar al final", "suscríbete y déjame tu opinión", tv=True, remote=True))
 chapters.append(c)
 
-CTX = ["r12", "simca", "torino", "r12", "datsun", "meet"]
+CTX = ["r12", "simca", "torino", "r12", "datsun", "r12"]
 print(A.finish(chapters, "ES28_PAPA.mp4", CTX, subtitles="ES28.ass"))
