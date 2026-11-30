@@ -15,7 +15,7 @@ FALLBACK = {k: [] for k in PHOTOS}
 FALLBACK.update({"gur": [], "2cv": ["dyane"], "meh": [], "ami": []})
 RES = ["m_2cv/11", "m_mehari/10", "m_isetta/11", "m_ami6/13", "m_pacer/11", "m_gurgel/3", "m_multipla/3"]
 A.setup(sys.argv[1], os.path.join(HERE, "skip.json"), PHOTOS, CLIPS, GENERIC, FALLBACK, [], reserved=RES)
-A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 20.0, 14.0
+A.THEME = "race"; A.CARDS = "noir"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 20.0, 13.0
 A.ARCHIVE_OK = True; A.STRICT_POOLS = True; A.SPLIT_BY_SUBJECT = True
 chapters = []
 
