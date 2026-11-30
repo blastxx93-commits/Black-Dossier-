@@ -1,0 +1,122 @@
+[     0s] es30-tontos: 16 planos, limite 35.0 min
+[     0s] m_bug: 'Bond Bug'
+[     0s]     commons: 12 candidatos em 0.3s
+[     1s]     openverse: 12 candidatos em 0.4s
+[    22s]     loc: 5 candidatos em 21.2s
+[    30s]   -> 12 imagens
+[    30s] m_janus: 'Zündapp Janus'
+[    30s]     commons: 12 candidatos em 0.6s
+[    31s]     openverse: 12 candidatos em 0.6s
+[    42s]     loc: 0 candidatos em 11.2s
+[    60s]   -> 12 imagens
+[    60s] m_c5: 'Sinclair C5'
+[    60s]     commons: 0 candidatos em 0.1s
+[    60s]     openverse: 12 candidatos em 0.3s
+[    69s]     loc: 0 candidatos em 8.8s
+[    76s]   -> 10 imagens
+[    76s] m_brat: 'Subaru BRAT'
+[    77s]     commons: 12 candidatos em 0.5s
+[    77s]     openverse: 11 candidatos em 0.1s
+[    91s]     loc: 0 candidatos em 13.7s
+[    99s]   -> 12 imagens
+[    99s] m_lagonda: 'Aston Martin Lagonda 1976'
+[    99s]     commons: 12 candidatos em 0.5s
+[    99s]     openverse: 10 candidatos em 0.2s
+[   119s]     loc: 0 candidatos em 20.1s
+[   155s]     falhou download (openverse) em 30.0s
+[   185s]     falhou download (openverse) em 30.0s
+[   216s]     falhou download (openverse) em 30.0s
+[   246s]     falhou download (openverse) em 30.0s
+[   247s]     falhou download (openverse) em 0.0s
+[   248s]   -> 12 imagens
+[   248s] m_trabant: 'Trabant 601'
+[   248s]     commons: 12 candidatos em 0.4s
+[   248s]     openverse: 8 candidatos em 0.2s
+[   271s]     loc: 0 candidatos em 22.5s
+[   280s]   -> 14 imagens
+[   280s] m_bricklin: 'Bricklin SV-1'
+[   280s]     commons: 12 candidatos em 0.7s
+[   280s]     openverse: 11 candidatos em 0.2s
+[   294s]     loc: 0 candidatos em 13.2s
+[   294s]     falhou download (commons) em 0.0s
+[   294s]     falhou download (openverse) em 0.0s
+[   296s]     falhou download (commons) em 0.0s
+[   301s]   -> 12 imagens
+[   301s] m_yugo: 'Yugo GV'
+[   302s]     commons: 11 candidatos em 0.2s
+[   302s]     openverse: 12 candidatos em 0.2s
+[   307s]     loc: 0 candidatos em 5.4s
+[   312s]     falhou download (commons) em 0.0s
+[   315s]   -> 12 imagens
+[   315s] m_gremlin: 'AMC Gremlin'
+[   315s]     commons: 11 candidatos em 0.4s
+[   315s]     openverse: 6 candidatos em 0.2s
+[   323s]     loc: 0 candidatos em 7.9s
+[   331s]   -> 12 imagens
+[   331s] m_edsel: 'Edsel 1958'
+[   332s]     commons: 12 candidatos em 0.7s
+[   332s]     openverse: 12 candidatos em 0.2s
+[   339s]     loc: 1 candidatos em 6.8s
+[   339s]     falhou download (openverse) em 0.0s
+[   339s]     falhou download (loc) em 0.1s
+[   340s]     falhou download (openverse) em 0.0s
+[   343s]     falhou download (commons) em 0.0s
+[   348s]   -> 14 imagens
+[   348s] m_amphi: 'Amphicar'
+[   348s]     commons: 11 candidatos em 0.4s
+[   348s]     openverse: 9 candidatos em 0.2s
+[   351s]     loc: 0 candidatos em 2.3s
+[   356s]     falhou download (commons) em 0.0s
+[   356s]     falhou download (commons) em 0.0s
+[   358s]   -> 12 imagens
+[   358s] m_turbine: 'Chrysler Turbine Car'
+[   359s]     commons: 12 candidatos em 0.7s
+[   359s]     openverse: 10 candidatos em 0.1s
+[   379s]     loc: 0 candidatos em 20.2s
+[   380s]     falhou download (openverse) em 0.0s
+[   383s]     falhou download (commons) em 0.0s
+[   386s]     falhou download (openverse) em 0.0s
+[   387s]   -> 12 imagens
+[   387s] m_peel: 'Peel P50'
+[   388s]     commons: 12 candidatos em 0.6s
+[   388s]     openverse: 12 candidatos em 0.1s
+[   413s]     loc: 0 candidatos em 25.4s
+[   415s]     falhou download (openverse) em 0.0s
+[   416s]     falhou download (openverse) em 0.0s
+[   416s]     falhou download (commons) em 0.0s
+[   417s]     falhou download (openverse) em 0.0s
+[   421s]   -> 12 imagens
+[   421s] m_cimarron: 'Cadillac Cimarron'
+[   422s]     commons: 12 candidatos em 0.7s
+[   422s]     openverse: 10 candidatos em 0.2s
+[   437s]     loc: 0 candidatos em 14.7s
+[   438s]     falhou download (commons) em 0.0s
+[   439s]     falhou download (commons) em 0.0s
+[   439s]     falhou download (openverse) em 0.0s
+[   443s]     falhou download (openverse) em 0.0s
+[   444s]     falhou download (openverse) em 0.0s
+[   444s]   -> 12 imagens
+[   444s] m_cavalier: 'Chevrolet Cavalier 1982'
+[   445s]     commons: 12 candidatos em 0.6s
+[   446s]     openverse: 5 candidatos em 1.1s
+[   453s]     loc: 0 candidatos em 7.4s
+[   453s]     falhou download (commons) em 0.0s
+[   459s]   -> 8 imagens
+[   459s] m_nucleon: 'Ford Nucleon'
+[   460s]     commons: 6 candidatos em 0.6s
+[   460s]     openverse: 5 candidatos em 0.1s
+[   494s]   ! www.loc.gov: HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=15)
+[   494s]     loc: 0 candidatos em 34.0s
+[   495s]     falhou download (openverse) em 0.0s
+[   495s]     falhou download (openverse) em 0.0s
+[   496s]     falhou download (openverse) em 0.0s
+[   496s]     falhou download (openverse) em 0.0s
+[   497s]     falhou download (openverse) em 0.0s
+[   498s]     commons: 5 candidatos em 0.5s
+[   498s]     openverse: 5 candidatos em 0.1s
+[   510s]     loc: 0 candidatos em 11.4s
+[   510s]     commons: 1 candidatos em 0.6s
+[   510s]     openverse: 0 candidatos em 0.1s
+[   527s]     loc: 0 candidatos em 17.1s
+[   527s]   -> 6 imagens
+[   531s] fim: 184 imagens
