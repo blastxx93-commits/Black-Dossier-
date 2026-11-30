@@ -1,0 +1,104 @@
+[     0s] es28-papa: 12 planos, limite 35.0 min
+[     0s] m_simca: 'Simca 1000'
+[     1s]     commons: 12 candidatos em 0.5s
+[     1s]     openverse: 5 candidatos em 0.4s
+[    35s]   ! www.loc.gov: HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=15)
+[    35s]     loc: 0 candidatos em 34.1s
+[    44s]   -> 14 imagens
+[    44s] m_seat127: 'SEAT 127'
+[    44s]     commons: 10 candidatos em 0.3s
+[    45s]     openverse: 9 candidatos em 0.4s
+[    79s]   ! www.loc.gov: HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=15)
+[    79s]     loc: 0 candidatos em 34.1s
+[    88s]   -> 14 imagens
+[    88s] m_dodge1500: 'Dodge 1500 Argentina'
+[    89s]     commons: 12 candidatos em 0.5s
+[    89s]     openverse: 12 candidatos em 0.5s
+[    96s]     loc: 2 candidatos em 7.1s
+[   128s]     falhou download (loc) em 30.1s
+[   159s]     falhou download (loc) em 30.0s
+[   176s]   -> 14 imagens
+[   176s] m_torino: 'IKA Torino'
+[   176s]     commons: 9 candidatos em 0.4s
+[   177s]     openverse: 9 candidatos em 0.3s
+[   201s]   ! www.loc.gov: 429 rate limit
+[   201s]     loc: 0 candidatos em 24.0s
+[   238s]     falhou download (commons) em 30.0s
+[   240s]   -> 14 imagens
+[   240s] m_falcon: 'Ford Falcon Argentina'
+[   240s]     commons: 11 candidatos em 0.7s
+[   241s]     openverse: 8 candidatos em 0.3s
+[   265s]   ! www.loc.gov: 429 rate limit
+[   265s]     loc: 0 candidatos em 24.0s
+[   295s]     falhou download (openverse) em 30.0s
+[   325s]     falhou download (commons) em 30.0s
+[   357s]     falhou download (commons) em 30.0s
+[   388s]     falhou download (commons) em 30.0s
+[   389s]     falhou download (commons) em 0.0s
+[   389s]     falhou download (commons) em 0.0s
+[   389s]     falhou download (commons) em 0.0s
+[   389s]     falhou download (openverse) em 0.0s
+[   389s]     falhou download (commons) em 0.0s
+[   389s]     falhou download (commons) em 0.0s
+[   389s]     falhou download (commons) em 0.0s
+[   390s]     commons: 12 candidatos em 0.8s
+[   391s]     openverse: 12 candidatos em 1.3s
+[   416s]   ! www.loc.gov: 429 rate limit
+[   416s]   ! www.loc.gov desligado nesta execucao (3 falhas seguidas)
+[   416s]     loc: 0 candidatos em 24.0s
+[   418s]     falhou download (commons) em 0.0s
+[   418s]     falhou download (openverse) em 0.0s
+[   418s]     falhou download (commons) em 0.0s
+[   418s]     falhou download (openverse) em 0.0s
+[   420s]   -> 14 imagens
+[   420s] m_r12: 'Renault 12'
+[   421s]     commons: 11 candidatos em 0.4s
+[   422s]     openverse: 10 candidatos em 1.4s
+[   422s]     loc: 0 candidatos em 0.0s
+[   422s]     falhou download (commons) em 0.0s
+[   431s]   -> 14 imagens
+[   431s] m_opala: 'Chevrolet Opala'
+[   432s]     commons: 11 candidatos em 0.5s
+[   433s]     openverse: 12 candidatos em 1.7s
+[   433s]     loc: 0 candidatos em 0.0s
+[   433s]     falhou download (commons) em 0.0s
+[   434s]     falhou download (commons) em 0.0s
+[   435s]     falhou download (commons) em 0.0s
+[   436s]     falhou download (commons) em 0.0s
+[   439s]     falhou download (commons) em 0.0s
+[   440s]     falhou download (commons) em 0.0s
+[   443s]   -> 14 imagens
+[   443s] m_datsun: 'Datsun Bluebird'
+[   444s]     commons: 12 candidatos em 0.6s
+[   444s]     openverse: 9 candidatos em 0.5s
+[   444s]     loc: 0 candidatos em 0.0s
+[   449s]     falhou download (commons) em 0.0s
+[   453s]   -> 14 imagens
+[   453s] m_r4: 'Renault 4'
+[   454s]     commons: 12 candidatos em 0.7s
+[   454s]     openverse: 10 candidatos em 0.5s
+[   454s]     loc: 0 candidatos em 0.0s
+[   461s]   -> 10 imagens
+[   461s] m_fiat147: 'Fiat 147'
+[   461s]     commons: 11 candidatos em 0.3s
+[   462s]     openverse: 9 candidatos em 0.4s
+[   462s]     loc: 0 candidatos em 0.0s
+[   462s]     falhou download (commons) em 0.0s
+[   463s]     falhou download (commons) em 0.0s
+[   465s]     falhou download (commons) em 0.0s
+[   467s]     falhou download (commons) em 0.0s
+[   468s]     falhou download (openverse) em 0.0s
+[   469s]   -> 10 imagens
+[   469s] m_brasilia: 'Volkswagen Brasilia'
+[   469s]     commons: 11 candidatos em 0.4s
+[   477s]     openverse: 11 candidatos em 7.8s
+[   477s]     loc: 0 candidatos em 0.0s
+[   481s]     falhou download (commons) em 0.0s
+[   482s]     falhou download (commons) em 0.0s
+[   484s]   -> 10 imagens
+[   484s] m_meet: 'classic car show vintage cars'
+[   484s]     commons: 12 candidatos em 0.6s
+[   485s]     openverse: 11 candidatos em 1.1s
+[   485s]     loc: 0 candidatos em 0.0s
+[   492s]   -> 10 imagens
+[   494s] fim: 152 imagens
