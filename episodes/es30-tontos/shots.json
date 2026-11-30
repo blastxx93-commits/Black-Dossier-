@@ -1,0 +1,157 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_bug",
+   "query": "Bond Bug",
+   "alt": [
+    "Bond Bug 700",
+    "Reliant Bond Bug"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_janus",
+   "query": "Zündapp Janus",
+   "alt": [
+    "Zundapp Janus",
+    "Janus microcar"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_c5",
+   "query": "Sinclair C5",
+   "alt": [
+    "Sinclair C5 electric"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_brat",
+   "query": "Subaru BRAT",
+   "alt": [
+    "Subaru Brumby",
+    "Subaru BRAT jump seats"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_lagonda",
+   "query": "Aston Martin Lagonda 1976",
+   "alt": [
+    "Aston Martin Lagonda Series 2",
+    "Lagonda dashboard"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_trabant",
+   "query": "Trabant 601",
+   "alt": [
+    "Trabant",
+    "Trabant P50"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_bricklin",
+   "query": "Bricklin SV-1",
+   "alt": [
+    "Bricklin SV1",
+    "Bricklin gullwing"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_yugo",
+   "query": "Yugo GV",
+   "alt": [
+    "Zastava Yugo",
+    "Yugo 45",
+    "Zastava Koral"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_gremlin",
+   "query": "AMC Gremlin",
+   "alt": [
+    "AMC Gremlin X",
+    "Gremlin 1970"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_edsel",
+   "query": "Edsel 1958",
+   "alt": [
+    "Edsel Citation",
+    "Edsel Pacer",
+    "Edsel Corsair",
+    "Edsel grille"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_amphi",
+   "query": "Amphicar",
+   "alt": [
+    "Amphicar 770",
+    "Amphicar water"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_turbine",
+   "query": "Chrysler Turbine Car",
+   "alt": [
+    "Chrysler turbine 1963",
+    "Chrysler Ghia turbine"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_peel",
+   "query": "Peel P50",
+   "alt": [
+    "Peel P50 microcar",
+    "Peel Trident"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_cimarron",
+   "query": "Cadillac Cimarron",
+   "alt": [
+    "Cimarron 1982",
+    "Cadillac Cimarron 1985"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_cavalier",
+   "query": "Chevrolet Cavalier 1982",
+   "alt": [
+    "Chevrolet Cavalier first generation"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_nucleon",
+   "query": "Ford Nucleon",
+   "alt": [
+    "Ford Nucleon concept",
+    "Nucleon atomic car"
+   ],
+   "n": 10
+  }
+ ]
+}
