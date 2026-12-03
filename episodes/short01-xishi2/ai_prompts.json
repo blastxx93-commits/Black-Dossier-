@@ -1,0 +1,66 @@
+{
+ "model": "black-forest-labs/flux-1.1-pro-ultra",
+ "raw": false,
+ "n": 1,
+ "aspect": "9:16",
+ "guard": "fictional",
+ "style": ", flat 2D cartoon illustration, bold thick black ink outlines, angular exaggerated caricature faces, cel-shaded flat colors, subtle film grain and ink hatching, limited saturated palette of crimson, hot magenta, mustard gold, mint green and lavender-blue shadows, dramatic cinematic lighting, ancient China Spring and Autumn period, animated film still, vertical composition",
+ "shots": [
+  {
+   "id": "s01_taste",
+   "prompt": "Close-up of a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar, holding an ornate golden chamber pot with the lid open, one finger near his lips, face twisted in disgust, sweat drops, red imperial palace interior behind him"
+  },
+  {
+   "id": "s02_smirk",
+   "prompt": "Close-up of a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar with a sly confident smirk, looking at the viewer; blurred in the background a huge heavy ancient Chinese emperor with a big round face and a long thin curled black mustache, wearing a tall flat-topped black crown with strings of pale jade beads hanging in front and a gold and magenta dragon robe lies sick in a big bed, smiling gratefully"
+  },
+  {
+   "id": "s03_home",
+   "prompt": "Wide shot from behind: a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar walks alone out through enormous red palace gates toward a misty blue-lavender dawn and distant mountains, long shadow on the stone road"
+  },
+  {
+   "id": "s04_gall",
+   "prompt": "Interior of a dark humble straw hut at night: a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar sits on a pile of rough brushwood and licks a small dark-green gall bladder hanging from the ceiling on a string, grimacing at the bitter taste, one candle lighting his face"
+  },
+  {
+   "id": "s05_eyes",
+   "prompt": "Extreme close-up of the narrowed eyes and brows of a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar, burning with quiet revenge, orange candle flames reflected in his pupils, dark background"
+  },
+  {
+   "id": "s06_weapon",
+   "prompt": "Low wide shot down a long torch-lit palace hall: a beautiful young ancient Chinese woman with long straight black hair and blunt bangs, gold drop earrings and red lips, wearing a crimson-pink silk dress with gold dragon embroidery and a wide mustard-yellow sash walks confidently toward the camera between two rows of armored soldiers with halberds, red volumetric light beams, lavender-blue shadows"
+  },
+  {
+   "id": "s07_lovestruck",
+   "prompt": "Medium shot of a huge heavy ancient Chinese emperor with a big round face and a long thin curled black mustache, wearing a tall flat-topped black crown with strings of pale jade beads hanging in front and a gold and magenta dragon robe sitting on his golden throne, completely lovestruck: huge sparkling eyes, blushing pink cheeks, hands clasped under his chin, a dreamy smile, warm glow"
+  },
+  {
+   "id": "s08_palace",
+   "prompt": "A lavish golden pleasure palace with silk curtains, red lanterns and floating petals: a beautiful young ancient Chinese woman with long straight black hair and blunt bangs, gold drop earrings and red lips, wearing a crimson-pink silk dress with gold dragon embroidery and a wide mustard-yellow sash dances gracefully with long silk sleeves while a huge heavy ancient Chinese emperor with a big round face and a long thin curled black mustache, wearing a tall flat-topped black crown with strings of pale jade beads hanging in front and a gold and magenta dragon robe lounges on cushions in the background with a wine cup, enchanted"
+  },
+  {
+   "id": "s09_forgot",
+   "prompt": "An empty imperial throne room in an ancient Chinese palace: towering stacks of unread bamboo scrolls piled up and covered in dust and cobwebs, an empty throne, a lonely shaft of light, neglect"
+  },
+  {
+   "id": "s10_warn",
+   "prompt": "an elderly ancient Chinese general with white hair in a topknot, a long white beard, a deeply wrinkled ruddy face and fierce bushy eyebrows, wearing dark navy-blue scale armor kneels in a palace hall pointing his finger upward and shouting a warning, mouth wide open, veins on his forehead; on the throne above, a huge heavy ancient Chinese emperor with a big round face and a long thin curled black mustache, wearing a tall flat-topped black crown with strings of pale jade beads hanging in front and a gold and magenta dragon robe waves him off with a bored annoyed face"
+  },
+  {
+   "id": "s11_sword",
+   "prompt": "A servant bows and presents a long bronze sword on a red lacquered tray to an elderly ancient Chinese general with white hair in a topknot, a long white beard, a deeply wrinkled ruddy face and fierce bushy eyebrows, wearing dark navy-blue scale armor, who stares down at it in cold shock; dark ominous palace corridor, red and blue light"
+  },
+  {
+   "id": "s12_wish",
+   "prompt": "Close-up portrait of an elderly ancient Chinese general with white hair in a topknot, a long white beard, a deeply wrinkled ruddy face and fierce bushy eyebrows, wearing dark navy-blue scale armor with a furious defiant glare straight at the viewer, jaw clenched, beard blowing in the wind, stormy red sky behind him"
+  },
+  {
+   "id": "s13_gate",
+   "prompt": "The massive stone city gate of an ancient Chinese walled city at dusk, a huge red wooden door under a tiled tower roof, crows circling, blood-red sky and lavender clouds, ominous and empty"
+  },
+  {
+   "id": "s14_army",
+   "prompt": "Epic low-angle shot: a tall gaunt ancient Chinese king with a long angular face, sharp cheekbones, thin drooping black mustache and a small goatee, black hair in a topknot pierced by a long gold hairpin, wearing a mint-green robe with a wide black collar rides at the front of a huge army with green banners and spears, marching through the open gate of an ancient Chinese walled city, smoke and embers in the air, triumphant cold smile"
+  }
+ ]
+}

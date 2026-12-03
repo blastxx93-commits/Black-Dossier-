@@ -110,7 +110,7 @@ def main():
         prompt = sh["prompt"].rstrip(". ") + sh.get("style", style) + guard
         files = []
         for k in range(1, n + 1):
-            inp = {"prompt": prompt, "aspect_ratio": "16:9", "output_format": "jpg",
+            inp = {"prompt": prompt, "aspect_ratio": sh.get("aspect", spec.get("aspect", "16:9")), "output_format": "jpg",
                    "safety_tolerance": 2, "raw": bool(sh.get("raw", spec.get("raw", True))), "seed": 1000 * k + len(sid)}
             try:
                 url = predict(s, model, inp)
