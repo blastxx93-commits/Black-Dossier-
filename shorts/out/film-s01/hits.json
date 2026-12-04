@@ -1,0 +1,238 @@
+[
+ {
+  "beat": 0.16,
+  "t": 0.16,
+  "label": "push to Bolt",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35,
+   "from": 500,
+   "to": 1800
+  }
+ },
+ {
+  "beat": 1.14,
+  "t": 1.14,
+  "label": "whip to cheetah",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 1800,
+   "to": 600,
+   "pan": 0.4
+  }
+ },
+ {
+  "beat": 1.6,
+  "t": 1.6,
+  "label": "pull out, arrow",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45,
+   "from": 400,
+   "to": 1500
+  }
+ },
+ {
+  "beat": 1.75,
+  "t": 1.75,
+  "label": "100 m label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 2.84,
+  "t": 2.84,
+  "label": "question mark",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 3.66,
+  "t": 3.66,
+  "label": "into Bolt",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 4.74,
+  "t": 4.74,
+  "label": "9.58 label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 6.66,
+  "t": 6.66,
+  "label": "speed lines",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5,
+   "from": 300,
+   "to": 2400
+  }
+ },
+ {
+  "beat": 7.84,
+  "t": 7.84,
+  "label": "28 mph label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 9.42,
+  "t": 9.42,
+  "label": "into cheetah",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 2000,
+   "to": 500
+  }
+ },
+ {
+  "beat": 10.22,
+  "t": 10.22,
+  "label": "blocks appear",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 10.6,
+  "t": 10.6,
+  "label": "blocks crossed",
+  "sfx": "thud"
+ },
+ {
+  "beat": 11.36,
+  "t": 11.36,
+  "label": "zoom on spine",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 600,
+   "to": 2000
+  }
+ },
+ {
+  "beat": 12.4,
+  "t": 12.4,
+  "label": "spring",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "C5",
+   "to": "C6"
+  }
+ },
+ {
+  "beat": 13.46,
+  "t": 13.46,
+  "label": "freeze stride",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35,
+   "from": 2400,
+   "to": 500
+  }
+ },
+ {
+  "beat": 14.16,
+  "t": 14.16,
+  "label": "7 m label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 14.95,
+  "t": 14.95,
+  "label": "wipe down",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 15.32,
+  "t": 15.32,
+  "label": "2012 label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 16.78,
+  "t": 16.78,
+  "label": "Sarah tag",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 17.04,
+  "t": 17.04,
+  "label": "go",
+  "sfx": "click"
+ },
+ {
+  "beat": 18.72,
+  "t": 18.72,
+  "label": "finish freeze",
+  "sfx": "impact"
+ },
+ {
+  "beat": 20.18,
+  "t": 20.18,
+  "label": "pan back to Bolt",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45,
+   "from": 1800,
+   "to": 400,
+   "pan": -0.4
+  }
+ },
+ {
+  "beat": 21.58,
+  "t": 21.58,
+  "label": "40 m label",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 22.12,
+  "t": 22.12,
+  "label": "dumbfounded",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "G5",
+   "to": "C5"
+  }
+ },
+ {
+  "beat": 22.3,
+  "t": 22.3,
+  "label": "interrobang",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ }
+]

@@ -1,0 +1,36 @@
+# Shorts "humano vs animal"
+
+Formato vertical (1080x1920, ~23 s) baseado na análise de `ANALISE-REFERENCIA-vs.md`.
+Tudo é desenhado em código (sem imagens de IA), então cada Short custa apenas a narração.
+
+## Fórmula do roteiro (~65–75 palavras, inglês)
+1. Pergunta em 3 s: "If [famoso] and [animal] [fazem X], who wins?"
+2. Números do humano (1 frase, 1–2 números que viram rótulos na tela).
+3. "A [animal] doesn't need …" + o truque físico do animal.
+4. O número do animal + a humilhação final ("leaving [famoso] …").
+Sem CTA, sem introdução. Fatos conferidos; o personagem é genérico (sem semelhança com a pessoa real).
+
+## Arquivos
+```
+s01-bolt-vs-cheetah/narration/s01.txt   roteiro narrado
+film-s01/film.js                        o filme (cenas, personagens, câmera, legendas, rótulos)
+film-s01/audio/vo.wav                   narração (Fish Audio, voz "Conversational Narrator", pausas encurtadas)
+out/film-s01/final.mp4                  vídeo final (não vai para o Git)
+```
+
+## Como renderizar
+Usa o skill `motion-reel` (Playwright + ffmpeg), a partir de `shorts/`:
+```
+node <skill>/scripts/render.mjs --film film-s01 --format 9x16 --contact      # folha de contato
+node <skill>/scripts/sfx.mjs film-s01                                         # efeitos (lista HITS)
+node <skill>/scripts/render.mjs --film film-s01 --format 9x16 --video-only
+node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # -14 LUFS, efeitos discretos
+```
+
+## Peças reutilizáveis em `film.js`
+- `drawSprinter` + poses (`runPose`, `POSE_SET`, `POSE_STAND`, `POSE_HEAD`): atleta articulado.
+- `drawCheetah` + `catPose('run'|'crouch'|'stand')`: quadrúpede com galope e coluna que flexiona.
+- `drawTrack`: pista com placas de 10 m, largada e chegada.
+- `outlined` / `popScale`: rótulos e legendas no estilo da referência (Lilita One, contorno preto, sombra).
+- `measure`: barra ciano de medição; `arrowH`: seta vermelha que cresce.
+- `captions`: uma palavra por vez, com o tempo de cada palavra vindo da transcrição.
