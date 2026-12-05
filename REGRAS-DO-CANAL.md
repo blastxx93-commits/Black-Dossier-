@@ -86,3 +86,11 @@ As duas contam a mesma promessa do título, cada uma do seu jeito.
   O rosto é de caricatura própria, sem tentar copiar o rosto real.
 - Sem escudos, logos de clube ou patrocinador.
 - Upload com "conteúdo alterado ou sintético" marcado. Tom de comparação divertida: nada que pareça declaração ou patrocínio do atleta.
+
+## 8. Shorts sem padrão repetido (definido em 05/12/2026, vale a partir do próximo Short)
+O YouTube desmonetiza canais com conteúdo repetitivo/genérico. Cada Short precisa ser visualmente diferente dos anteriores:
+- Cenário, paleta, cor da legenda e cor dos gráficos (?, setas, réguas) novos a cada vídeo.
+- O "gráfico explicativo" (ex.: mola brilhante sobre a perna, coluna com brilho) muda de linguagem a cada vídeo:
+  raio-X, planta técnica (blueprint), quadrinho com balões, tela dividida, mapa/infográfico, lupa com zoom, etc.
+- Transições, fonte dos rótulos e estrutura de cenas também variam; nenhum vídeo copia a sequência de planos do anterior.
+- Registrar no shorts/README.md o que cada Short usou, para não repetir.
