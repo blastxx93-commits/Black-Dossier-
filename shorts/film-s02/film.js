@@ -99,6 +99,25 @@ function drawCat(ctx, x, y, s, state, t, cyc = 0) {
   return { img, key, w: img ? img.width * K_CAT * s : 0, h: img ? img.height * K_CAT * s : 0, y: y + bob };
 }
 
+
+// footstep FX: a dust puff at each foot strike (world x from posAt), plus a camera bump amount
+function stepFx(ctx, t, t0, rate, posAt, y, tEnd = 1e9) {
+  const steps = (Math.min(t, tEnd) - t0) * rate * 2;      // 2 steps per cycle
+  let bump = 0;
+  for (let k = Math.max(1, Math.floor(steps) - 3); k <= Math.floor(steps); k++) {
+    const ts = t0 + k / (rate * 2), age = t - ts;
+    if (age < 0 || age > 0.45) continue;
+    bump += Math.exp(-age * 22);
+    const x = posAt(ts) - 30, r = mulberry32(k * 7 + 3);
+    for (let i = 0; i < 5; i++) {
+      const vx = -60 - r() * 160, vy = -30 - r() * 70, p = age / 0.45;
+      ctx.beginPath(); ctx.arc(x + vx * p, y + vy * p * (1 - p * 0.5), (10 + r() * 12) * (0.6 + p), 0, TAU);
+      ctx.fillStyle = `rgba(250,235,215,${0.75 * (1 - p)})`; ctx.fill();
+    }
+  }
+  return bump;
+}
+
 // ================================================================== Q
 function sceneQ(ctx, t) {
   const cam = camMoves(t, [380, -200, 0.85], [
@@ -131,7 +150,8 @@ function sceneRec(ctx, t) {
     [9.1, 9.5, 220, -260, 0.95],
     [11.3, 11.75, -380, -260, 0.7], [11.75, 14.3, -300, -270, 0.74, E.linear],
   ]);
-  const cam = { x: bx + c.x, y: c.y, z: c.z };
+  const stepPh = ((t - T.rec) * 2.15 * 2) % 1;
+  const cam = { x: bx + c.x, y: c.y + 5 * Math.exp(-stepPh * 6) / c.z, z: c.z * (1 + 0.004 * Math.exp(-stepPh * 6)) };
   withCam(ctx, cam, () => {
     drawTrack(ctx, cam, false);
     if (t > 11.4) {
@@ -141,7 +161,10 @@ function sceneRec(ctx, t) {
     }
     const sl = prog(t, 9.16, 9.45) * (1 - prog(t, 11.2, 11.5));
     if (sl > 0) speedLines(ctx, t, bx, sl);
+    const bump = stepFx(ctx, t, T.rec, 2.15, boltRunX, LANE_BACK - 15);
+    ctx.save(); ctx.translate(0, bump * 6);
     drawBolt(ctx, bx, LANE_BACK - 15, 1, 'run', t, (t - T.rec) * 2.15);
+    ctx.restore();
   });
   outlined(ctx, '9.58s', W / 2, H * 0.22, 200, '#fff', popScale(t, 4.54, 6.5));
   outlined(ctx, 'BERLÍN', W / 2, H * 0.17, 150, '#fff', popScale(t, 6.78, 8.2));
@@ -327,6 +350,7 @@ function sceneRace(ctx, t) {
     if (hk > 0) { ctx.save(); ctx.globalAlpha = Math.min(1, hk); ctx.fillStyle = C.gold; ctx.fillRect(50 * M_PX - 8, -80, 16, 316); ctx.restore(); }
     const bState = t < T.go ? (t > 32.2 ? 'set' : 'stand') : t < T.react ? 'run' : 'shock';
     const bCyc = (frozen(t) ? RACE_DUR : t - T.go) * 2.2;
+    if (t >= T.go && t < T.finish) stepFx(ctx, t, T.go, 2.2, (ts) => boltX(ts) - 40, LANE_BACK - 15, T.finish);
     drawBolt(ctx, bx - 40, LANE_BACK - 15, 1.1, bState, t, bCyc);
     const cState = t < T.go ? (t > 32.2 ? 'crouch' : 'cStand') : 'run';
     const cCyc = (frozen(t) ? RACE_DUR : Math.min(t, T.finish) - T.go) * 3.4 + 0.5;
