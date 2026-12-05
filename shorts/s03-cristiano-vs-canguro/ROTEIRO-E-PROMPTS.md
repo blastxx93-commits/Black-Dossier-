@@ -4,7 +4,7 @@
 ```
 Si Cristiano Ronaldo y un canguro saltan al mismo tiempo, ¿quién llega más alto?
 En dos mil diecinueve, contra la Sampdoria, Cristiano se elevó setenta y un centímetros y cabeceó el balón a dos metros y cincuenta y seis de altura.
-Para un futbolista, eso es casi volar.
+Para un futbolista, eso es casi volar. Ese cabezazo dio la vuelta al mundo.
 Pero un canguro rojo no necesita impulso.
 Los tendones de sus patas traseras funcionan como resortes gigantes: guardan la energía de cada salto y la devuelven en el siguiente.
 Su cola es tan fuerte que la usa como una quinta pata para mantener el equilibrio.
