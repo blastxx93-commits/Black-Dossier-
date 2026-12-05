@@ -80,3 +80,9 @@ As duas contam a mesma promessa do título, cada uma do seu jeito.
 - Antes de fechar título, descrição e tags, o agente `Palavras-chave` (GitHub) puxa as sugestões de busca do YouTube
   para o tema (o que as pessoas realmente digitam). Título, primeiras linhas da descrição e tags usam os termos mais buscados.
 - Tags: 15–20, misturando termos amplos (mafia documentary, true crime) e específicos com demanda.
+
+## 7. Shorts "humano vs animal" (definido em 05/12/2026)
+- Os personagens humanos são **inspirados** no atleta real: físico, cabelo, cores e número da camisa, gesto famoso.
+  O rosto é de caricatura própria, sem tentar copiar o rosto real.
+- Sem escudos, logos de clube ou patrocinador.
+- Upload com "conteúdo alterado ou sintético" marcado. Tom de comparação divertida: nada que pareça declaração ou patrocínio do atleta.

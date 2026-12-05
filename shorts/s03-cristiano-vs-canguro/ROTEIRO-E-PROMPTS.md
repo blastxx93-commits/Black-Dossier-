@@ -20,10 +20,9 @@ Cristiano celebra con un salto. El canguro lo hace sin calentar.
 - Tendões das patas traseras armazenam energia elástica; cauda usada como "quinta pata" ao andar devagar.
 
 ## Cuidados (pessoa real)
-- Caricatura do Cristiano: permitida para os Shorts "humano vs animal" se o dono confirmar.
+- Personagem **inspirado** no Cristiano (cabelo, físico, camisa branca 7, comemoração), com rosto próprio de caricatura: não é retrato.
 - Sem escudos nem logos (Juventus, Real Madrid, Nike, Al-Nassr): uniforme só nas cores.
 - No upload, marcar "conteúdo alterado ou sintético".
-- Se o Flow recusar o nome, não insistir com truques: usar outra ferramenta de ilustração ou caricatura feita à mão.
 
 ---
 
@@ -35,7 +34,7 @@ Retrato 9:16, corpo inteiro, fundo creme liso (#FAEBD7), sem chão, sem sombra, 
 ### R — Cristiano (caricatura)
 **R0_base**
 ```
-Flat vector cartoon caricature of Cristiano Ronaldo, the Portuguese footballer: athletic build, styled short dark hair with a sharp fade, confident expression. Wearing a plain white football shirt and white shorts with black details, no club crest, no logos, no sponsor, white socks, black boots. Full body, side view facing right, standing relaxed. Clean thin dark outlines, soft two-tone cel shading, detailed but simple, like a modern explainer animation. Plain flat cream background (#FAEBD7), no ground, no shadow, no text.
+Flat vector cartoon character of a superstar Portuguese football striker: tall, very muscular athletic build, tanned skin, dark hair styled up with a sharp fade and a clean hairline, sharp jaw, well-groomed eyebrows, confident smile. Wearing a plain white football shirt with a big red number 7 on the back and sleeve, white shorts, white socks, black boots, no club crest, no logos, no sponsor. Full body, side view facing right, standing relaxed with chest out. A stylized caricature with its own face, not a portrait of a real person. Clean thin dark outlines, soft two-tone cel shading, detailed but simple, like a modern explainer animation. Plain flat cream background (#FAEBD7), no ground, no shadow, no text.
 ```
 **R1_agachado** (preparando o salto): *(ingrediente R0)*
 ```
