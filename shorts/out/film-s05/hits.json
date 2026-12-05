@@ -1,0 +1,231 @@
+[
+ {
+  "beat": 0.22,
+  "t": 0.22,
+  "label": "lower third",
+  "sfx": "click"
+ },
+ {
+  "beat": 1.24,
+  "t": 1.24,
+  "label": "lower third 2",
+  "sfx": "click"
+ },
+ {
+  "beat": 3.04,
+  "t": 3.04,
+  "label": "question",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 3.6,
+  "t": 3.6,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 4.32,
+  "t": 4.32,
+  "label": "23 golds",
+  "sfx": "coins"
+ },
+ {
+  "beat": 6.06,
+  "t": 6.06,
+  "label": "record stamp",
+  "sfx": "thud"
+ },
+ {
+  "beat": 7.35,
+  "t": 7.35,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 9.4,
+  "t": 9.4,
+  "label": "shark",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5,
+   "from": 300,
+   "to": 1200
+  }
+ },
+ {
+  "beat": 11.2,
+  "t": 11.2,
+  "label": "38.1",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 13,
+  "t": 13,
+  "label": "36.1",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 14.1,
+  "t": 14.1,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 16.7,
+  "t": 16.7,
+  "label": "torpedo",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 17.46,
+  "t": 17.46,
+  "label": "bill",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 19.48,
+  "t": 19.48,
+  "label": "sail folds",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 2400,
+   "to": 900
+  }
+ },
+ {
+  "beat": 21.5,
+  "t": 21.5,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 23.02,
+  "t": 23.02,
+  "label": "needle to 110",
+  "sfx": "riser",
+  "opts": {
+   "len": 0.8
+  }
+ },
+ {
+  "beat": 25,
+  "t": 25,
+  "label": "myth stamp",
+  "sfx": "impact"
+ },
+ {
+  "beat": 26.78,
+  "t": 26.78,
+  "label": "needle to 30",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 29.56,
+  "t": 29.56,
+  "label": "x4",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 31.38,
+  "t": 31.38,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 32.14,
+  "t": 32.14,
+  "label": "sail opens",
+  "sfx": "swell",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 33.66,
+  "t": 33.66,
+  "label": "slash",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.25,
+   "from": 2400,
+   "to": 500
+  }
+ },
+ {
+  "beat": 35.45,
+  "t": 35.45,
+  "label": "lane wipe",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 36.9,
+  "t": 36.9,
+  "label": "go",
+  "sfx": "click"
+ },
+ {
+  "beat": 37.8,
+  "t": 37.8,
+  "label": "wall touch",
+  "sfx": "impact"
+ },
+ {
+  "beat": 39.56,
+  "t": 39.56,
+  "label": "25 m",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 40.3,
+  "t": 40.3,
+  "label": "shocked",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "G5",
+   "to": "C5"
+  }
+ }
+]

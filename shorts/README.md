@@ -42,3 +42,5 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
 - Imagens do Flow que vierem com objetos desenhados (ex.: bola) têm o objeto apagado: o objeto é animado em código.
 - S04 (apneísta vs cachalote): descida vertical com régua de profundidade, gráficos de sonar, ilustração em recorte de papel,
   legenda coral, destaques verde-menta, fonte Luckiest Guy, transição de bolhas, trilha lenta em ré menor (84 BPM).
+- S05 (Phelps vs pez vela): transmissão de TV retrô, piscina vertical vista de cima, cartões com raios de sol, serigrafia anos 70 com granulado,
+  laranja/azul-marinho/creme, fonte Bungee, legenda em pílula laranja, transição "corda de raia", velocímetro retrô, trilha 126 BPM em lá maior.
