@@ -129,7 +129,7 @@ function sceneShark(ctx, t) {
   const fy = H * 0.7 - (100 - camY) * pxm; ctx.fillStyle = PAL.orange; for (let x = 40; x < W; x += 120) { ctx.beginPath(); ctx.arc(x, fy, 22, 0, TAU); ctx.fill(); }
   const py = H * 0.7 - (pD - camY) * pxm, sy = H * 0.7 - (sD - camY) * pxm;
   wake(ctx, W * 0.33, py + 160, t);
-  spr(ctx, Math.floor(t * 4) % 2 ? 'F3' : 'F4', W * 0.33, py, 560, { rot: -Math.PI / 2 });
+  { const alt = Math.floor(t * 4) % 2; spr(ctx, 'F4', W * 0.33, py, 560, { rot: -Math.PI / 2, sy: alt ? -1 : 1 }); }   // F4 mirrored = the other arm forward (F3 had a bad arm)
   // the shark: semi-transparent overlay (the race was superimposed)
   ctx.save(); ctx.globalAlpha = 0.75; spr(ctx, 'O1', W * 0.7, sy, 620, { rot: -Math.PI / 2 + Math.sin(t * 5) * 0.06 }); ctx.restore();
   label(ctx, '2017', W / 2, H * 0.1, 150, PAL.cream, null, pop(t, 7.54, 9.2));
@@ -212,7 +212,7 @@ function sceneRace(ctx, t) {
   const lw = W / 8, y0 = H * 0.6;
   const py = y0 - (pD - camY) * pxm, fy = y0 - (fD - camY) * pxm;
   if (t > go) wake(ctx, 3.5 * lw, py + 130, t, 200, 60);
-  spr(ctx, t < go ? 'F5' : (Math.floor(t * 4) % 2 ? 'F3' : 'F4'), 3.5 * lw, py, 430, { rot: -Math.PI / 2 });
+  spr(ctx, t < go ? 'F5' : 'F4', 3.5 * lw, py, 430, { rot: -Math.PI / 2, sy: t >= go && Math.floor(t * 4) % 2 ? -1 : 1 });
   if (t > go) wake(ctx, 4.5 * lw, fy + 150, t, 300, 40);
   spr(ctx, Math.floor(t * 8) % 2 ? 'V2' : 'V3', 4.5 * lw, fy, 500, { rot: -Math.PI / 2 });
   // wall flash when the fish finishes
