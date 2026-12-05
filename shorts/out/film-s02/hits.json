@@ -1,7 +1,7 @@
 [
  {
-  "beat": 0.2,
-  "t": 0.2,
+  "beat": 0.24,
+  "t": 0.24,
   "label": "push to Bolt",
   "sfx": "whoosh",
   "opts": {
@@ -11,8 +11,8 @@
   }
  },
  {
-  "beat": 1.06,
-  "t": 1.06,
+  "beat": 0.98,
+  "t": 0.98,
   "label": "whip to cheetah",
   "sfx": "whoosh",
   "opts": {
@@ -23,8 +23,8 @@
   }
  },
  {
-  "beat": 1.45,
-  "t": 1.45,
+  "beat": 1.3,
+  "t": 1.3,
   "label": "pull out, arrow",
   "sfx": "whoosh",
   "opts": {
@@ -34,8 +34,8 @@
   }
  },
  {
-  "beat": 1.78,
-  "t": 1.78,
+  "beat": 1.64,
+  "t": 1.64,
   "label": "100 m label",
   "sfx": "pop",
   "opts": {
@@ -43,8 +43,8 @@
   }
  },
  {
-  "beat": 3.02,
-  "t": 3.02,
+  "beat": 2.48,
+  "t": 2.48,
   "label": "question mark",
   "sfx": "pop",
   "opts": {
@@ -52,8 +52,8 @@
   }
  },
  {
-  "beat": 3.55,
-  "t": 3.55,
+  "beat": 3,
+  "t": 3,
   "label": "into Bolt",
   "sfx": "whoosh",
   "opts": {
@@ -61,8 +61,8 @@
   }
  },
  {
-  "beat": 5.6,
-  "t": 5.6,
+  "beat": 4.54,
+  "t": 4.54,
   "label": "9.58 label",
   "sfx": "pop",
   "opts": {
@@ -70,18 +70,27 @@
   }
  },
  {
-  "beat": 8.46,
-  "t": 8.46,
-  "label": "Berlin 2009",
+  "beat": 6.78,
+  "t": 6.78,
+  "label": "Berlin",
   "sfx": "pop",
   "opts": {
    "pitch": "E6"
   }
  },
  {
-  "beat": 10.46,
-  "t": 10.46,
-  "label": "tight on legs",
+  "beat": 7.42,
+  "t": 7.42,
+  "label": "2009",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 8.38,
+  "t": 8.38,
+  "label": "tight",
   "sfx": "whoosh",
   "opts": {
    "len": 0.35,
@@ -90,8 +99,8 @@
   }
  },
  {
-  "beat": 11.36,
-  "t": 11.36,
+  "beat": 9.16,
+  "t": 9.16,
   "label": "speed lines",
   "sfx": "whoosh",
   "opts": {
@@ -101,8 +110,8 @@
   }
  },
  {
-  "beat": 12.1,
-  "t": 12.1,
+  "beat": 9.66,
+  "t": 9.66,
   "label": "45 km/h",
   "sfx": "pop",
   "opts": {
@@ -110,14 +119,14 @@
   }
  },
  {
-  "beat": 14.38,
-  "t": 14.38,
+  "beat": 11.56,
+  "t": 11.56,
   "label": "step counter",
   "sfx": "tick"
  },
  {
-  "beat": 16.58,
-  "t": 16.58,
+  "beat": 13.48,
+  "t": 13.48,
   "label": "41 steps",
   "sfx": "bell",
   "opts": {
@@ -125,8 +134,8 @@
   }
  },
  {
-  "beat": 17.25,
-  "t": 17.25,
+  "beat": 14.25,
+  "t": 14.25,
   "label": "push to podium",
   "sfx": "whoosh",
   "opts": {
@@ -136,8 +145,8 @@
   }
  },
  {
-  "beat": 17.32,
-  "t": 17.32,
+  "beat": 14.32,
+  "t": 14.32,
   "label": "#1",
   "sfx": "bell",
   "opts": {
@@ -145,8 +154,8 @@
   }
  },
  {
-  "beat": 19.65,
-  "t": 19.65,
+  "beat": 16.45,
+  "t": 16.45,
   "label": "into savanna",
   "sfx": "whoosh",
   "opts": {
@@ -156,8 +165,8 @@
   }
  },
  {
-  "beat": 20.84,
-  "t": 20.84,
+  "beat": 17.58,
+  "t": 17.58,
   "label": "blocks appear",
   "sfx": "pop",
   "opts": {
@@ -165,14 +174,14 @@
   }
  },
  {
-  "beat": 21.54,
-  "t": 21.54,
+  "beat": 18.14,
+  "t": 18.14,
   "label": "blocks crossed",
   "sfx": "thud"
  },
  {
-  "beat": 22.3,
-  "t": 22.3,
+  "beat": 18.8,
+  "t": 18.8,
   "label": "push to paw",
   "sfx": "whoosh",
   "opts": {
@@ -182,14 +191,14 @@
   }
  },
  {
-  "beat": 24.6,
-  "t": 24.6,
+  "beat": 20.68,
+  "t": 20.68,
   "label": "claws dig",
   "sfx": "thud"
  },
  {
-  "beat": 25.84,
-  "t": 25.84,
+  "beat": 21.78,
+  "t": 21.78,
   "label": "shoe slides in",
   "sfx": "whoosh",
   "opts": {
@@ -200,8 +209,8 @@
   }
  },
  {
-  "beat": 26.5,
-  "t": 26.5,
+  "beat": 22.32,
+  "t": 22.32,
   "label": "equals",
   "sfx": "pop",
   "opts": {
@@ -209,8 +218,8 @@
   }
  },
  {
-  "beat": 27.35,
-  "t": 27.35,
+  "beat": 23.15,
+  "t": 23.15,
   "label": "back to cheetah",
   "sfx": "whoosh",
   "opts": {
@@ -220,8 +229,8 @@
   }
  },
  {
-  "beat": 28.82,
-  "t": 28.82,
+  "beat": 24.38,
+  "t": 24.38,
   "label": "spring",
   "sfx": "boing",
   "opts": {
@@ -230,8 +239,8 @@
   }
  },
  {
-  "beat": 29.96,
-  "t": 29.96,
+  "beat": 25.26,
+  "t": 25.26,
   "label": "freeze stride",
   "sfx": "whoosh",
   "opts": {
@@ -241,8 +250,8 @@
   }
  },
  {
-  "beat": 30.98,
-  "t": 30.98,
+  "beat": 26.18,
+  "t": 26.18,
   "label": "7 m label",
   "sfx": "pop",
   "opts": {
@@ -250,8 +259,8 @@
   }
  },
  {
-  "beat": 32.36,
-  "t": 32.36,
+  "beat": 27.4,
+  "t": 27.4,
   "label": "to the tail",
   "sfx": "whoosh",
   "opts": {
@@ -261,8 +270,8 @@
   }
  },
  {
-  "beat": 33.48,
-  "t": 33.48,
+  "beat": 28.58,
+  "t": 28.58,
   "label": "rudder",
   "sfx": "pop",
   "opts": {
@@ -270,8 +279,8 @@
   }
  },
  {
-  "beat": 35.2,
-  "t": 35.2,
+  "beat": 30,
+  "t": 30,
   "label": "wipe down",
   "sfx": "whoosh",
   "opts": {
@@ -279,8 +288,8 @@
   }
  },
  {
-  "beat": 35.62,
-  "t": 35.62,
+  "beat": 30.46,
+  "t": 30.46,
   "label": "2012 label",
   "sfx": "pop",
   "opts": {
@@ -288,8 +297,8 @@
   }
  },
  {
-  "beat": 37.7,
-  "t": 37.7,
+  "beat": 32.28,
+  "t": 32.28,
   "label": "Sarah tag",
   "sfx": "pop",
   "opts": {
@@ -297,20 +306,38 @@
   }
  },
  {
-  "beat": 37.96,
-  "t": 37.96,
+  "beat": 32.72,
+  "t": 32.72,
   "label": "go",
   "sfx": "click"
  },
  {
-  "beat": 40.82,
-  "t": 40.82,
+  "beat": 35.12,
+  "t": 35.12,
   "label": "finish freeze",
   "sfx": "impact"
  },
  {
-  "beat": 43.58,
-  "t": 43.58,
+  "beat": 37.84,
+  "t": 37.84,
+  "label": "Bolt ~10 s",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 39.5,
+  "t": 39.5,
+  "label": "Sarah ~6 s",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 41.88,
+  "t": 41.88,
   "label": "pan back to Bolt",
   "sfx": "whoosh",
   "opts": {
@@ -321,8 +348,8 @@
   }
  },
  {
-  "beat": 45.06,
-  "t": 45.06,
+  "beat": 43.12,
+  "t": 43.12,
   "label": "halfway",
   "sfx": "pop",
   "opts": {
@@ -330,8 +357,8 @@
   }
  },
  {
-  "beat": 46.64,
-  "t": 46.64,
+  "beat": 44.44,
+  "t": 44.44,
   "label": "40 m label",
   "sfx": "pop",
   "opts": {
@@ -339,8 +366,8 @@
   }
  },
  {
-  "beat": 47.5,
-  "t": 47.5,
+  "beat": 45.2,
+  "t": 45.2,
   "label": "dumbfounded",
   "sfx": "boing",
   "opts": {
@@ -349,8 +376,8 @@
   }
  },
  {
-  "beat": 47.75,
-  "t": 47.75,
+  "beat": 45.45,
+  "t": 45.45,
   "label": "interrobang",
   "sfx": "pop",
   "opts": {
