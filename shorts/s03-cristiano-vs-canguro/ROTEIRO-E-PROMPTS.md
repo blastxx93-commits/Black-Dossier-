@@ -29,6 +29,7 @@ Cristiano celebra con un salto. El canguro lo hace sin calentar.
 ## Prompts para o Flow
 Ordem: gere primeiro **R0** e **K0**; depois use cada base como ingrediente nas poses do mesmo personagem.
 Retrato 9:16, corpo inteiro, fundo creme liso (#FAEBD7), sem chão, sem sombra, sem texto.
+**Ciclos de movimento**: a ordem dos nomes é a ordem em que as poses aparecem no vídeo (R2↔R3 alternam na corrida; R4→R9 é o salto completo; K2→K7 é um pulo completo que repete).
 **Regra das pernas**: em toda pose de movimento, diga qual perna é a mais próxima da câmera (ver R3/R4) e confira.
 
 ### R — Cristiano (caricatura)
@@ -36,29 +37,64 @@ Retrato 9:16, corpo inteiro, fundo creme liso (#FAEBD7), sem chão, sem sombra, 
 ```
 Flat vector cartoon character of a superstar Portuguese football striker: tall, very muscular athletic build, tanned skin, dark hair styled up with a sharp fade and a clean hairline, sharp jaw, well-groomed eyebrows, confident smile. Wearing a plain white football shirt with a big red number 7 on the back and sleeve, white shorts, white socks, black boots, no club crest, no logos, no sponsor. Full body, side view facing right, standing relaxed with chest out. A stylized caricature with its own face, not a portrait of a real person. Clean thin dark outlines, soft two-tone cel shading, detailed but simple, like a modern explainer animation. Plain flat cream background (#FAEBD7), no ground, no shadow, no text.
 ```
-**R1_agachado** (preparando o salto): *(ingrediente R0)*
+**R1_parado**: *(ingrediente R0)*
 ```
-Same character, full body side view facing right, crouched and loading for a big vertical jump: knees bent, arms swung back behind the body, eyes looking up at a ball above. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, standing still, weight on both feet, arms relaxed, looking up at a ball in the air. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**R2_subindo**: *(ingrediente R0)*
+
+**R2_corrida_a** (corrida de aproximação, lado A): *(ingrediente R0)*
 ```
-Same character, full body side view facing right, taking off for a header: body stretching upward, arms swinging up, the leg CLOSEST TO THE VIEWER bent with knee driven up, the far leg straight below. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, jogging forward into a jump: the leg CLOSEST TO THE VIEWER planted under the hips, the far leg (partly hidden, slightly darker) with knee swinging forward, near arm back, far arm forward. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**R3_cabeceio** (pico do salto): *(ingrediente R0)*
+
+**R3_corrida_b** (corrida, lado B: pernas trocadas): *(ingrediente R0)*
 ```
-Same character, full body side view facing right, at the very top of a huge jump heading a football: neck arched, forehead hitting a white ball, arms spread for balance, the leg CLOSEST TO THE VIEWER tucked up behind with knee bent, the far leg hanging straight. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, jogging forward: the leg CLOSEST TO THE VIEWER with knee swinging forward, the far leg (partly hidden, slightly darker) planted under the hips, near arm forward, far arm back. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**R4_aterrissando**: *(ingrediente R0)*
+
+**R4_carga** (agachamento profundo): *(ingrediente R0)*
 ```
-Same character, full body side view facing right, landing after a jump: knees bent absorbing the impact, arms out, the leg CLOSEST TO THE VIEWER slightly in front. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, loading for a huge vertical jump: deep crouch, both knees strongly bent, hips low, torso leaning forward, both arms swung far back behind the body, eyes on the ball above. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**R5_comemorando** (salto de comemoração): *(ingrediente R0)*
+
+**R5_impulso** (empurrando o chão): *(ingrediente R0)*
 ```
-Same character, full body, turned three-quarters toward the viewer, mid-air celebration jump with a spin, arms spread wide and down, chest out, big confident face. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, exploding off the ground: both legs almost straight pushing off the toes, body stretching up, both arms swinging forward and up past the face. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**R6_espantado** (final): *(ingrediente R0)*
+
+**R6_subindo** (subindo): *(ingrediente R0)*
 ```
-Same character, full body side view facing right, standing still in disbelief: hands on top of his head, eyes wide, mouth open, looking up. Face clearly visible, hands must not cover the face. Same style, plain cream background, no ground, no shadow, no text.
+Same character, full body side view facing right, rising in the air: the leg CLOSEST TO THE VIEWER bent with the knee driven up in front, the far leg straight below, both arms reaching up high, eyes on the ball. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R7_cabeceio** (ponto mais alto): *(ingrediente R0)*
+```
+Same character, full body side view facing right, at the very top of the jump heading a white football: neck snapping forward, forehead on the ball, arms spread wide for balance, the leg CLOSEST TO THE VIEWER folded up behind, the far leg hanging straight. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R8_descendo** (descendo): *(ingrediente R0)*
+```
+Same character, full body side view facing right, falling back down after the header: body upright, both legs reaching down slightly apart, arms coming down to the sides, satisfied face. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R9_pouso** (pouso amortecido): *(ingrediente R0)*
+```
+Same character, full body side view facing right, landing: both feet on the ground, knees bent absorbing the impact, arms out to the sides, torso slightly forward. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R10_comemora_a** (comemoração: giro no ar): *(ingrediente R0)*
+```
+Same character, full body side view facing right, turned three-quarters toward the viewer, mid-air spin jump of a famous goal celebration, legs together, arms starting to spread. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R11_comemora_b** (comemoração: pouso de braços abertos): *(ingrediente R0)*
+```
+Same character, full body side view facing right, turned three-quarters toward the viewer, landing the celebration with legs wide apart, arms spread wide and down, chest out, shouting with confidence. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**R12_espantado** (final): *(ingrediente R0)*
+```
+Same character, full body side view facing right, standing still in disbelief: hands on top of his head, eyes wide, mouth open, looking up. Face clearly visible, hands must not cover the face. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
 
 ### K — Canguru-vermelho
@@ -66,25 +102,49 @@ Same character, full body side view facing right, standing still in disbelief: h
 ```
 Flat vector cartoon illustration of a red kangaroo: reddish-brown fur, pale cream belly, long powerful hind legs, big feet, thick muscular tail, upright ears, friendly but confident face. Full body, side view facing right, standing upright resting on its tail. Clean thin dark outlines, soft two-tone cel shading, detailed but simple, like a modern explainer animation. Plain flat cream background (#FAEBD7), no ground, no shadow, no text.
 ```
-**K1_agachado**: *(ingrediente K0)*
+**K1_parado**: *(ingrediente K0)*
 ```
-Same kangaroo, full body side view facing right, crouched low before a jump: hind legs folded, body tilted forward, tail on the ground, eyes forward. Same style, plain cream background, no ground, no shadow, no text.
+Same kangaroo, full body side view facing right, standing upright resting on its tail, front paws relaxed, ears up. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**K2_decolando**: *(ingrediente K0)*
+
+**K2_carga** (agachado, carregando): *(ingrediente K0)*
 ```
-Same kangaroo, full body side view facing right, taking off: hind legs fully extended pushing off the toes, body angled upward, tail straight back, front paws tucked to the chest. Same style, plain cream background, no ground, no shadow, no text.
+Same kangaroo, full body side view facing right, crouched low before a hop: hind legs deeply folded, body tilted forward, thick tail pressed on the ground, front paws tucked. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**K3_voo** (salto alto): *(ingrediente K0)*
+
+**K3_decolagem** (empurrando): *(ingrediente K0)*
 ```
-Same kangaroo, full body side view facing right, flying high in the middle of a huge leap: body stretched, hind legs trailing behind, tail straight as a counterbalance, front paws tucked, ears back. Same style, plain cream background, no ground, no shadow, no text.
+Same kangaroo, full body side view facing right, taking off: both hind legs pushing off together with the toes, legs almost straight, body angled up about 45 degrees, tail straight back. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**K4_pousando**: *(ingrediente K0)*
+
+**K4_subida** (subindo): *(ingrediente K0)*
 ```
-Same kangaroo, full body side view facing right, about to land: big hind feet reaching forward under the body, tail lifted, body leaning back slightly. Same style, plain cream background, no ground, no shadow, no text.
+Same kangaroo, full body side view facing right, rising into the air: body nearly horizontal, both hind legs stretched behind, tail straight back as a counterweight, front paws tucked to the chest, ears back. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
-**K5_cola_apoio** (quinta pata): *(ingrediente K0)*
+
+**K5_pico** (ponto mais alto): *(ingrediente K0)*
 ```
-Same kangaroo, full body side view facing right, balancing its whole weight on its thick tail with both hind feet lifted off the ground in a playful pose. Same style, plain cream background, no ground, no shadow, no text.
+Same kangaroo, full body side view facing right, at the highest point of a big leap: body horizontal and stretched long, hind legs starting to swing forward, tail slightly raised. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**K6_descida** (descendo): *(ingrediente K0)*
+```
+Same kangaroo, full body side view facing right, coming down: big hind feet swinging forward under the body, tail lifted, body tilting back. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**K7_pouso** (tocando o chão): *(ingrediente K0)*
+```
+Same kangaroo, full body side view facing right, landing: both big hind feet hitting the ground together, knees bent absorbing the impact, tail curving down to touch the ground, body leaning forward ready for the next hop. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**K8_cola_apoio** (quinta pata): *(ingrediente K0)*
+```
+Same kangaroo, full body side view facing right, balancing its whole weight on its thick tail with both hind feet lifted off the ground in a playful pose. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
+```
+
+**K9_rapido** (corrida rápida, corpo esticado): *(ingrediente K0)*
+```
+Same kangaroo, full body side view facing right, bounding at top speed, very low and stretched, hind legs extended far behind, tail straight out, motion-ready. Same style, plain cream background, no ground, no shadow, no text, same size and scale as the base image.
 ```
 
 ### O — Objetos
