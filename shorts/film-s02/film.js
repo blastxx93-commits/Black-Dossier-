@@ -56,7 +56,7 @@ const HITS = [
 const S = (n) => `assets/sprites/${n}.png`;
 const IMAGES = {
   bStand: S('A0_base'), bSet: S('A2_agachado'), bRun1: S('A3_correndo1'), bRun2: S('A4_correndo2'), bRun3: S('A5_correndo3'),
-  bC1: S('A8_contato_a'), bP1: S('A9_impulso_a'), bF1: S('A10_voo_a'), bC2: S('A11_contato_b'),
+  bC1: S('A8_contato_a'), bP1: S('A9_impulso_a'), bF1: S('A10_voo_a'), bC2: S('A12_contato_perto'), bP2: S('A13_impulso_perto'),
   bWin: S('A6_comemorando'), bShock: S('A7_espantado'),
   cStand: S('B0_base'), cCrouch: S('B1_agachado'), cGather: S('B2_galope_encolhido'), cExt: S('B3_galope_esticado'), cMid: S('B4_galope_meio'), cTurn: S('B5_virando'),
   paw: S('C1_pata'), shoe: S('C2_sapatilha'), blocks: S('C3_tacos'), podium: S('C4_podio'),
@@ -72,12 +72,13 @@ function sprite(ctx, img, x, y, k, { sy = 1, rot = 0, a = 1, ax = 0.5 } = {}) {
   ctx.drawImage(img, -w * ax, -h, w, h); ctx.restore();
 }
 // full stride: contact -> push -> flight on one side, then the other side (wristband swaps arms)
-const RUN_B = ['bC1', 'bP1', 'bF1', 'bC2', 'bRun3', 'bRun2'];
-const RUN_B_LEAN = [0.14, 0.02, 0, 0.14, 0, 0];
-const RUN_B_BOB = [6, 0, -26, 6, 0, -22];
+// side B: near leg on the ground (contact, push); side A: far leg on the ground (contact, push, flight)
+const RUN_B = ['bC2', 'bP2', 'bC1', 'bP1', 'bF1'];
+const RUN_B_LEAN = [0.14, 0.04, 0.14, 0.02, 0];
+const RUN_B_BOB = [6, 0, 6, 0, -26];
 const RUN_C = ['cGather', 'cMid', 'cExt', 'cMid'];
 // pose name -> image + bob, from a running phase (cycles)
-function boltRun(cyc) { const i = Math.floor(((cyc % 1) + 1) % 1 * 6); return { img: IMG[RUN_B[i]], bob: RUN_B_BOB[i], rot: RUN_B_LEAN[i] }; }
+function boltRun(cyc) { const i = Math.floor(((cyc % 1) + 1) % 1 * RUN_B.length); return { img: IMG[RUN_B[i]], bob: RUN_B_BOB[i], rot: RUN_B_LEAN[i] }; }
 function catRun(cyc) { const i = Math.floor(((cyc % 1) + 1) % 1 * 4); return { img: IMG[RUN_C[i]], bob: i === 2 ? -40 : i === 0 ? -18 : 0, key: RUN_C[i] }; }
 // hop between two poses: a tiny squash so pose swaps read as motion, not a cut
 const swapSquash = (t, ts) => 1 - 0.06 * Math.exp(-Math.max(0, t - ts) * 14) * (t >= ts ? 1 : 0);
