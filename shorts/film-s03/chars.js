@@ -13,6 +13,8 @@ export const C = {
   sky: '#FCEFDC', stand: '#6B7A99', standDark: '#566381',
 };
 export const DISPLAY = 'Display';
+// per-video theme: each short picks its own caption / measure / accent colours
+export const THEME = { caption: '#FFFFFF', measure: '#38E1F0', glow: 'rgba(56,225,240,0.3)' };
 // ------------------------------------------------------------------ small helpers
 export const P = (x, y) => ({ x, y });
 export const add = (a, b) => P(a.x + b.x, a.y + b.y);
@@ -385,10 +387,10 @@ export function measure(ctx, x0, x1, y, k) {
   if (k <= 0) return;
   const xe = lerp(x0, x1, k);
   ctx.save(); ctx.lineCap = 'round';
-  ctx.strokeStyle = 'rgba(56,225,240,0.3)'; ctx.lineWidth = 34; ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(xe, y); ctx.stroke();
-  ctx.strokeStyle = C.cyan; ctx.lineWidth = 14; ctx.stroke();
+  ctx.strokeStyle = THEME.glow; ctx.lineWidth = 34; ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(xe, y); ctx.stroke();
+  ctx.strokeStyle = THEME.measure; ctx.lineWidth = 14; ctx.stroke();
   ctx.strokeStyle = '#E9FDFF'; ctx.lineWidth = 4; ctx.stroke();
-  ctx.lineWidth = 12; ctx.strokeStyle = C.cyan;
+  ctx.lineWidth = 12; ctx.strokeStyle = THEME.measure;
   for (const xx of [x0, xe]) { ctx.beginPath(); ctx.moveTo(xx, y - 30); ctx.lineTo(xx, y + 30); ctx.stroke(); }
   ctx.restore();
 }
@@ -400,7 +402,7 @@ export function captions(ctx, t, WORDS, VO_END) {
   if (i < 0) return;
   const w = WORDS[i][0];
   const k = E.outBack(prog(t, WORDS[i][1] - 0.02, WORDS[i][1] + 0.1), 2.5);
-  outlined(ctx, w, W / 2, H * 0.775, 118, '#fff', lerp(0.75, 1, k));
+  outlined(ctx, w, W / 2, H * 0.775, 118, THEME.caption, lerp(0.75, 1, k));
 }
 
 // grandstand + crowd behind the track, parallax 0.55 (drawn in world coords)

@@ -34,3 +34,9 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
 - `outlined` / `popScale`: rótulos e legendas no estilo da referência (Lilita One, contorno preto, sombra).
 - `measure`: barra ciano de medição; `arrowH`: seta vermelha que cresce.
 - `captions`: uma palavra por vez, com o tempo de cada palavra vindo da transcrição.
+
+## Regra: cada Short com identidade própria
+- Cenário diferente a cada vídeo (S02: estádio + savana amarela; S03: estádio + outback australiano + pista azul).
+- Paleta própria em `THEME`/`PAL` no film.js: cor da legenda, do "?", das setas e das réguas de medida.
+  S02: legenda branca, "?" amarelo, setas vermelhas, réguas ciano. S03: legenda amarela, "?" roxo, setas azuis, réguas rosa.
+- Imagens do Flow que vierem com objetos desenhados (ex.: bola) têm o objeto apagado: o objeto é animado em código.

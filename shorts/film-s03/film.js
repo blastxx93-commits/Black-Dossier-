@@ -1,10 +1,13 @@
 // Cristiano vs Canguro (ES): Flow illustrations animated in code. 9:16, 46.6 s, 1 unit = 1 s.
 import * as M from './lib/motion.js';
-import { C, P, smooth, shadow, drawStands, drawSavanna, withCam, toScreen, camMoves, outlined, popScale, measure, captions } from './chars.js';
+import { C, THEME, P, smooth, shadow, drawStands, withCam, toScreen, camMoves, outlined, popScale, measure, captions } from './chars.js';
 import { WORDS, VO_END } from './words.js';
 
 const { W, H, E, prog, lerp, clamp, font, mulberry32, TAU } = M;
 
+// S03 palette (different from S02): yellow captions, purple '?', blue arrows, pink measures, blue track
+const PAL = { q: '#9B5CFF', arrow: '#2F80FF', label: '#FF4FA3', gold: '#FFE14D' };
+Object.assign(THEME, { caption: '#FFE14D', measure: '#FF4FA3', glow: 'rgba(255,79,163,0.3)' });
 const T = { rec: 3.9, sav: 15.15, tendon: 17.35, tail: 23.9, stats: 27.3, record: 34.15, end: 42.3, fin: 46.6 };
 
 const HITS = [
@@ -73,6 +76,29 @@ function hop(p, height) {
 }
 
 // ------------------------------------------------------------------ worlds
+// Australian outback: blue sky, red earth, a big red rock on the horizon, eucalyptus trees (parallax)
+function drawOutback(ctx, scroll, horizonY) {
+  const g = ctx.createLinearGradient(0, 0, 0, horizonY);
+  g.addColorStop(0, '#5DB7F0'); g.addColorStop(1, '#BFE6FA');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // clouds
+  for (let i = 0; i < 4; i++) { const cx = ((i * 420 - scroll * 0.05) % (W + 600) + W + 600) % (W + 600) - 300, cy = horizonY - 620 + (i % 2) * 120;
+    ctx.fillStyle = 'rgba(255,255,255,0.9)'; for (const [dx, r] of [[0, 60], [60, 80], [130, 55]]) { ctx.beginPath(); ctx.arc(cx + dx, cy, r, 0, TAU); ctx.fill(); } }
+  // the big rock
+  const rx = W * 0.62 - (scroll * 0.04) % 2000;
+  ctx.fillStyle = '#C4552F'; ctx.beginPath(); ctx.moveTo(rx - 360, horizonY); ctx.quadraticCurveTo(rx - 320, horizonY - 170, rx - 120, horizonY - 190); ctx.lineTo(rx + 180, horizonY - 180); ctx.quadraticCurveTo(rx + 330, horizonY - 150, rx + 380, horizonY); ctx.fill();
+  ctx.fillStyle = '#A8452A'; for (let k = 0; k < 5; k++) ctx.fillRect(rx - 200 + k * 90, horizonY - 170, 10, 160);
+  // eucalyptus
+  const span = 820, off = (scroll * 0.35) % span;
+  for (let i = -1; i < 3; i++) {
+    const x = i * span - off + 120 + (i % 2) * 300, y = horizonY + 6, s = i % 2 ? 0.75 : 1;
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    ctx.strokeStyle = '#EDE3D1'; ctx.lineWidth = 18; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-10, -120, 10, -230); ctx.moveTo(4, -150); ctx.lineTo(-60, -230); ctx.stroke();
+    ctx.fillStyle = '#6E9A55'; for (const [a, b, r] of [[10, -260, 70], [-60, -240, 55], [60, -230, 50]]) { ctx.beginPath(); ctx.arc(a, b, r, 0, TAU); ctx.fill(); }
+    ctx.restore();
+  }
+}
 function drawPitch(ctx, cam, { goal = false } = {}) {
   const x0 = cam.x - W / cam.z, x1 = cam.x + W / cam.z;
   ctx.fillStyle = C.cream; ctx.fillRect(x0, -5000, x1 - x0, 5000);
@@ -86,9 +112,9 @@ function measureV(ctx, x, y0, y1, k) {
   if (k <= 0) return;
   const ye = lerp(y0, y1, k);
   ctx.save(); ctx.lineCap = 'round';
-  ctx.strokeStyle = 'rgba(56,225,240,0.3)'; ctx.lineWidth = 34; ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x, ye); ctx.stroke();
-  ctx.strokeStyle = C.cyan; ctx.lineWidth = 14; ctx.stroke(); ctx.strokeStyle = '#E9FDFF'; ctx.lineWidth = 4; ctx.stroke();
-  ctx.lineWidth = 12; ctx.strokeStyle = C.cyan;
+  ctx.strokeStyle = THEME.glow; ctx.lineWidth = 34; ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x, ye); ctx.stroke();
+  ctx.strokeStyle = PAL.label; ctx.lineWidth = 14; ctx.stroke(); ctx.strokeStyle = '#E9FDFF'; ctx.lineWidth = 4; ctx.stroke();
+  ctx.lineWidth = 12; ctx.strokeStyle = PAL.label;
   for (const yy of [y0, ye]) { ctx.beginPath(); ctx.moveTo(x - 30, yy); ctx.lineTo(x + 30, yy); ctx.stroke(); }
   ctx.restore();
 }
@@ -101,12 +127,12 @@ function arrowUp(ctx, x, y0, y1, w, col) {
 }
 function savGround(ctx, cam, scroll) {
   const x0 = cam.x - W / cam.z, x1 = cam.x + W / cam.z;
-  ctx.fillStyle = C.savGround; ctx.fillRect(x0, 0, x1 - x0, 3000);
-  ctx.fillStyle = '#D79A3D'; ctx.fillRect(x0, 0, x1 - x0, 12);
+  ctx.fillStyle = '#D9763E'; ctx.fillRect(x0, 0, x1 - x0, 3000);
+  ctx.fillStyle = '#B85A2C'; ctx.fillRect(x0, 0, x1 - x0, 12);
   for (let i = -20; i < 40; i++) {
     const gx = i * 260 - (scroll % 260);
     if (gx < x0 - 100 || gx > x1 + 100) continue;
-    ctx.strokeStyle = '#C98A2E'; ctx.lineWidth = 8; ctx.lineCap = 'round';
+    ctx.strokeStyle = '#8E9B4A'; ctx.lineWidth = 8; ctx.lineCap = 'round';
     ctx.beginPath(); ctx.moveTo(gx, 40); ctx.lineTo(gx - 14, 6); ctx.moveTo(gx + 10, 40); ctx.lineTo(gx + 12, 0); ctx.moveTo(gx + 20, 40); ctx.lineTo(gx + 34, 10); ctx.stroke();
   }
 }
@@ -132,9 +158,9 @@ function sceneQ(ctx, t) {
     if (t > 2.4) { ck = jump < 0.5 ? 'R6' : 'R7'; kk = hop(0.17 + jump * 0.66, 0).key; lift = -Math.sin(Math.PI * jump) * 160; }
     cris(ctx, ck, -170, 110, t, crouch ? 1.54 : -9, 1, lift);
     roo(ctx, kk, 360, 130, t, crouch ? 1.54 : -9, 1, lift * 1.6);
-    arrowUp(ctx, 100, 60, lerp(60, -760, E.outCubic(prog(t, 2.02, 2.5))), 30, C.red);
+    arrowUp(ctx, 100, 60, lerp(60, -760, E.outCubic(prog(t, 2.02, 2.5))), 30, PAL.arrow);
   });
-  outlined(ctx, '?', W / 2, H * 0.17, 300, C.gold, popScale(t, 3.0, 3.75), 0.12 * Math.sin(t * 9));
+  outlined(ctx, '?', W / 2, H * 0.17, 300, PAL.q, popScale(t, 3.0, 3.75), 0.12 * Math.sin(t * 9));
 }
 
 // ================================================================== REC: the Sampdoria header
@@ -161,11 +187,15 @@ function sceneRec(ctx, t) {
   withCam(ctx, cam, () => {
     drawPitch(ctx, cam, { goal: true });
     // ball: arrives on a cross, meets the head at 8.36, then flies to goal
-    if (t > 6.0 && t < 9.6) {
-      const tb = t < 8.36 ? prog(t, 6.0, 8.36) : 0;
-      const bx = t < 8.36 ? lerp(-500, x + 70, tb) : lerp(x + 70, 1350, prog(t, 8.36, 9.0));
-      const by = t < 8.36 ? lerp(-300, -420, tb) - Math.sin(Math.PI * tb) * 260 : lerp(-420, -60, prog(t, 8.36, 9.0));
-      sprite(ctx, IMG.O1, bx, by + 30, 0.11, { rot: t * 9 });
+    // header contact point = forehead of R7 (image px 540,95), in world coords
+    const kR = K_R, hx = x + (540 - IMG.R7.width / 2) * kR, hy = 110 + lift - (IMG.R7.height - 95) * kR;
+    const HIT = 8.36;
+    if (t > 7.2 && t < 9.5) {
+      let bx, by;
+      if (t < HIT) { const p = E.inQuad(prog(t, 7.2, HIT)); bx = lerp(hx + 950, hx + 34, p); by = lerp(hy - 520, hy, p) - Math.sin(Math.PI * p) * 180; }
+      else { const p = E.outQuad(prog(t, HIT, 9.1)); bx = lerp(hx + 34, 1350, p); by = lerp(hy, -10, p); }
+      const squash = Math.exp(-Math.max(0, t - HIT) * 25) * (t >= HIT ? 1 : 0);
+      sprite(ctx, IMG.O1, bx, by + 40, 0.15, { rot: t * 9, sy: 1 - 0.25 * squash });
     }
     cris(ctx, key, x, 110, t, ts, 1, lift);
     // 71 cm: feet off the ground ; 2.56 m: ground to head height
@@ -178,10 +208,10 @@ function sceneRec(ctx, t) {
     for (let i = 0; i < 14; i++) { const ts2 = 13.44 + r() * 1.5, fx = r() * W, fy = H * (0.1 + r() * 0.3), a = Math.exp(-Math.max(0, t - ts2) * 10) * (t > ts2 ? 1 : 0); if (a > 0.02) { ctx.beginPath(); ctx.arc(fx, fy, 50, 0, TAU); ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.fill(); } }
   }
   const ps = (k) => (k.x ? k : k);
-  outlined(ctx, '2019', W / 2, H * 0.14, 200, C.gold, popScale(t, 4.12, 6.1));
+  outlined(ctx, '2019', W / 2, H * 0.14, 200, PAL.gold, popScale(t, 4.12, 6.1));
   outlined(ctx, 'VS SAMPDORIA', W / 2, H * 0.22, 110, '#fff', popScale(t, 5.5, 6.1));
   outlined(ctx, '71 CM', W * 0.3, H * 0.2, 170, '#fff', popScale(t, 6.96, 8.9));
-  outlined(ctx, '2.56 M', W / 2, H * 0.14, 200, C.gold, popScale(t, 9.38, 11.0));
+  outlined(ctx, '2.56 M', W / 2, H * 0.14, 200, PAL.gold, popScale(t, 9.38, 11.0));
   outlined(ctx, '¡A VOLAR!', W / 2, H * 0.15, 160, '#fff', popScale(t, 12.42, 13.3), 0.06 * Math.sin(t * 7));
 }
 
@@ -193,13 +223,13 @@ function sceneSav(ctx, t) {
   const h = still ? { key: 'K1', lift: 0 } : hop(((t - 16.3) * 1.6) % 1, 230);
   const scroll = still ? 0 : (t - 16.3) * 900;
   const cam = camMoves(t, [0, -260, 1.0], [[T.sav, 16.2, 0, -280, 1.15, E.inOutSine], [16.2, 16.6, 60, -330, 0.85]]);
-  drawSavanna(ctx, scroll, (0 - cam.y) * cam.z + H * 0.47 - 40);
+  drawOutback(ctx, scroll, (0 - cam.y) * cam.z + H * 0.47 - 40);
   withCam(ctx, cam, () => {
     savGround(ctx, cam, scroll);
     roo(ctx, h.key, 0, 6, t, -9, 1.1, h.lift);
   });
   const no = popScale(t, 16.16, 17.2);
-  if (no > 0) outlined(ctx, 'SIN IMPULSO', W / 2, H * 0.16, 140, C.gold, no);
+  if (no > 0) outlined(ctx, 'SIN IMPULSO', W / 2, H * 0.16, 140, PAL.gold, no);
 }
 function sceneTendon(ctx, t) {
   ctx.fillStyle = C.cream; ctx.fillRect(0, 0, W, H);
@@ -214,16 +244,16 @@ function sceneTendon(ctx, t) {
     for (let i = 0; i < 10; i++) {
       const a = r() * TAU, rr = 160 + r() * 140, pp = ((t * 1.8 + r()) % 1), inward = k > 0.5;
       const d = inward ? rr * (1 - pp) : rr * pp, cx = W * 0.5 + 40, cy = H * 0.6;
-      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * d, cy + Math.sin(a) * d * 0.6, 10, 0, TAU); ctx.fillStyle = `rgba(56,225,240,${0.9 * (1 - Math.abs(pp - 0.5))})`; ctx.fill();
+      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * d, cy + Math.sin(a) * d * 0.6, 10, 0, TAU); ctx.fillStyle = `rgba(255,79,163,${0.9 * (1 - Math.abs(pp - 0.5))})`; ctx.fill();
     }
   }
   ctx.restore();
   outlined(ctx, 'RESORTES', W / 2, H * 0.12, 170, '#fff', popScale(t, 19.56, 23.6));
-  outlined(ctx, '+ ENERGÍA', W / 2, H * 0.2, 130, C.cyan, popScale(t, 21.16, 23.6));
+  outlined(ctx, '+ ENERGÍA', W / 2, H * 0.2, 130, PAL.label, popScale(t, 21.16, 23.6));
 }
 function sceneTail(ctx, t) {
   const cam = camMoves(t, [-60, -300, 1.2], [[T.tail, 25.5, -100, -260, 1.35, E.inOutSine], [25.5, 26.0, -40, -320, 1.0]]);
-  drawSavanna(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
+  drawOutback(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
   withCam(ctx, cam, () => {
     savGround(ctx, cam, 0);
     const k = t < 24.9 ? 'K1' : 'K8';
@@ -232,9 +262,9 @@ function sceneTail(ctx, t) {
     sprite(ctx, IMG[k], 0, 6, K_K * 1.2, { rot: wob, sy: pop(t, 24.9) });
     // highlight the tail
     const ha = smooth(prog(t, 24.1, 24.4));
-    if (ha > 0) { ctx.save(); ctx.globalAlpha = ha; ctx.beginPath(); ctx.ellipse(-170, -110, 130, 120, -0.3, 0, TAU); ctx.lineWidth = 12; ctx.strokeStyle = C.cyan; ctx.setLineDash([30, 20]); ctx.lineDashOffset = -t * 120; ctx.stroke(); ctx.restore(); }
+    if (ha > 0) { ctx.save(); ctx.globalAlpha = ha; ctx.beginPath(); ctx.ellipse(-170, -110, 130, 120, -0.3, 0, TAU); ctx.lineWidth = 12; ctx.strokeStyle = PAL.label; ctx.setLineDash([30, 20]); ctx.lineDashOffset = -t * 120; ctx.stroke(); ctx.restore(); }
   });
-  outlined(ctx, 'QUINTA PATA', W / 2, H * 0.15, 150, C.gold, popScale(t, 25.66, 27.2));
+  outlined(ctx, 'QUINTA PATA', W / 2, H * 0.15, 150, PAL.gold, popScale(t, 25.66, 27.2));
 }
 
 // ================================================================== STATS: 2 m, 9 m, 50 km/h
@@ -245,7 +275,7 @@ function sceneStats(ctx, t) {
     const p = clamp((t - 28.4) / 1.2), hh = hop(p < 1 && t > 28.4 ? 0.1 + p * 0.8 : 0, 470);
     const x = t < 28.4 ? -500 + (t - 27.3) * 300 : lerp(-170, 330, p);
     cam = camMoves(t, [0, -330, 0.95], [[27.3, 29.9, 40, -350, 1.02, E.linear]]);
-    drawSavanna(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
+    drawOutback(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
     withCam(ctx, cam, () => {
       savGround(ctx, cam, 0);
       // 2 m bar (kangaroo-scale: ~ its standing height)
@@ -261,7 +291,7 @@ function sceneStats(ctx, t) {
     const hh = hop(0.1 + p * 0.85, 300);
     const x = lerp(-460, 460, E.inOutSine(p));
     cam = camMoves(t, [0, -280, 0.6], [[29.9, 31.85, 0, -290, 0.62, E.linear]]);
-    drawSavanna(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
+    drawOutback(ctx, 0, (0 - cam.y) * cam.z + H * 0.47 - 40);
     withCam(ctx, cam, () => {
       savGround(ctx, cam, 0);
       ctx.fillStyle = '#A86F24';
@@ -269,18 +299,18 @@ function sceneStats(ctx, t) {
       measure(ctx, -460, 460, 90, E.inOutCubic(prog(t, 30.3, 30.9)));
       roo(ctx, hh.key, x, 6, t, -9, 1, hh.lift);
     });
-    outlined(ctx, '9 M', W / 2, H * 0.16, 220, C.gold, popScale(t, 30.24, 31.8));
+    outlined(ctx, '9 M', W / 2, H * 0.16, 220, PAL.gold, popScale(t, 30.24, 31.8));
   } else {
     scroll = (t - 31.85) * 1800;
     cam = camMoves(t, [0, -200, 1.1], [[31.85, 34.2, 40, -200, 1.2, E.linear]]);
-    drawSavanna(ctx, scroll, (0 - cam.y) * cam.z + H * 0.47 - 40);
+    drawOutback(ctx, scroll, (0 - cam.y) * cam.z + H * 0.47 - 40);
     withCam(ctx, cam, () => {
       savGround(ctx, cam, scroll);
       speedLines(ctx, t, 0, -150, prog(t, 31.9, 32.2));
       const b = Math.floor(t * 8) % 2;
       roo(ctx, b ? 'K9' : 'K4', 0, 6, t, -9, 1.05, -40 - b * 30);
     });
-    outlined(ctx, '50+ KM/H', W / 2, H * 0.16, 180, C.gold, popScale(t, 32.56, 34.1));
+    outlined(ctx, '50+ KM/H', W / 2, H * 0.16, 180, PAL.gold, popScale(t, 32.56, 34.1));
   }
 }
 
@@ -297,7 +327,7 @@ function sceneRecord(ctx, t) {
   withCam(ctx, cam, () => {
     ctx.fillStyle = C.cream; ctx.fillRect(x0, -5000, x1 - x0, 5000);
     drawStands(ctx, cam, x0, x1);
-    ctx.fillStyle = C.track; ctx.fillRect(x0, -90, x1 - x0, 3000);
+    ctx.fillStyle = '#3E6FB8'; ctx.fillRect(x0, -90, x1 - x0, 3000);
     ctx.fillStyle = '#F2D79B'; ctx.fillRect(-40, -20, 15 * MP, 90);   // sand pit
     ctx.fillStyle = '#fff'; ctx.fillRect(-46, -90, 12, 160);          // take-off board
     // distance ticks every metre
@@ -305,16 +335,16 @@ function sceneRecord(ctx, t) {
     for (let m = 1; m <= 14; m++) ctx.fillRect(m * MP - 2, 70, 4, m % 5 ? 14 : 28);
     // human world record flag at 8.95 m
     const fk = popScale(t, 40.34, 42.25);
-    if (fk > 0) { ctx.save(); ctx.translate(8.95 * MP, -20); ctx.scale(1, fk); ctx.fillStyle = '#fff'; ctx.fillRect(-5, -260, 10, 260); ctx.fillStyle = C.gold; ctx.beginPath(); ctx.moveTo(5, -260); ctx.lineTo(90, -230); ctx.lineTo(5, -200); ctx.fill(); ctx.restore(); }
+    if (fk > 0) { ctx.save(); ctx.translate(8.95 * MP, -20); ctx.scale(1, fk); ctx.fillStyle = '#fff'; ctx.fillRect(-5, -260, 10, 260); ctx.fillStyle = PAL.gold; ctx.beginPath(); ctx.moveTo(5, -260); ctx.lineTo(90, -230); ctx.lineTo(5, -200); ctx.fill(); ctx.restore(); }
     measure(ctx, 0, 12.8 * MP, -440, E.inOutCubic(prog(t, 37.0, 37.6)));
     if (t > 39.22) { ctx.globalAlpha = Math.min(1, popScale(t, 39.22, 42.25)); measure(ctx, 8.95 * MP, 12.8 * MP, -330, E.inOutCubic(prog(t, 39.22, 39.6))); ctx.globalAlpha = 1; }
     roo(ctx, hh.key, x, 40, t, -9, 1, hh.lift);
   });
   const l1 = toScreen(cam, P(6.4 * MP, -560)), l2 = toScreen(cam, P(8.95 * MP, -380)), l3 = toScreen(cam, P(10.9 * MP, -230));
   outlined(ctx, 'RÉCORD', W / 2, H * 0.13, 150, '#fff', popScale(t, 34.48, 36.3));
-  outlined(ctx, '12.8 M', l1.x, l1.y, 190, C.gold, popScale(t, 36.86, 42.25));
+  outlined(ctx, '12.8 M', l1.x, l1.y, 190, PAL.gold, popScale(t, 36.86, 42.25));
   outlined(ctx, 'HUMANO 8.95', clamp(l2.x, W * 0.3, W * 0.7), H * 0.24, 100, '#fff', popScale(t, 40.34, 42.25));
-  outlined(ctx, '+4 M', l3.x, l3.y, 140, C.cyan, popScale(t, 39.22, 42.25));
+  outlined(ctx, '+4 M', l3.x, l3.y, 140, PAL.label, popScale(t, 39.22, 42.25));
 }
 
 // ================================================================== END: he celebrates, it just hops
@@ -328,8 +358,8 @@ function sceneEnd(ctx, t) {
     cris(ctx, key, -60, 110, t, ts);
     if (t > 44.08) { const p = (t - 44.08) * 1.6; const hh = hop(p % 1, 280); roo(ctx, hh.key, lerp(-900, 900, clamp((t - 44.08) / 2.2)), 140, t, -9, 1, hh.lift); }
   });
-  if (t > 45.04) { const hp = toScreen(cam, P(120, -560)); outlined(ctx, '?!', hp.x, hp.y, 200, C.gold, E.outBack(prog(t, 45.04, 45.25), 2.5), 0.15 + 0.05 * Math.sin(t * 14)); }
-  outlined(ctx, 'SIN CALENTAR', W / 2, H * 0.14, 140, C.gold, popScale(t, 44.84, 46.5));
+  if (t > 45.04) { const hp = toScreen(cam, P(120, -560)); outlined(ctx, '?!', hp.x, hp.y, 200, PAL.gold, E.outBack(prog(t, 45.04, 45.25), 2.5), 0.15 + 0.05 * Math.sin(t * 14)); }
+  outlined(ctx, 'SIN CALENTAR', W / 2, H * 0.14, 140, PAL.gold, popScale(t, 44.84, 46.5));
 }
 
 // ================================================================== edit
