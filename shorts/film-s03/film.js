@@ -19,9 +19,9 @@ const HITS = [
   [3.9, 'into the pitch', 'whoosh', { len: 0.3 }],
   [4.12, '2019', 'pop', { pitch: 'A5' }],
   [5.5, 'Sampdoria', 'pop', { pitch: 'E6' }],
-  [6.2, 'take-off', 'whoosh', { len: 0.4, from: 400, to: 2200 }],
-  [6.96, '71 cm', 'pop', { pitch: 'A5' }],
-  [8.36, 'header', 'thud'],
+  [7.25, 'take-off', 'whoosh', { len: 0.4, from: 400, to: 2200 }],
+  [7.6, '71 cm', 'pop', { pitch: 'A5' }],
+  [8.0, 'header', 'thud'],
   [9.38, '2.56 m', 'pop', { pitch: 'D6' }],
   [10.9, 'landing', 'thud'],
   [13.44, 'flashes', 'crash', { len: 0.8 }],
@@ -166,16 +166,16 @@ function sceneQ(ctx, t) {
 // ================================================================== REC: the Sampdoria header
 function sceneRec(ctx, t) {
   // approach run then the jump: R2/R3 alternate, then R4..R9
-  const runX = (tt) => Math.min(tt, 6.2) * 0 + clamp((tt - T.rec) / (6.2 - T.rec)) * 520;
+  const runX = (tt) => Math.min(tt, 6.2) * 0 + clamp((tt - T.rec) / (7.0 - T.rec)) * 520;
   const x = runX(t);
   let key = 'R2', lift = 0, ts = -9;
-  if (t < 6.2) { key = Math.floor((t - T.rec) * 6) % 2 ? 'R3' : 'R2'; lift = -Math.abs(Math.sin((t - T.rec) * Math.PI * 6)) * 10; }
+  if (t < 7.0) { key = Math.floor((t - T.rec) * 6) % 2 ? 'R3' : 'R2'; lift = -Math.abs(Math.sin((t - T.rec) * Math.PI * 6)) * 10; }
   else {
     // jump timeline (seconds): load 6.2, push 6.45, rise 6.7, peak 7.1-10.4 (hang, slow-mo), descend 10.45, land 10.9
-    const J = [[6.2, 'R4'], [6.45, 'R5'], [6.7, 'R6'], [7.1, 'R7'], [10.45, 'R8'], [10.9, 'R9'], [11.6, 'R1']];
+    const J = [[7.0, 'R4'], [7.25, 'R5'], [7.5, 'R6'], [7.9, 'R7'], [10.45, 'R8'], [10.9, 'R9'], [11.6, 'R1']];
     for (const [a, k] of J) if (t >= a) { key = k; ts = a; }
-    const up = E.outCubic(prog(t, 6.45, 7.1)), down = E.inCubic(prog(t, 10.4, 10.9));
-    lift = -260 * up * (1 - down) - 18 * Math.sin((t - 7.1) * 2) * (t > 7.1 && t < 10.4 ? 1 : 0);
+    const up = E.outCubic(prog(t, 7.25, 7.9)), down = E.inCubic(prog(t, 10.4, 10.9));
+    lift = -260 * up * (1 - down) - 18 * Math.sin((t - 7.9) * 2) * (t > 7.9 && t < 10.4 ? 1 : 0);
   }
   if (t > 13.3) { key = t < 13.9 ? 'R10' : 'R11'; ts = t < 13.9 ? 13.3 : 13.9; lift = t < 13.9 ? -120 * Math.sin(Math.PI * prog(t, 13.3, 13.9)) : 0; }
   const cam = camMoves(t, [80, -300, 1.2], [
@@ -189,17 +189,17 @@ function sceneRec(ctx, t) {
     // ball: arrives on a cross, meets the head at 8.36, then flies to goal
     // header contact point = forehead of R7 (image px 540,95), in world coords
     const kR = K_R, hx = x + (540 - IMG.R7.width / 2) * kR, hy = 110 + lift - (IMG.R7.height - 95) * kR;
-    const HIT = 8.36;
-    if (t > 7.2 && t < 9.5) {
+    const HIT = 8.0;   // ball meets the forehead right as the heading pose starts
+    if (t > 7.0 && t < 9.5) {
       let bx, by;
-      if (t < HIT) { const p = E.inQuad(prog(t, 7.2, HIT)); bx = lerp(hx + 950, hx + 34, p); by = lerp(hy - 520, hy, p) - Math.sin(Math.PI * p) * 180; }
+      if (t < HIT) { const p = E.inQuad(prog(t, 7.0, HIT)); bx = lerp(hx + 950, hx + 34, p); by = lerp(hy - 520, hy, p) - Math.sin(Math.PI * p) * 180; }
       else { const p = E.outQuad(prog(t, HIT, 9.1)); bx = lerp(hx + 34, 1350, p); by = lerp(hy, -10, p); }
       const squash = Math.exp(-Math.max(0, t - HIT) * 25) * (t >= HIT ? 1 : 0);
       sprite(ctx, IMG.O1, bx, by + 40, 0.15, { rot: t * 9, sy: 1 - 0.25 * squash });
     }
     cris(ctx, key, x, 110, t, ts, 1, lift);
     // 71 cm: feet off the ground ; 2.56 m: ground to head height
-    measureV(ctx, x - 190, 110, 110 - 260, E.inOutCubic(prog(t, 6.96, 7.4)) * (1 - prog(t, 9.0, 9.2)));
+    measureV(ctx, x - 190, 110, 110 - 260, E.inOutCubic(prog(t, 7.6, 7.95)) * (1 - prog(t, 9.2, 9.4)));
     measureV(ctx, x + 230, 110, -640, E.inOutCubic(prog(t, 9.38, 9.9)) * (1 - prog(t, 11.0, 11.2)));
   });
   // camera flashes around the stadium for "dio la vuelta al mundo"
@@ -210,7 +210,7 @@ function sceneRec(ctx, t) {
   const ps = (k) => (k.x ? k : k);
   outlined(ctx, '2019', W / 2, H * 0.14, 200, PAL.gold, popScale(t, 4.12, 6.1));
   outlined(ctx, 'VS SAMPDORIA', W / 2, H * 0.22, 110, '#fff', popScale(t, 5.5, 6.1));
-  outlined(ctx, '71 CM', W * 0.3, H * 0.2, 170, '#fff', popScale(t, 6.96, 8.9));
+  outlined(ctx, '71 CM', W * 0.3, H * 0.2, 170, '#fff', popScale(t, 7.6, 9.2));
   outlined(ctx, '2.56 M', W / 2, H * 0.14, 200, PAL.gold, popScale(t, 9.38, 11.0));
   outlined(ctx, '¡A VOLAR!', W / 2, H * 0.15, 160, '#fff', popScale(t, 12.42, 13.3), 0.06 * Math.sin(t * 7));
 }

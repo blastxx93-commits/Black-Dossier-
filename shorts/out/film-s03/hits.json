@@ -79,8 +79,8 @@
   }
  },
  {
-  "beat": 6.2,
-  "t": 6.2,
+  "beat": 7.25,
+  "t": 7.25,
   "label": "take-off",
   "sfx": "whoosh",
   "opts": {
@@ -90,8 +90,8 @@
   }
  },
  {
-  "beat": 6.96,
-  "t": 6.96,
+  "beat": 7.6,
+  "t": 7.6,
   "label": "71 cm",
   "sfx": "pop",
   "opts": {
@@ -99,8 +99,8 @@
   }
  },
  {
-  "beat": 8.36,
-  "t": 8.36,
+  "beat": 8,
+  "t": 8,
   "label": "header",
   "sfx": "thud"
  },
