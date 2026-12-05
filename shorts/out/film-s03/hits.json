@@ -1,0 +1,340 @@
+[
+ {
+  "beat": 0.14,
+  "t": 0.14,
+  "label": "push to Cristiano",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35,
+   "from": 500,
+   "to": 1800
+  }
+ },
+ {
+  "beat": 1.18,
+  "t": 1.18,
+  "label": "whip to kangaroo",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 1800,
+   "to": 600,
+   "pan": 0.4
+  }
+ },
+ {
+  "beat": 1.54,
+  "t": 1.54,
+  "label": "both crouch",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 2.02,
+  "t": 2.02,
+  "label": "arrow grows",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45,
+   "from": 400,
+   "to": 1800
+  }
+ },
+ {
+  "beat": 3,
+  "t": 3,
+  "label": "question mark",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 3.9,
+  "t": 3.9,
+  "label": "into the pitch",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 4.12,
+  "t": 4.12,
+  "label": "2019",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 5.5,
+  "t": 5.5,
+  "label": "Sampdoria",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 6.2,
+  "t": 6.2,
+  "label": "take-off",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 400,
+   "to": 2200
+  }
+ },
+ {
+  "beat": 6.96,
+  "t": 6.96,
+  "label": "71 cm",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 8.36,
+  "t": 8.36,
+  "label": "header",
+  "sfx": "thud"
+ },
+ {
+  "beat": 9.38,
+  "t": 9.38,
+  "label": "2.56 m",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 10.9,
+  "t": 10.9,
+  "label": "landing",
+  "sfx": "thud"
+ },
+ {
+  "beat": 13.44,
+  "t": 13.44,
+  "label": "flashes",
+  "sfx": "crash",
+  "opts": {
+   "len": 0.8
+  }
+ },
+ {
+  "beat": 15.15,
+  "t": 15.15,
+  "label": "into savanna",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 2000,
+   "to": 500
+  }
+ },
+ {
+  "beat": 16.32,
+  "t": 16.32,
+  "label": "hop",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "C5",
+   "to": "C6"
+  }
+ },
+ {
+  "beat": 17.35,
+  "t": 17.35,
+  "label": "tendon close-up",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 600,
+   "to": 2200
+  }
+ },
+ {
+  "beat": 19.56,
+  "t": 19.56,
+  "label": "springs",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "D5",
+   "to": "D6"
+  }
+ },
+ {
+  "beat": 21.16,
+  "t": 21.16,
+  "label": "energy",
+  "sfx": "riser",
+  "opts": {
+   "len": 0.6
+  }
+ },
+ {
+  "beat": 23.9,
+  "t": 23.9,
+  "label": "tail",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 2200,
+   "to": 700
+  }
+ },
+ {
+  "beat": 25.66,
+  "t": 25.66,
+  "label": "fifth leg",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 27.3,
+  "t": 27.3,
+  "label": "into stats",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 29.16,
+  "t": 29.16,
+  "label": "2 m",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 30.24,
+  "t": 30.24,
+  "label": "9 m",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 31.88,
+  "t": 31.88,
+  "label": "sprint",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5,
+   "from": 300,
+   "to": 2400
+  }
+ },
+ {
+  "beat": 32.56,
+  "t": 32.56,
+  "label": "50 km/h",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 34.15,
+  "t": 34.15,
+  "label": "into the record",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 36.52,
+  "t": 36.52,
+  "label": "record jump",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.7,
+   "from": 300,
+   "to": 2000
+  }
+ },
+ {
+  "beat": 36.86,
+  "t": 36.86,
+  "label": "12.8 m",
+  "sfx": "impact"
+ },
+ {
+  "beat": 40.34,
+  "t": 40.34,
+  "label": "human record",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 39.22,
+  "t": 39.22,
+  "label": "+4 m",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 42.3,
+  "t": 42.3,
+  "label": "celebration",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3
+  }
+ },
+ {
+  "beat": 43.52,
+  "t": 43.52,
+  "label": "celebration jump",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 44.18,
+  "t": 44.18,
+  "label": "kangaroo hops past",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "C5",
+   "to": "G5"
+  }
+ },
+ {
+  "beat": 44.84,
+  "t": 44.84,
+  "label": "shocked",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "G5",
+   "to": "C5"
+  }
+ },
+ {
+  "beat": 45.04,
+  "t": 45.04,
+  "label": "interrobang",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ }
+]
