@@ -46,3 +46,6 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
   laranja/azul-marinho/creme, fonte Bungee, legenda em pílula laranja, transição "corda de raia", velocímetro retrô, trilha 126 BPM em lá maior.
 - S06 (arquero vs águila): pintura digital realista (Nano Banana), cenários 2.5D com paralaxe, mira/retículo dourado, transição em íris,
   legenda karaokê em serifa (DM Serif), paleta dourado + azul-céu, quadro de leitura de oftalmologista para o "mito", tela dividida no final, trilha 92 BPM ré dórico.
+- S07 (astronauta vs tardígrado): 3D real (three.js: Terra procedural, estrelas, estação, cápsula), pintura realista, visual "controle de missão":
+  Orbitron + Space Mono, legenda de terminal digitada letra a letra, laranja-sinal sobre preto, painéis de telemetria, vista de microscópio,
+  corte com glitch, trilha ambiente 72 BPM mi menor.
