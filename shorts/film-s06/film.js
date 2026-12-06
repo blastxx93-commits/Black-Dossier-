@@ -44,8 +44,9 @@ function shadow(ctx, x, y, w, a = 0.28) { ctx.save(); ctx.fillStyle = `rgba(20,2
 function title(ctx, str, x, y, size, col, k = 1, rot = 0) {
   if (k <= 0.001) return;
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k); ctx.font = LF(size); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 6; ctx.fillStyle = col; ctx.fillText(str, 0, 0);
-  ctx.shadowColor = 'transparent'; ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(0,0,0,0.25)'; ctx.strokeText(str, 0, 0); ctx.restore();
+  ctx.lineJoin = 'round'; ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 6;
+  ctx.lineWidth = size * 0.12; ctx.strokeStyle = 'rgba(8,14,24,0.85)'; ctx.strokeText(str, 0, 0);
+  ctx.shadowColor = 'transparent'; ctx.fillStyle = col; ctx.fillText(str, 0, 0); ctx.restore();
 }
 const pop = (t, a, b) => (t < a || t > b + 0.3 ? 0 : E.outBack(prog(t, a, a + 0.25), 1.6) * (1 - E.inCubic(prog(t, b, b + 0.3))));
 // thin gold reticle
@@ -179,12 +180,12 @@ function sceneMyth(ctx, t) {
   mark(5, '#3a6ea5', 'TÚ', pop(t, 30.9, 36.0));
   // the claimed x8: an arrow that shoots off the chart, then crossed out
   const c8 = pop(t, 31.06, 33.3);
-  title(ctx, '¿x8?', W / 2, H * 0.78, 190, PAL.red, c8, -0.06);
-  if (t > 32.6 && t < 33.6) { const k = prog(t, 32.6, 32.9); ctx.save(); ctx.strokeStyle = PAL.red; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(W * 0.25, H * 0.78); ctx.lineTo(lerp(W * 0.25, W * 0.75, k), H * 0.78); ctx.stroke(); ctx.restore(); }
+  title(ctx, '¿x8?', W / 2, H * 0.66, 190, PAL.red, c8, -0.06);
+  if (t > 32.6 && t < 33.6) { const k = prog(t, 32.6, 32.9); ctx.save(); ctx.strokeStyle = PAL.red; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(W * 0.25, H * 0.66); ctx.lineTo(lerp(W * 0.25, W * 0.75, k), H * 0.66); ctx.stroke(); ctx.restore(); }
   // measured: ~x2.5 -> eagle reads the last line
   mark(8, PAL.gold, 'ÁGUILA', pop(t, 34.6, 36.0));
-  title(ctx, '≈ x2,5', W / 2, H * 0.8, 190, PAL.gold, pop(t, 35.0, 36.0));
-  title(ctx, 'MEDIDO', W / 2, H * 0.9, 80, PAL.ink, pop(t, 33.4, 36.0));
+  title(ctx, '≈ x2,5', W / 2, H * 0.66, 190, PAL.gold, pop(t, 35.0, 36.0));
+  title(ctx, 'MEDIDO', W / 2, H * 0.73, 80, PAL.ink, pop(t, 33.4, 36.0));
 }
 
 // ================================================================== HUNT: rabbit at 1+ km, stoop as fast as the arrow

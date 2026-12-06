@@ -1,0 +1,248 @@
+[
+ {
+  "beat": 3.36,
+  "t": 3.36,
+  "label": "question",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 3.95,
+  "t": 3.95,
+  "label": "iris",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 5.2,
+  "t": 5.2,
+  "label": "pan 70 m",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 1.2,
+   "from": 300,
+   "to": 1200
+  }
+ },
+ {
+  "beat": 6.12,
+  "t": 6.12,
+  "label": "70 m",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 8.38,
+  "t": 8.38,
+  "label": "ten ring",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 11.24,
+  "t": 11.24,
+  "label": "CD",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 11.9,
+  "t": 11.9,
+  "label": "blur",
+  "sfx": "swell",
+  "opts": {
+   "len": 0.6
+  }
+ },
+ {
+  "beat": 14.45,
+  "t": 14.45,
+  "label": "iris",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 15.5,
+  "t": 15.5,
+  "label": "sight",
+  "sfx": "tick"
+ },
+ {
+  "beat": 17.3,
+  "t": 17.3,
+  "label": "heartbeat",
+  "sfx": "thud"
+ },
+ {
+  "beat": 18.1,
+  "t": 18.1,
+  "label": "heartbeat",
+  "sfx": "thud"
+ },
+ {
+  "beat": 18.6,
+  "t": 18.6,
+  "label": "release",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.25,
+   "from": 2400,
+   "to": 600
+  }
+ },
+ {
+  "beat": 20.74,
+  "t": 20.74,
+  "label": "200 km/h",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 22.2,
+  "t": 22.2,
+  "label": "iris",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 24.16,
+  "t": 24.16,
+  "label": "eye",
+  "sfx": "swell",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 25.34,
+  "t": 25.34,
+  "label": "two foveae",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A6"
+  }
+ },
+ {
+  "beat": 29,
+  "t": 29,
+  "label": "binoculars",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 30.45,
+  "t": 30.45,
+  "label": "iris",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 31.06,
+  "t": 31.06,
+  "label": "x8",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 33.4,
+  "t": 33.4,
+  "label": "measured",
+  "sfx": "tick"
+ },
+ {
+  "beat": 35,
+  "t": 35,
+  "label": "x2.5",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 36.15,
+  "t": 36.15,
+  "label": "iris",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 37.44,
+  "t": 37.44,
+  "label": "rabbit zoom",
+  "sfx": "swell",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 39.44,
+  "t": 39.44,
+  "label": "stoop",
+  "sfx": "riser",
+  "opts": {
+   "len": 0.9
+  }
+ },
+ {
+  "beat": 41.45,
+  "t": 41.45,
+  "label": "split",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 42.56,
+  "t": 42.56,
+  "label": "70 m",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 45.22,
+  "t": 45.22,
+  "label": "160 m",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 46.2,
+  "t": 46.2,
+  "label": "flyover",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.7,
+   "from": 400,
+   "to": 1600
+  }
+ }
+]

@@ -44,3 +44,5 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
   legenda coral, destaques verde-menta, fonte Luckiest Guy, transição de bolhas, trilha lenta em ré menor (84 BPM).
 - S05 (Phelps vs pez vela): transmissão de TV retrô, piscina vertical vista de cima, cartões com raios de sol, serigrafia anos 70 com granulado,
   laranja/azul-marinho/creme, fonte Bungee, legenda em pílula laranja, transição "corda de raia", velocímetro retrô, trilha 126 BPM em lá maior.
+- S06 (arquero vs águila): pintura digital realista (Nano Banana), cenários 2.5D com paralaxe, mira/retículo dourado, transição em íris,
+  legenda karaokê em serifa (DM Serif), paleta dourado + azul-céu, quadro de leitura de oftalmologista para o "mito", tela dividida no final, trilha 92 BPM ré dórico.
