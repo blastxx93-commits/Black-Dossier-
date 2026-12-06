@@ -18,7 +18,7 @@ const HITS = [
   [42.56, '70 m', 'blip', { pitch: 'E5' }], [45.22, '160 m', 'bell', { pitch: 'A5' }], [46.2, 'flyover', 'whoosh', { len: 0.7, from: 400, to: 1600 }],
 ];
 
-const NAMES = ['A0_base', 'A1_encaixa', 'A2_levanta', 'A3_mira', 'A4_solta', 'A5_rosto', 'A6_espantado', 'E0_base', 'E1_asas_cima', 'E2_asas_meio', 'E3_asas_baixo', 'E4_planando', 'E5_picada', 'E6_garras', 'E7_olho', 'O1_diana', 'O2_flecha', 'O3_conejo', 'P1_ceu_montanhas', 'P2_campo', 'P3_vale'];
+const NAMES = ['A7_caminha_a', 'A8_caminha_b', 'A9_pega_flecha', 'A10_puxa_meio', 'A11_segura', 'A12_continua', 'A13_abaixa', 'A14_aponta', 'E8_pouso', 'E9_vira', 'A0_base', 'A1_encaixa', 'A2_levanta', 'A3_mira', 'A4_solta', 'A5_rosto', 'A6_espantado', 'E0_base', 'E1_asas_cima', 'E2_asas_meio', 'E3_asas_baixo', 'E4_planando', 'E5_picada', 'E6_garras', 'E7_olho', 'O1_diana', 'O2_flecha', 'O3_conejo', 'P1_ceu_montanhas', 'P2_campo', 'P3_vale'];
 const IMAGES = Object.fromEntries(NAMES.map((n) => [n.split('_')[0], `assets/sprites/${n}.png`]));
 let IMG = {};
 const LF = (s) => font(s, 400, 'Label');
@@ -64,15 +64,36 @@ function scope(ctx, x, y, r, fn, a = 1) {
   ctx.save(); ctx.globalAlpha = a; ctx.lineWidth = 10; ctx.strokeStyle = PAL.ink; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.stroke(); ctx.lineWidth = 3; ctx.strokeStyle = PAL.gold; ctx.stroke(); ctx.restore();
 }
 
+// ---------------------------------------------------------------- living characters
+// seq: [[tStart, key], ...]; adds breathing, weight-shift sway, a squash on every pose change, optional tremble
+function archer(ctx, t, x, y, h, seq, { tremble = 0, recoil = 0 } = {}) {
+  let key = seq[0][1], ts = seq[0][0];
+  for (const [a, k] of seq) if (t >= a) { key = k; ts = a; }
+  const since = t - ts, sq = 1 - 0.035 * Math.exp(-since * 12) * Math.cos(since * 30);   // overshoot on pose swap
+  const breath = 1 + 0.012 * Math.sin(t * 2.4), sway = 0.012 * Math.sin(t * 0.9) + 0.006 * Math.sin(t * 2.3);
+  const tr = tremble ? (Math.sin(t * 47) + Math.sin(t * 61)) * 2.2 * tremble : 0;
+  const rc = recoil ? -recoil * 26 * Math.exp(-since * 6) * Math.cos(since * 18) : 0;
+  shadow(ctx, x, y - 4, h * 0.13);
+  spr(ctx, key, x + tr + rc, y, h * breath * sq, { rot: sway, sx: 1 / breath });
+  return key;
+}
+function flap(ctx, t, x, y, h, rate = 7, { rot = 0 } = {}) {
+  const ph = (t * rate) % 1, keys = ['E1', 'E2', 'E3', 'E2'], k = keys[Math.floor(ph * 4)];
+  spr(ctx, k, x, y - Math.sin(ph * TAU) * h * 0.05, h, { ay: 0.5, rot: rot + Math.sin(t * 1.7) * 0.04 });
+}
+
 // ================================================================== Q
 function sceneQ(ctx, t) {
   const z = lerp(1.2, 1.32, prog(t, 0, 4));
   plate(ctx, 'P2', -t * 8, 0, z);
-  shadow(ctx, W * 0.3, H * 0.82, 120); spr(ctx, 'A0', W * 0.3, H * 0.83, 980 * (z / 1.2));
-  // eagle swoops in and lands on the right
-  const p = E.outCubic(prog(t, 0.9, 2.4));
-  const key = p < 1 ? (Math.floor(t * 6) % 2 ? 'E1' : 'E3') : 'E0';
-  spr(ctx, key, lerp(W + 300, W * 0.74, p), lerp(H * 0.2, H * 0.6, p), p < 1 ? 520 : 560);
+  // the archer walks in to the shooting line (alternating steps), then settles
+  const walk = clamp(t / 1.7), ax = lerp(-W * 0.1, W * 0.3, E.outSine ? E.outCubic(walk) : walk);
+  const step = Math.floor(t * 3.2) % 2 ? 'A7' : 'A8';
+  archer(ctx, t, ax, H * 0.83 - (t < 1.7 ? Math.abs(Math.sin(t * Math.PI * 3.2)) * 10 : 0), 980 * (z / 1.2), [[0, step], [1.7, 'A0']]);
+  // eagle flaps in, brakes, lands and turns its head
+  const p = E.outCubic(prog(t, 0.6, 2.3));
+  if (t < 2.0) flap(ctx, t, lerp(W + 300, W * 0.74, p), lerp(H * 0.15, H * 0.42, p), 520, 6);
+  else spr(ctx, t < 2.4 ? 'E8' : t < 3.0 ? 'E0' : 'E9', W * 0.74, H * 0.6 + (t < 2.4 ? -40 * (1 - prog(t, 2.0, 2.4)) : 0), 560 * (t < 2.4 ? 1.05 : 1));
   grade(ctx);
   title(ctx, '¿?', W / 2, H * 0.17, 230, PAL.gold, pop(t, 3.36, 3.9));
 }
@@ -82,7 +103,7 @@ function sceneOly(ctx, t) {
   // camera travels 70 m along the range (parallax) then lands on the target
   const pan = E.inOutCubic(prog(t, 5.2, 6.9));
   plate(ctx, 'P2', -pan * 520, 0, 1.45);
-  if (t < 7.0) { const ax = W * 0.28 - pan * 1500; shadow(ctx, ax, H * 0.84, 120); spr(ctx, 'A1', ax, H * 0.85, 1000); }
+  if (t < 7.0) { const ax = W * 0.28 - pan * 1500; archer(ctx, t, ax, H * 0.85, 1000, [[0, 'A9'], [4.5, 'A1'], [5.6, 'A2']]); }
   // 70 m measure line racing across
   if (t > 5.2 && t < 7.4) {
     const k = E.outCubic(prog(t, 5.2, 6.4));
@@ -126,7 +147,10 @@ function sceneAim(ctx, t) {
     ctx.stroke(); ctx.restore();
     title(ctx, 'ENTRE LATIDOS', W / 2, H * 0.2, 90, PAL.white, pop(t, 17.96, 18.55));
   } else {
-    shadow(ctx, W * 0.3, H * 0.84, 120); spr(ctx, key, W * 0.3, H * 0.85, 1000);
+    const trem = t > 17.9 && t < 18.6 ? smooth(prog(t, 17.9, 18.5)) : 0;
+    archer(ctx, t, W * 0.3, H * 0.85, 1000, [[0, 'A2'], [14.8, 'A10'], [15.2, 'A3'], [17.0, 'A11'], [18.6, 'A4'], [19.05, 'A12'], [20.3, 'A13']], { tremble: trem, recoil: t >= 18.6 && t < 19.05 ? 1 : 0 });
+    // string vibration right after the release
+    if (t > 18.6 && t < 19.3) { const v = Math.exp(-(t - 18.6) * 8); ctx.save(); ctx.strokeStyle = `rgba(255,255,255,${0.8 * v})`; ctx.lineWidth = 3; for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(W * 0.43 + i * 6 * v * Math.sin(t * 90), H * 0.25); ctx.lineTo(W * 0.43 - i * 6 * v * Math.sin(t * 90), H * 0.6); ctx.stroke(); } ctx.restore(); }
   }
   // arrow flight with motion streaks after release
   if (t > 18.6) {
@@ -143,8 +167,7 @@ function sceneAim(ctx, t) {
 function sceneEagle(ctx, t) {
   plate(ctx, 'P1', -(t - T.eagle) * 30, 0, 1.25);
   if (t < 24.1) {
-    const k = ['E1', 'E2', 'E3', 'E2'][Math.floor(t * 6) % 4];
-    spr(ctx, k, lerp(-200, W * 0.55, E.outCubic(prog(t, T.eagle, 23.6))), H * 0.55 + Math.sin(t * 3) * 20, 700, { ay: 0.5 });
+    flap(ctx, t, lerp(-200, W * 0.55, E.outCubic(prog(t, T.eagle, 23.6))), H * 0.55 + Math.sin(t * 1.3) * 30, 700, 5.5);
     title(ctx, 'SIN MIRA', W / 2, H * 0.18, 130, PAL.white, pop(t, 22.96, 24.0));
   } else {
     // eye close-up with the two foveae: forward and sideways cones
@@ -193,7 +216,7 @@ function sceneHunt(ctx, t) {
   const dive = smooth(prog(t, 39.4, 41.4));
   plate(ctx, 'P3', 0, -dive * 260, lerp(1.2, 1.9, dive));
   if (t < 39.4) {
-    spr(ctx, 'E4', W * 0.5 + Math.sin(t) * 40, H * 0.36, 820, { ay: 0.5 });
+    spr(ctx, 'E4', W * 0.5 + Math.sin(t * 0.9) * 120, H * 0.36 + Math.sin(t * 1.4) * 30, 820, { ay: 0.5, rot: Math.cos(t * 0.9) * 0.18 });
     // eagle-vision scope onto the rabbit
     const sk = smooth(prog(t, 37.3, 37.8));
     scope(ctx, W * 0.5, H * 0.74, 260 * sk, () => { ctx.fillStyle = '#6f8f4e'; ctx.fillRect(0, 0, W, H); plate(ctx, 'P3', 0, -380, 4.5); spr(ctx, 'O3', W * 0.5, H * 0.79, 300); }, sk);
@@ -228,9 +251,9 @@ function sceneEnd(ctx, t) {
     for (const x of [W / 4, W * 0.75]) reticle(ctx, x, H * 0.5, 170, k * 0.9);
   } else {
     plate(ctx, 'P2', 0, 0, 1.25);
-    shadow(ctx, W * 0.35, H * 0.84, 120); spr(ctx, 'A6', W * 0.35, H * 0.85, 1000);
+    archer(ctx, t, W * 0.35, H * 0.85, 1000, [[46.0, 'A14'], [46.8, 'A6']]);
     const p = prog(t, 46.0, 47.4);
-    spr(ctx, ['E1', 'E2', 'E3', 'E2'][Math.floor(t * 7) % 4], lerp(-300, W + 300, p), lerp(H * 0.32, H * 0.18, p), 600, { ay: 0.5 });
+    flap(ctx, t, lerp(-300, W + 300, p), lerp(H * 0.32, H * 0.16, p), 600, 6.5);
     grade(ctx);
   }
 }
@@ -241,12 +264,16 @@ const sceneAt = (t) => { let i = 0; for (let j = 0; j < SCENES.length; j++) if (
 function draw(ctx, u, t, images) {
   IMG = images;
   const i = sceneAt(t), t0 = SCENES[i][0];
+  const hand = 1 + 2.5 * (t > 15.2 && t < 18.6 ? 1 : 0);
+  ctx.save(); ctx.translate(Math.sin(t * 1.3) * 4 * hand + Math.sin(t * 3.1) * 2 * hand, Math.cos(t * 1.1) * 3 * hand); ctx.rotate(Math.sin(t * 0.7) * 0.002 * hand);
+  ctx.scale(1.012, 1.012); ctx.translate(-W * 0.006, -H * 0.006);
   if (i > 0 && t < t0 + 0.4) {
     const k = E.inOutCubic(prog(t, t0, t0 + 0.4)), R = k * Math.hypot(W, H) * 0.6;
     SCENES[i - 1][1](ctx, t);
     ctx.save(); ctx.beginPath(); ctx.arc(W / 2, H * 0.45, R, 0, TAU); ctx.clip(); SCENES[i][1](ctx, t); ctx.restore();
     ctx.save(); ctx.strokeStyle = PAL.gold; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(W / 2, H * 0.45, R, 0, TAU); ctx.stroke(); ctx.restore();
   } else SCENES[i][1](ctx, t);
+  ctx.restore();
   karaoke(ctx, t);
 }
 // karaoke caption: the current phrase (up to 4 words) with the spoken word in gold

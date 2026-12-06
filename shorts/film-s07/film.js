@@ -153,7 +153,7 @@ function sceneQ(ctx, t) {
   ctx.fillStyle = PAL.ink; ctx.fillRect(0, 0, W, H);
   const k = E.inOutSine(prog(t, 0, 4.4));
   G.renderSet(ctx, ORBIT, t, 0, { cam: [lerp(-2, 1, k), lerp(3, 0.9, k), lerp(16, 9.5, k)] });
-  spr(ctx, 'S1', W * 0.33 + Math.sin(t * 0.8) * 20, H * 0.42 + Math.sin(t * 0.6) * 25, 640, { rot: Math.sin(t * 0.4) * 0.12 });
+  spr(ctx, Math.floor(t / 1.6) % 2 ? 'S1' : 'S0', W * 0.33 + Math.sin(t * 0.8) * 60, H * 0.42 + Math.sin(t * 0.6) * 60, 640, { rot: t * 0.18 + Math.sin(t * 0.4) * 0.2 });
   // magnifier on a tiny tardigrade
   const mk = E.outBack(prog(t, 0.96, 1.4), 1.4);
   if (mk > 0) { const cx = W * 0.72, cy = H * 0.52, R = 150 * mk; ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.clip(); ctx.fillStyle = '#0d1a14'; ctx.fillRect(cx - R, cy - R, 2 * R, 2 * R); spr(ctx, Math.floor(t * 4) % 2 ? 'T1' : 'T2', cx, cy, 120 * mk); ctx.restore(); ctx.strokeStyle = PAL.orange; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke(); ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(cx + R * 0.7, cy + R * 0.7); ctx.lineTo(cx + R * 1.3, cy + R * 1.3); ctx.stroke(); }
@@ -162,7 +162,7 @@ function sceneQ(ctx, t) {
 function sceneSuit(ctx, t) {
   ctx.fillStyle = PAL.ink; ctx.fillRect(0, 0, W, H);
   G.renderSet(ctx, ORBIT, t, 0, { cam: [lerp(0.5, 1.8, prog(t, T.suit, T.timer)), 0.6, 7.2], look: [0.6, -0.8, -2] });
-  spr(ctx, 'S0', W * 0.3, H * 0.5 + Math.sin(t) * 15, 1100, { rot: -0.05 + Math.sin(t * 0.5) * 0.03 });
+  spr(ctx, Math.floor((t - 4.45) / 2) % 2 ? 'S2' : 'S0', W * 0.3 + Math.sin(t * 0.7) * 40, H * 0.5 + Math.sin(t * 1.1) * 40, 1100, { rot: -0.05 + Math.sin(t * 0.5) * 0.14, sx: 1 + 0.01 * Math.sin(t * 2.4) });
   const items = [[6.34, '+100 KG'], [7.46, 'PRESIÓN'], [8.12, 'OXÍGENO'], [8.66, 'CALEFACCIÓN'], [9.5, 'ESCUDO SOLAR']];
   items.forEach(([ts, s], i) => { const k = E.outCubic(prog(t, ts, ts + 0.25)); if (k <= 0) return; const y = H * 0.26 + i * 110; ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = PAL.panel; ctx.fillRect(W * 0.58, y - 45, 420 * k, 90); ctx.fillStyle = PAL.orange; ctx.fillRect(W * 0.58, y - 45, 12, 90); ctx.font = MF(42); ctx.fillStyle = PAL.white; ctx.textBaseline = 'middle'; ctx.fillText((i ? '+ ' : '') + s, W * 0.58 + 34, y); ctx.restore(); ctx.strokeStyle = `rgba(255,106,19,${0.7 * k})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(W * 0.58, y); ctx.lineTo(W * 0.38, H * 0.45 + i * 30); ctx.stroke(); });
   title(ctx, 'TRAJE', W / 2, H * 0.13, 130, PAL.white, pop(t, 5.7, 10.4));
@@ -172,7 +172,7 @@ function sceneTimer(ctx, t) {
   G.renderSet(ctx, ORBIT, t, 0, { cam: [1.2, 0.4, 6 + Math.sin(t * 30) * 0.02], look: [0.4, -0.6, -2] });
   const pulse = 0.5 + 0.5 * Math.sin(t * 10);
   ctx.fillStyle = `rgba(255,59,59,${0.15 + 0.15 * pulse})`; ctx.fillRect(0, 0, W, H);
-  spr(ctx, 'S4', W * 0.5, H * 0.52, 1100, { rot: Math.sin(t * 2) * 0.04 });
+  spr(ctx, 'S4', W * 0.5 + Math.sin(t * 23) * 6 * prog(t, 11.38, 13.0), H * 0.52 + Math.sin(t * 1.7) * 30, 1100, { rot: Math.sin(t * 2) * 0.08 + Math.sin(t * 19) * 0.015 });
   const left = Math.max(0, 15 - (t - 11.38) * 7);
   if (t > 11.2) title(ctx, `00:${String(Math.ceil(left)).padStart(2, '0')}`, W / 2, H * 0.16, 170, PAL.red, 1);
   title(ctx, 'SIN TRAJE', W / 2, H * 0.25, 80, PAL.white, pop(t, 10.64, 13.5));
@@ -216,7 +216,7 @@ function sceneTardi(ctx, t) {
     if (t < 30.8 || dry < 0.5) {
       const key = t > 27.0 && t < 29.0 ? 'T5' : Math.floor(t * 4) % 2 ? 'T1' : 'T2';
       const h = key === 'T5' ? 560 : 330;
-      spr(ctx, key, cx + (key === 'T5' ? 0 : Math.sin(t * 0.6) * 60), cy, h * (1 - 0.3 * dry), { sy: 1 - 0.2 * dry });
+      spr(ctx, key, cx + (key === 'T5' ? 0 : lerp(-200, 200, ((t - 25) * 0.12) % 1)), cy + Math.sin(t * 8) * 4, h * (1 - 0.3 * dry), { sy: (1 - 0.2 * dry) * (1 + 0.03 * Math.sin(t * 8)), rot: key === 'T5' ? Math.sin(t * 2) * 0.06 : Math.sin(t * 4) * 0.03 });
       if (dry > 0) { const r = mulberry32(7); for (let i = 0; i < 20; i++) { const a = r() * TAU, d = 120 + dry * 400 * r(); ctx.beginPath(); ctx.arc(cx + Math.cos(a) * d, cy + Math.sin(a) * d, 10 + r() * 10, 0, TAU); ctx.fillStyle = `rgba(150,220,255,${0.6 * (1 - dry)})`; ctx.fill(); } }
     } else {
       spr(ctx, 'T3', cx, cy, 300 * lerp(0.8, 0.6, dry), { filter: `sepia(0.4) saturate(${1 - 0.5 * dry}) brightness(0.9)`, rot: 0.1 });
