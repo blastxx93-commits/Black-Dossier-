@@ -74,7 +74,7 @@ function sceneQ(ctx, t) {
   const g = 24, ph = (H - 3 * g) / 2;
   mangaPlate(ctx, 'P3', g, g, W - 2 * g, ph, { z: 1.2, oy: -t * 10 });
   ctx.save(); ctx.beginPath(); ctx.rect(g, g, W - 2 * g, ph); ctx.clip();
-  hero(ctx, t, W * 0.55, g + ph + 40, ph * 1.2, [[0, 'S1'], [2.3, 'S2'], [4.4, 'S0']]);
+  hero(ctx, t, W * 0.55, g + ph - 10, ph * 0.92, [[0, 'S1'], [2.3, 'S2'], [4.4, 'S0']]);
   ctx.restore(); ctx.lineWidth = 10; ctx.strokeStyle = PAL.ink; ctx.strokeRect(g, g, W - 2 * g, ph);
   const by = g * 2 + ph;
   mangaPlate(ctx, 'P1', g, by, W - 2 * g, ph, { z: lerp(1.1, 1.5, prog(t, 1.4, 5.6)), red: true, ox: Math.sin(t * 25) * 4 });

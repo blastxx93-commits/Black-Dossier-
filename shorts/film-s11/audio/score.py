@@ -22,7 +22,7 @@ from dsp import SR, Bus, kick, clap, hat, bass_note, keys, filt, tvec, seed, hz,
 
 seed(11)
 DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 49.0
-BPM = 72
+BPM = 104
 bar = 4
 n_beats = int(DUR / (60 / BPM)) + 4
 
@@ -31,13 +31,13 @@ def marimba(note, length=0.32):
     x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 4.0 * t) * np.exp(-t / 0.03)
     return x * np.exp(-t / 0.12) * (1 - np.exp(-t / 0.0015))
 
-PROG = [  # S04: D minor, deep-sea mood (i - VI - III - VII)
-    ("E2", ["E5", "G5", "B5", "G5"]),
+PROG = [
+    ("F2", ["F5", "A5", "C6", "A5"]),
+    ("D2", ["F5", "A5", "D6", "A5"]),
+    ("A#1", ["F5", "A#5", "D6", "A#5"]),
     ("C2", ["E5", "G5", "C6", "G5"]),
-    ("A1", ["E5", "A5", "C6", "A5"]),
-    ("B1", ["D#5", "F#5", "B5", "F#5"]),
 ]
-MELODY = ["B5", "E6", "D6", "B5", "G5", "A5", "B5", "F#5"]
+MELODY = ["C6", "A5", "F5", "A5", "C6", "D6", "C6", "A5"]
 
 drums, bass, mar, pad = (Bus(DUR + 2, BPM) for _ in range(4))
 for b in range(n_beats):
@@ -45,9 +45,9 @@ for b in range(n_beats):
     root, tones = PROG[barno % 4]
     intro = b < 8           # question: marimba alone
     if not intro:
-        if beat == 0 and barno % 2 == 0: drums.add(kick(soft=True), b, 0.35)
-        None
-        None
+        drums.add(kick(soft=True), b, 0.5) if beat in (0, 2) else None
+        drums.add(hat(), b + 0.5, 0.08, pan=0.3)
+        drums.add(hat(), b + 0.5, 0.08, pan=0.3)
         bass.add(bass_note(root, 0.22, cutoff=700), b, 0.42)
         bass.add(bass_note(root, 0.15, cutoff=600), b + 0.5, 0.25)
     # off-beat marimba arpeggio

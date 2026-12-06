@@ -49,3 +49,8 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
 - S07 (astronauta vs tardígrado): 3D real (three.js: Terra procedural, estrelas, estação, cápsula), pintura realista, visual "controle de missão":
   Orbitron + Space Mono, legenda de terminal digitada letra a letra, laranja-sinal sobre preto, painéis de telemetria, vista de microscópio,
   corte com glitch, trilha ambiente 72 BPM mi menor.
+- S08 (Goku vs Sol): Sol em 3D (shader), lutador original inspirado (ruivo, rabo de cavalo), preto+dourado, Bebas Neue, barras de energia, flash de onda de choque.
+- S09 (Saitama vs asteroide): páginas de mangá com retícula, herói original inspirado (gorro e cachecol), Bangers, onomatopeias, caixa de narrador.
+- S10 (Krakatoa): gravuras vitorianas sépia, globo a tinta com onda de choque, medidor de decibéis, fita de telégrafo, transição de página queimando.
+- S11 (Luffy vs pulpo): recife submarino, marinheiro original inspirado (bandana, jaqueta verde), gráficos de borracha, Fredoka, legenda em bolha.
+- Regra para personagens de anime: NUNCA reproduzir o personagem original (o gerador tende a copiar); usar design original inspirado e citar o nome só no roteiro.
