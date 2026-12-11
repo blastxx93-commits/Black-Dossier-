@@ -124,3 +124,11 @@ window.SCENES = [
   // 45 o memorial na floresta (CTA final)
   { shots: [[1, 960, 540], [1.3, 960, 560]], draw(t, s) { L(0.25); sky('#4a3a6b', '#f2a062', 700); L(1); shape('#5a6a4a', () => ctx.rect(-400, 700, W + 800, 600)); forest(t, 720, 12, false, -300, '#2a3a2a'); shape('#b3aa98', () => { ctx.moveTo(760, 900); ctx.lineTo(800, 560); ctx.lineTo(1120, 560); ctx.lineTo(1160, 900); ctx.closePath(); }); txt('50', 960, 700, 110, '#4a4438', 'center', false); } },
 ];
+
+// cenas acrescentadas: o vice-comandante Simoleit e o rádio secreto (entram nos índices 16 e 17)
+(() => {
+  const S0 = window.SCENES;
+  const simoleit = { shots: [[1.15, 960, 600], [1.35, 900, 600]], draw(t, s) { L(0.25); sky('#9fb3c4', '#dfe4e8', 760); L(1); shape('#8fae7a', () => ctx.rect(-400, 760, W + 800, 600)); guard(t, 800, 920, 1.05, 'stand', { mood: 'happy' }); ctx.strokeStyle = OL; ctx.lineWidth = 5; ctx.beginPath(); circ(781, 920 - 175 * 1.05 + 3, 16); circ(820, 920 - 175 * 1.05 + 3, 16); ctx.stroke(); for (let i = 0; i < 3; i++) shape(['#7a2e3a', '#3f6f8f', '#c9a13b'][i], () => rr(860, 800 - i * 26, 90, 24, 4), 3); for (let i = 0; i < 3; i++) airman(t, 1150 + i * 180, 930, 0.9, i === 1 ? 'wave' : 'stand', { mood: 'focus', seed: 200 + i }); if (s.k % 2 === 1) { shape('#efe6cf', () => rr(880, 330, 460, 130, 8)); txt('HONRAS MILITARES', 1110, 395, 40, '#2a1c14', 'center', false); } } };
+  const radio = { shots: [[1.2, 960, 580], [1.5, 1100, 500]], draw(t, s) { ctx.fillStyle = '#4a3e34'; ctx.fillRect(-400, -400, W + 800, H + 800); ctx.save(); ctx.shadowColor = '#ffe9a0'; ctx.shadowBlur = 60; shape('#ffe9a0', () => circ(700, 200, 20), 4); ctx.restore(); shape('#6a4428', () => rr(400, 760, 900, 50, 6)); airman(t, 650, 900, 1, 'hands', { mood: 'focus', seed: 210 }); shape('#3a3a3a', () => rr(820, 640, 260, 120, 10)); for (let i = 0; i < 3; i++) shape('#c9a13b', () => circ(870 + i * 70, 700, 18), 3); ctx.strokeStyle = OL; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(1050, 640); ctx.lineTo(1050, 460); ctx.stroke(); for (let i = 0; i < 4; i++) { const p = (t * 0.6 + i / 4) % 1; ctx.strokeStyle = `rgba(255,233,160,${1 - p})`; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(1050, 460, 40 + p * 500, -1.2, -0.1); ctx.stroke(); } txt('→ LONDRES', 1500, 360, 54, '#ffd34d'); } };
+  S0.splice(16, 0, simoleit, radio);
+})();

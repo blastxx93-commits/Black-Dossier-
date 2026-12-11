@@ -1,0 +1,12 @@
+{
+  "theme": "tesouro",
+  "music": [
+    ["HOOK", "Dark Times"], ["CAPÍTULO 1", "Echoes of Time"], ["CTA 1", "Echoes of Time"], ["CAPÍTULO 2", "Long Note Two"],
+    ["CAPÍTULO 3", "Despair and Triumph"], ["CAPÍTULO 4", "Despair and Triumph"], ["CAPÍTULO 5", "Long Note Four"], ["CAPÍTULO 6", "Ossuary 6 - Air"],
+    ["CAPÍTULO 7", "Dark Times"], ["CAPÍTULO 8", "Dark Times"], ["CAPÍTULO 9", "Lightless Dawn"], ["CAPÍTULO 10", "Sad Trio"],
+    ["CAPÍTULO 11", "Echoes of Time"], ["CAPÍTULO 12", "Lightless Dawn"], ["CONCLUSÃO", "Heartbreaking"], ["CTA FINAL", "Sad Trio"]
+  ],
+  "ambience": {"default": "sea", "2": "none", "3": "none", "4": "none", "5": "none", "9": "none", "10": "none", "11": "none", "15": "none",
+               "19": "none", "20": "none", "22": "none", "23": "none", "24": "none", "26": "none", "27": "none", "31": "none", "33": "none", "37": "none", "42": "none"},
+  "sfx": [{"scene": 0, "type": "boom", "at": 0.5}, {"scene": 0, "type": "boom", "at": 3.5}, {"scene": 1, "type": "boom", "at": 0.3}, {"scene": 30, "type": "boom", "at": 4}, {"scene": 41, "type": "boom", "at": 5}]
+}

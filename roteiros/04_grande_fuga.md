@@ -122,6 +122,18 @@ E havia o medo de espiões.
 Todo prisioneiro novo precisava ser reconhecido por dois outros que o conhecessem de vista. Se não fosse, era interrogado pelos próprios colegas e vigiado o tempo todo, até provarem que era mesmo um aviador aliado.
 Vários infiltrados alemães foram descobertos assim.
 
+[CENA: um oficial alemão de óculos, com livros, cumprimentando prisioneiros]
+
+E nem todos os alemães eram inimigos dos prisioneiros.
+O vice-comandante do campo, o major Gustav Simoleit, tinha sido professor de história e geografia e falava inglês, russo, polonês e tcheco.
+Ignorando a proibição de prestar honras militares a prisioneiros, ele organizava funerais com honras completas para os aviadores mortos no campo. Inclusive para um aviador judeu.
+
+[CENA: um prisioneiro montando um rádio escondido; ondas de rádio indo até Londres]
+
+E havia segredos ainda maiores.
+Um prisioneiro especialista em radar, Howard Cundall, construiu um transmissor de rádio dentro do campo e abriu contato direto com Londres.
+Por ele, passava informação sobre as defesas noturnas alemãs, contada pelos aviadores recém-capturados.
+
 ## CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)
 
 {DESTAQUE: data/local · "OUTUBRO DE 1943"}
@@ -341,6 +353,7 @@ E três mil quatrocentas e vinte e quatro toalhas.
 A partir dali, cada cama passou a ter só nove tábuas, contadas regularmente pelos guardas.
 E houve vítimas alemãs também: trabalhadores que deixaram um cabo elétrico sem vigilância e não relataram o furto foram executados pela Gestapo.
 O comandante do campo, que tinha seguido as Convenções de Genebra e conquistado o respeito dos prisioneiros, foi afastado e ameaçado de corte marcial.
+Ele fingiu uma doença mental para escapar da prisão. No fim da guerra, se rendeu aos britânicos, passou dois anos como prisioneiro e testemunhou na investigação sobre os assassinatos. Morreu em 1963.
 
 [CENA: um tribunal em Hamburgo, 1947]
 
@@ -348,6 +361,7 @@ Depois da guerra, a polícia da Força Aérea Real iniciou uma caçada aos respo
 {DESTAQUE: data/local · "1947 · HAMBURGO"}
 Em julho de 1947, começou em Hamburgo o primeiro julgamento sobre os assassinatos do Stalag Luft III.
 Vários ex-agentes da Gestapo e militares foram condenados por crimes de guerra. Vinte e um acabaram executados, alguns também por outros crimes.
+Treze dos condenados foram enforcados na prisão de Hamelin, em fevereiro de 1948.
 Nos julgamentos de Nuremberg, o promotor britânico provou que Göring e Keitel estavam presentes na reunião, dois dias depois da fuga, em que se decidiu pelas execuções.
 E o general da SS Arthur Nebe, que teria escolhido quais prisioneiros seriam mortos, já tinha sido executado pelos próprios nazistas em 1945, por participar do plano de 20 de julho para matar Hitler.
 
@@ -359,6 +373,7 @@ Então, a Grande Fuga deu certo?
 Do ponto de vista dos números, ela foi uma tragédia: setenta e seis saíram, três chegaram em casa e cinquenta foram mortos.
 Mas ela mostrou do que seiscentos homens eram capazes com tábuas de cama, latas de leite e toalhas.
 Roger Bushell sabia do risco. E decidiu cavar mesmo assim.
+Depois da guerra, uma pista de esqui em St. Moritz, na Suíça, recebeu o nome dele, em memória do homem que, antes de ser prisioneiro, era um dos esquiadores mais rápidos da Grã-Bretanha.
 
 ## CTA FINAL (24:15 – 24:45)
 
