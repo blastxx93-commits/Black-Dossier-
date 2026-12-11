@@ -126,6 +126,15 @@
   "chap": "CAPÍTULO 1 · O HOMEM QUE INVENTOU UM NOME (0:55 – 3:00)"
  },
  {
+  "text": "Um relatório do século catorze diz que essas ilhas ficavam a \"dois dias e duas noites\" de navegação para o oeste da Islândia, no meio do caminho para a Groenlândia.",
+  "say": "Um relatório do século catorze diz que essas ilhas ficavam a \"dois dias e duas noites\" de navegação para o oeste da Islândia, no meio do caminho para a Groenlândia.",
+  "scene": 3,
+  "scene_desc": "um viking ruivo num barco, olhando para o horizonte",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE INVENTOU UM NOME (0:55 – 3:00)"
+ },
+ {
   "text": "Erik não foi o primeiro a tentar.",
   "say": "Erik não foi o primeiro a tentar.",
   "scene": 3,
@@ -416,6 +425,15 @@
  {
   "text": "Quando estava nova, ela era branca.",
   "say": "Quando estava nova, ela era branca.",
+  "scene": 11,
+  "scene_desc": "uma igreja de pedra branca no fundo de um fiorde",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A VIDA NA BORDA DO MUNDO (3:25 – 6:00)"
+ },
+ {
+  "text": "E existe uma possível lembrança disso até hoje: a cidade moderna na entrada do fiorde se chama Qaqortoq, que significa \"o lugar branco\". Ela pode ter ganhado esse nome por causa da igreja.",
+  "say": "E existe uma possível lembrança disso até hoje: a cidade moderna na entrada do fiorde se chama Qaqortoq, que significa \"o lugar branco\". Ela pode ter ganhado esse nome por causa da igreja.",
   "scene": 11,
   "scene_desc": "uma igreja de pedra branca no fundo de um fiorde",
   "hl": null,
@@ -1008,6 +1026,15 @@
   "chap": "CAPÍTULO 7 · SUSPEITO Nº 3: O ISOLAMENTO (12:45 – 14:30)"
  },
  {
+  "text": "Em 1380, o reino da Noruega, ao qual a Groenlândia estava ligada, se uniu ao reino da Dinamarca.",
+  "say": "Em 1380, o reino da Noruega, ao qual a Groenlândia estava ligada, se uniu ao reino da Dinamarca.",
+  "scene": 28,
+  "scene_desc": "o túmulo de um bispo; a sede do bispado vazia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · SUSPEITO Nº 3: O ISOLAMENTO (12:45 – 14:30)"
+ },
+ {
   "text": "E a Pequena Era do Gelo também tornou mais difíceis as viagens entre a Groenlândia e a Europa.",
   "say": "E a Pequena Era do Gelo também tornou mais difíceis as viagens entre a Groenlândia e a Europa.",
   "scene": 28,
@@ -1391,6 +1418,15 @@
   "scene": 38,
   "scene_desc": "a igreja de Hvalsey intacta, branca; um casal saindo pela porta",
   "hl": null,
+  "pause": 0.9,
+  "chap": "CAPÍTULO 11 · O ÚLTIMO CASAMENTO (19:15 – 20:45)"
+ },
+ {
+  "text": "Depois desse casamento, nenhum documento volta a mencionar os colonos.",
+  "say": "Depois desse casamento, nenhum documento volta a mencionar os colonos.",
+  "scene": 38,
+  "scene_desc": "a igreja de Hvalsey intacta, branca; um casal saindo pela porta",
+  "hl": null,
   "pause": 0.0,
   "chap": "CAPÍTULO 11 · O ÚLTIMO CASAMENTO (19:15 – 20:45)"
  },
@@ -1436,7 +1472,7 @@
   "scene": 40,
   "scene_desc": "um quadro de investigação com os cinco suspeitos ligados por fios vermelhos",
   "hl": null,
-  "pause": 0.0,
+  "pause": 0.9,
   "chap": "CAPÍTULO 12 · O VEREDITO (20:45 – 22:15)"
  },
  {

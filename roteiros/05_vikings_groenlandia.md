@@ -37,6 +37,7 @@ Hoje vamos investigar esse mistério como se fosse um caso de polícia: suspeito
 Para entender como tudo acabou, precisamos saber como começou.
 Segundo as sagas islandesas, Erik, o Vermelho, foi banido da Islândia por três anos depois de matar vários homens.
 Ele navegou para o oeste, em direção a umas ilhas rochosas que um outro navegador tinha visto quase um século antes, quando foi desviado por uma tempestade.
+Um relatório do século catorze diz que essas ilhas ficavam a "dois dias e duas noites" de navegação para o oeste da Islândia, no meio do caminho para a Groenlândia.
 Erik não foi o primeiro a tentar.
 Segundo os registros islandeses, um homem chamado Snæbjörn Galti liderou a primeira viagem intencional à Groenlândia e fundou uma colônia na costa leste.
 Ela fracassou. Snæbjörn foi assassinado, a colônia foi abandonada e só dois colonos conseguiram voltar para a Islândia.
@@ -103,6 +104,7 @@ E em 1261 aceitaram o rei da Noruega como seu soberano.
 {DESTAQUE: etiqueta · "IGREJA DE HVALSEY"}
 A igreja de Hvalsey, a ruína viking mais bem preservada da Groenlândia, foi construída com pedras de até cinco toneladas. Era rebocada com uma argamassa feita de conchas moídas.
 Quando estava nova, ela era branca.
+E existe uma possível lembrança disso até hoje: a cidade moderna na entrada do fiorde se chama Qaqortoq, que significa "o lugar branco". Ela pode ter ganhado esse nome por causa da igreja.
 As paredes tinham um metro e meio de espessura, e a igreja cabia de trinta a trinta e cinco pessoas.
 Ao lado ficava uma casa enorme, com onze cômodos, um salão de banquetes e currais para os animais.
 
@@ -238,6 +240,7 @@ Nesse intervalo, quem administrava a igreja era justamente aquele padre do come�
 Foi nessa função que ele viajou até o Assentamento Ocidental e encontrou as fazendas vazias.
 Ele escreveu ao bispo de Bergen, na Noruega, descrevendo o que viu. E por volta de 1360 já tinha voltado para Bergen.
 O último bispo de Garðar morreu em 1377.
+Em 1380, o reino da Noruega, ao qual a Groenlândia estava ligada, se uniu ao reino da Dinamarca.
 E a Pequena Era do Gelo também tornou mais difíceis as viagens entre a Groenlândia e a Europa.
 Cada vez menos navios. Cada vez menos notícias.
 
@@ -325,7 +328,9 @@ Os dois eram islandeses, que tinham sido desviados até a Groenlândia por uma t
 A certidão desse casamento foi escrita em Garðar, por dois padres que viviam na Groenlândia, e sobreviveu numa cópia islandesa feita em 1625 e confirmada por um bispo.
 E ela guarda uma última pista: a língua do documento não é exatamente islandês, nem exatamente norueguês. Ela tem os mesmos traços que aparecem nas runas da Groenlândia.
 É como se, no último documento, ainda desse para ouvir o sotaque deles.
+(pausa)
 É o último registro escrito dos vikings da Groenlândia.
+Depois desse casamento, nenhum documento volta a mencionar os colonos.
 
 [CENA: um barco partindo do fiorde em direção à Islândia]
 
@@ -338,6 +343,7 @@ O registro de radiocarbono mais recente encontrado nas colônias aponta para por
 [CENA: um quadro de investigação com os cinco suspeitos ligados por fios vermelhos]
 
 Então, quem foi o culpado?
+(pausa)
 A resposta das pesquisas atuais é: nenhum suspeito sozinho.
 O frio reduziu o pasto e o feno.
 O mercado derrubou o valor do marfim.
