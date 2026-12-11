@@ -184,3 +184,19 @@ window.SCENES = [
 
 // CTA 1 movido para antes do capítulo 2 (≈3 min): a cena do CTA (antes índice 11) passa a ser a 6
 (() => { const S0 = window.SCENES; const cta = S0.splice(11, 1)[0]; S0.splice(6, 0, cta); })();
+
+// HOOK dinâmico: a cena única do começo vira 8 cenas rápidas (uma por frase)
+(() => {
+  const S0 = window.SCENES;
+  const crowd = { shots: [[1.3, 500, 640], [1.3, 1400, 640]], draw(t, s) { const fl = trench(t, 480); for (let i = 0; i < 9; i++) soldier(t, -80 + i * 260 + Math.sin(t + i) * 6, fl, 0.8, ['stand', 'sit', 'hands'][i % 3], i % 4 === 3 ? 'fr' : 'br', { mood: ['focus', 'sad', null][i % 3], seed: 70 + i }); } };
+  const dayNight = { shots: [[1, 960, 540], [1.25, 960, 600]], draw(t, s) {
+    const k = ease(s.p); const sk = [mix('c9b49a', '0d1630', k), mix('eadfcf', '2a3a66', k)];
+    const fl = trench(t, 480, { sky: sk, stars: k > 0.6 }); if (k < 0.6) sun(1500, 120 + k * 500, 90, '#ffd66b'); else flare(t, 1200, 180);
+    soldier(t, 960, fl, 0.9, 'stand', 'br', { mood: k > 0.6 ? 'scared' : 'focus' });
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(5,10,30,${0.3 * k})`; ctx.fillRect(0, 0, W, H);
+  } };
+  function mix(c1, c2, p) { const a = c1.match(/\w\w/g).map(h => parseInt(h, 16)), b = c2.match(/\w\w/g).map(h => parseInt(h, 16)); return '#' + a.map((v, i) => Math.round(lerp(v, b[i], p)).toString(16).padStart(2, '0')).join(''); }
+  // índices atuais: 1 mapa, 5 Somme, 8 corte, 9 zigue-zague, 16 ratos, 38 cigarros
+  const hook = [S0[1], S0[9], S0[8], crowd, S0[5], S0[16], S0[38], dayNight];
+  S0.splice(0, 1, ...hook);
+})();

@@ -7,17 +7,38 @@
 
 ## HOOK (0:00 – 0:55)
 
-[CENA: silêncio; uma trincheira vazia ao amanhecer, névoa, arame farpado]
+[CENA: mapa da Europa com uma linha vermelha se desenhando do Mar do Norte até a Suíça]
 
 No inverno de 1914, existia uma linha que cortava a Europa de ponta a ponta.
 Ela começava no Mar do Norte e só terminava na fronteira da Suíça.
+
+[CENA: vista de cima da trincheira em zigue-zague, com uma explosão]
+
 Não era uma estrada. Nem um rio.
+
+[CENA: corte transversal da trincheira]
+
 Era um buraco no chão.
 (pausa)
+
+[CENA: trincheira lotada de soldados, a câmera passando por eles]
+
 Milhões de homens viveram dentro dele.
+
+[CENA: explosões de artilharia sobre o arame farpado]
+
 Ali, os soldados enfrentavam metralhadoras e artilharia.
+
+[CENA: ratos correndo pela borda da trincheira]
+
 Mas também enfrentavam inimigos que nenhum general tinha previsto: a lama, os ratos, os piolhos e uma doença que podia apodrecer os pés em apenas dez horas.
+
+[CENA: soldados inimigos trocando cigarros na neve]
+
 E no meio de tudo isso, num Natal, os inimigos saíram dos buracos e trocaram cigarros.
+
+[CENA: a trincheira com o céu passando do dia para a noite]
+
 Hoje você vai passar um dia inteiro numa trincheira da Primeira Guerra Mundial, do amanhecer até a noite. E vai entender por que os soldados temiam mais a noite do que o dia.
 
 ## CAPÍTULO 1 · A LINHA (0:55 – 2:50)

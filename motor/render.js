@@ -33,6 +33,10 @@ times.forEach((tm, i) => {
   const en = i + 1 < times.length ? times[i + 1].start - (segs[i + 1].pause || 0) : total;
   shots.push({ start: st, dur: en - st, scene: sc, k, sceneStart: sceneStart[sc], sceneDur: sceneEnd[sc] - sceneStart[sc] });
 });
+// planos longos viram vários cortes (~5 s), cada um com outro enquadramento
+{ const out = [], kc = {}; for (const sh of shots) { const n = sh.dur > 6.5 ? Math.ceil(sh.dur / 5) : 1;
+    for (let j = 0; j < n; j++) { kc[sh.scene] = (kc[sh.scene] ?? -1) + 1; out.push(Object.assign({}, sh, { start: sh.start + sh.dur * j / n, dur: sh.dur / n, k: kc[sh.scene] })); } }
+  shots.length = 0; shots.push(...out); }
 // ---------- destaques a partir do roteiro ----------
 const LEAD = 0.12, hls = [];
 const lineEnd = i => times[i].start + times[i].dur;
