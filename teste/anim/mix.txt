@@ -1,2 +1,0 @@
--i a0.mp3 -i a1.mp3 -i a2.mp3 -i a3.mp3 -i a4.mp3 -i a5.mp3 -i a6.mp3 -i a7.mp3
-[0:a]aresample=44100,apad=whole_dur=4.525[n0];[1:a]aresample=44100,apad=whole_dur=3.219[n1];[2:a]aresample=44100,apad=whole_dur=3.506[n2];[3:a]aresample=44100,apad=whole_dur=4.760[n3];[4:a]aresample=44100,apad=whole_dur=4.159[n4];[5:a]aresample=44100,apad=whole_dur=3.454[n5];[6:a]aresample=44100,apad=whole_dur=2.984[n6];[7:a]aresample=44100,apad=whole_dur=5.413[n7];[n0][n1][n2][n3][n4][n5][n6][n7]concat=n=8:v=0:a=1[nar]
