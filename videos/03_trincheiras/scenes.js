@@ -181,3 +181,6 @@ window.SCENES = [
   // 45 trincheira à noite, um sinalizador (CTA final)
   { shots: [[1, 960, 540], [1.2, 960, 600]], draw(t, s) { trench(t, 560, { sky: ['#0d1630', '#2a3a66'], stars: true }); flare(t, 960, 200); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = 'rgba(5,10,30,.25)'; ctx.fillRect(0, 0, W, H); } },
 ];
+
+// CTA 1 movido para antes do capítulo 2 (≈3 min): a cena do CTA (antes índice 11) passa a ser a 6
+(() => { const S0 = window.SCENES; const cta = S0.splice(11, 1)[0]; S0.splice(6, 0, cta); })();

@@ -59,6 +59,15 @@ Não funcionou. O arame continuou de pé e os abrigos fundos dos alemães resist
 A guerra de movimento tinha acabado. Começava a guerra de desgaste.
 E ela ia durar quase quatro anos, até a grande ofensiva alemã de março de 1918.
 
+## CTA 1 (≈4:30 – 4:55)
+
+[CENA: a trincheira ao entardecer; o botão de inscrição entra]
+
+Antes de começar o nosso dia na trincheira, um pedido rápido.
+Se você gosta de entender como era a vida real das pessoas na história, se inscreve no canal e deixa o seu like. Isso ajuda muito.
+E me conta nos comentários: quanto tempo você acha que aguentaria numa trincheira?
+Guarda essa resposta, porque daqui a pouco você vai descobrir quanto tempo eles aguentavam de verdade.
+
 ## CAPÍTULO 2 · ANATOMIA DE UM BURACO (2:50 – 4:30)
 
 [CENA: um pergaminho grego antigo; depois uma fortaleza do século 17 com valas em zigue-zague]
@@ -93,15 +102,6 @@ E, para observar o inimigo sem levar um tiro de um atirador de elite, os soldado
 Mais atrás ficavam os abrigos subterrâneos.
 Os britânicos chegavam a cavar abrigos de dois metros e meio a cinco metros de profundidade.
 Os alemães foram além: construíram abrigos de concreto, com vários andares, pelo menos quatro metros abaixo da terra, com ventilação e outras comodidades.
-
-## CTA 1 (≈4:30 – 4:55)
-
-[CENA: a trincheira ao entardecer; o botão de inscrição entra]
-
-Antes de começar o nosso dia na trincheira, um pedido rápido.
-Se você gosta de entender como era a vida real das pessoas na história, se inscreve no canal e deixa o seu like. Isso ajuda muito.
-E me conta nos comentários: quanto tempo você acha que aguentaria numa trincheira?
-Guarda essa resposta, porque daqui a pouco você vai descobrir quanto tempo eles aguentavam de verdade.
 
 ## CAPÍTULO 3 · DE DIA: O SILÊNCIO (4:55 – 7:15)
 
