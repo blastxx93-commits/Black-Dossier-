@@ -57,6 +57,15 @@ Os navios mercantes, que levavam comida, combustível e materiais para os paíse
 No Atlântico, submarinos alemões caçavam esses navios dia e noite.
 Trabalhar no mar tinha virado uma das profissões mais perigosas do planeta.
 
+[CENA: mapa-múndi, linhas de rotas marítimas]
+
+Para entender o tamanho disso: a Grã-Bretanha é uma ilha. Para sobreviver e continuar lutando, ela precisava importar mais de um milhão de toneladas de produtos por semana.
+A Alemanha sabia disso. A estratégia era simples: afundar navios mais rápido do que os aliados conseguissem construir.
+{DESTAQUE: contador · "3500 NAVIOS AFUNDADOS"}
+Essa disputa ficou conhecida como a Batalha do Atlântico, a campanha militar contínua mais longa de toda a Segunda Guerra.
+Até o fim da guerra, cerca de três mil e quinhentos navios mercantes foram afundados no Atlântico.
+Cada um deles levava uma tripulação como a de Poon.
+
 {DESTAQUE: etiqueta de nome · "SS BENLOMOND · CARGUEIRO BRITÂNICO"}
 [CENA: o cargueiro Benlomond navegando]
 
@@ -132,7 +141,10 @@ Até que viu uma coisa flutuando.
 Uma jangada salva-vidas de madeira. Vazia.
 {DESTAQUE: etiqueta · "BALSA CARLEY"}
 Era uma balsa do tipo Carley, um modelo de jangada salva-vidas que os navios levavam justamente para emergências como aquela.
-Ela não afunda e não vira com facilidade. Mas não tem como ser guiada: vai para onde o mar levar.
+Ela foi inventada por um americano chamado Horace Carley, que a patenteou em 1903.
+A ideia era simples: um anel de tubo de metal, envolto em cortiça ou paina e coberto de lona, com um piso de ripas de madeira.
+Mesmo se virasse de cabeça para baixo, ela continuava flutuando do mesmo jeito.
+Mas ela não tinha leme, nem vela. Ia para onde o mar levasse.
 Poon nadou como conseguiu e subiu a bordo.
 
 [CENA: ao longe, outra jangada com quatro ou cinco homens acenando]
@@ -165,7 +177,7 @@ Jangadas salva-vidas daquela época levavam um estoque de emergência. E aquela 
 um tanque com quarenta e cinco litros de água doce;
 seis caixas de bolacha dura, um biscoito seco feito para durar meses;
 quase um quilo de chocolate;
-dez latas de pemmican, uma mistura de carne seca e gordura;
+dez latas de pemmican, uma mistura de carne seca e gordura, criada por povos indígenas da América do Norte. É um alimento muito calórico, feito justamente para durar;
 cinco latas de leite evaporado;
 uma garrafa de suco de limão;
 e uma lata de óleo de massagem.
@@ -275,6 +287,12 @@ Assim, aos poucos, Poon montou um sistema de pesca com sucata.
 
 ## CAPÍTULO 6 · DIA 70: A SEDE (13:15 – 15:15)
 
+[CENA: a jangada pequena no mar imenso]
+
+Vamos parar um segundo para entender onde Poon estava neste momento.
+Ele tinha perdido o navio, sido abandonado por um submarino, ignorado por navios e perdido de vista por um avião.
+A comida tinha acabado. E ele ainda não sabia que estava, mais ou menos, na metade da sua história.
+
 {DESTAQUE: contador · "DIA 70"}
 [CENA: o tanque de água vazio, sol forte]
 
@@ -359,6 +377,11 @@ Passou a contar só as luas cheias.
 Uma lua cheia, um mês.
 (pausa)
 E as luas foram passando. Uma. Duas. Três. Quatro.
+
+[CENA: lua cheia nascendo sobre o mar]
+
+Para ter uma ideia do que são cento e trinta e três dias: é mais de quatro meses.
+Poon entrou na jangada em novembro de 1942. Viu o Natal e o Ano Novo passarem no meio do oceano. E continuava lá quando chegou abril.
 
 [CENA: mapa: a jangada derivando para oeste, linha pontilhada]
 

@@ -1,5 +1,5 @@
 # Narração pela AI33.pro (ElevenLabs) + tempo de cada palavra alinhado ao TEXTO ORIGINAL -> a{i}.mp3, words.json
-import json, time, requests, difflib, unicodedata, re, os, sys, concurrent.futures as cf
+import json, hashlib, shutil, time, requests, difflib, unicodedata, re, os, sys, concurrent.futures as cf
 VOICE = 'elevenlabs_B5xRoCa6SWVg1zvHSzbF'  # Eduardo - Professional, Firm, Reliable (BR)
 SPEED = '1.1'  # velocidade da fala (0.5 a 1.5)
 API, H = 'https://api.ai33.pro', {'xi-api-key': 'proxy-injected'}  # chave injetada pelo proxy do ambiente
@@ -10,9 +10,11 @@ TXT = lambda s: s['say'] if isinstance(s, dict) else s[0]   # texto falado
 ORIG = lambda s: s['text'] if isinstance(s, dict) else s[0] # texto da legenda
 norm = lambda x: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', x.lower()))
 
+KEY = lambda i: hashlib.md5((TXT(S[i]) + VOICE + SPEED).encode()).hexdigest()[:16]
 def tts(i):
-    cache = f'audio/a{i}.words.json'
-    if os.path.exists(cache) and os.path.exists(f'audio/a{i}.mp3'): return json.load(open(cache))
+    k = KEY(i); cache = f'audio/cache/{k}.words.json'
+    if os.path.exists(cache):
+        shutil.copy(f'audio/cache/{k}.mp3', f'audio/a{i}.mp3'); return json.load(open(cache))
     for tent in range(10):
         try: return _tts(i)
         except Exception as e: print('retry', i, repr(e)[:200], flush=True); time.sleep(10 + tent * 10)
@@ -29,7 +31,8 @@ def _tts(i):
         if d['status'] == 'done' and md.get('transcript_status') == 'completed': break
     open(f'audio/a{i}.mp3', 'wb').write(requests.get(md['audio_url']).content)
     tw = [w for seg in requests.get(md['json_url']).json() for w in seg['words'] if w['type'] == 'word']
-    json.dump(tw, open(f'audio/a{i}.words.json', 'w')); print('ok', i, flush=True); return tw
+    os.makedirs('audio/cache', exist_ok=True); k = KEY(i)
+    shutil.copy(f'audio/a{i}.mp3', f'audio/cache/{k}.mp3'); json.dump(tw, open(f'audio/cache/{k}.words.json', 'w')); print('ok', i, flush=True); return tw
 
 def align(orig_text, tw):
     """Mapeia as palavras do roteiro nos tempos da transcrição (números falados por extenso etc.)."""

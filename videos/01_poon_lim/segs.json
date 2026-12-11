@@ -198,9 +198,54 @@
   "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
  },
  {
+  "text": "Para entender o tamanho disso: a Grã-Bretanha é uma ilha. Para sobreviver e continuar lutando, ela precisava importar mais de um milhão de toneladas de produtos por semana.",
+  "say": "Para entender o tamanho disso: a Grã-Bretanha é uma ilha. Para sobreviver e continuar lutando, ela precisava importar mais de um milhão de toneladas de produtos por semana.",
+  "scene": 5,
+  "scene_desc": "mapa-múndi, linhas de rotas marítimas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
+ },
+ {
+  "text": "A Alemanha sabia disso. A estratégia era simples: afundar navios mais rápido do que os aliados conseguissem construir.",
+  "say": "A Alemanha sabia disso. A estratégia era simples: afundar navios mais rápido do que os aliados conseguissem construir.",
+  "scene": 5,
+  "scene_desc": "mapa-múndi, linhas de rotas marítimas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
+ },
+ {
+  "text": "Essa disputa ficou conhecida como a Batalha do Atlântico, a campanha militar contínua mais longa de toda a Segunda Guerra.",
+  "say": "Essa disputa ficou conhecida como a Batalha do Atlântico, a campanha militar contínua mais longa de toda a Segunda Guerra.",
+  "scene": 5,
+  "scene_desc": "mapa-múndi, linhas de rotas marítimas",
+  "hl": "contador · \"3500 NAVIOS AFUNDADOS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
+ },
+ {
+  "text": "Até o fim da guerra, cerca de três mil e quinhentos navios mercantes foram afundados no Atlântico.",
+  "say": "Até o fim da guerra, cerca de três mil e quinhentos navios mercantes foram afundados no Atlântico.",
+  "scene": 5,
+  "scene_desc": "mapa-múndi, linhas de rotas marítimas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
+ },
+ {
+  "text": "Cada um deles levava uma tripulação como a de Poon.",
+  "say": "Cada um deles levava uma tripulação como a de Poon.",
+  "scene": 5,
+  "scene_desc": "mapa-múndi, linhas de rotas marítimas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O MARINHEIRO DE HAINAN (0:45 – 2:45)"
+ },
+ {
   "text": "Em 1942, Poon trabalhava no Benlomond, um cargueiro britânico da companhia Ben Line.",
   "say": "Em 1942, Poon trabalhava no Ben-lômond, um cargueiro britânico da companhia Ben Line.",
-  "scene": 5,
+  "scene": 6,
   "scene_desc": "o cargueiro Benlomond navegando",
   "hl": "etiqueta de nome · \"SS BENLOMOND · CARGUEIRO BRITÂNICO\"",
   "pause": 0.0,
@@ -209,7 +254,7 @@
  {
   "text": "Os oficiais eram britânicos. A maior parte da tripulação era chinesa.",
   "say": "Os oficiais eram britânicos. A maior parte da tripulação era chinesa.",
-  "scene": 5,
+  "scene": 6,
   "scene_desc": "o cargueiro Benlomond navegando",
   "hl": null,
   "pause": 0.0,
@@ -218,7 +263,7 @@
  {
   "text": "Poon era o segundo comissário do refeitório: servia as refeições da tripulação.",
   "say": "Poon era o segundo comissário do refeitório: servia as refeições da tripulação.",
-  "scene": 5,
+  "scene": 6,
   "scene_desc": "o cargueiro Benlomond navegando",
   "hl": null,
   "pause": 0.0,
@@ -227,7 +272,7 @@
  {
   "text": "O navio fazia uma viagem longa: saiu de Suez, no Egito, e seguia para Nova York, passando pela Cidade do Cabo, na África do Sul, e por Paramaribo, no Suriname.",
   "say": "O navio fazia uma viagem longa: saiu de Suez, no Egito, e seguia para Nova York, passando pela Cidade do Cabo, na África do Sul, e por Paramaribo, no Suriname.",
-  "scene": 6,
+  "scene": 7,
   "scene_desc": "mapa animado traçando a rota",
   "hl": "mapa · rota Suez → Cidade do Cabo → Paramaribo → Nova York",
   "pause": 0.0,
@@ -236,7 +281,7 @@
  {
   "text": "O Benlomond tinha algumas armas para se defender. Mas atravessava o oceano sozinho, sem escolta.",
   "say": "O Ben-lômond tinha algumas armas para se defender. Mas atravessava o oceano sozinho, sem escolta.",
-  "scene": 6,
+  "scene": 7,
   "scene_desc": "mapa animado traçando a rota",
   "hl": null,
   "pause": 0.0,
@@ -245,7 +290,7 @@
  {
   "text": "E navegava a cerca de doze nós, pouco mais de vinte quilômetros por hora.",
   "say": "E navegava a cerca de doze nós, pouco mais de vinte quilômetros por hora.",
-  "scene": 6,
+  "scene": 7,
   "scene_desc": "mapa animado traçando a rota",
   "hl": null,
   "pause": 0.0,
@@ -254,7 +299,7 @@
  {
   "text": "Para um submarino, era um alvo lento.",
   "say": "Para um submarino, era um alvo lento.",
-  "scene": 6,
+  "scene": 7,
   "scene_desc": "mapa animado traçando a rota",
   "hl": null,
   "pause": 0.0,
@@ -263,7 +308,7 @@
  {
   "text": "Antes de continuar, um pedido rápido.",
   "say": "Antes de continuar, um pedido rápido.",
-  "scene": 7,
+  "scene": 8,
   "scene_desc": "o Benlomond navegando ao pôr do sol, calmo; o botão de inscrição entra com o motion do pacote",
   "hl": null,
   "pause": 0.0,
@@ -272,7 +317,7 @@
  {
   "text": "Se você gosta de histórias reais que parecem impossíveis, se inscreve no canal e deixa o seu like.",
   "say": "Se você gosta de histórias reais que parecem impossíveis, se inscreve no canal e deixa o seu like.",
-  "scene": 7,
+  "scene": 8,
   "scene_desc": "o Benlomond navegando ao pôr do sol, calmo; o botão de inscrição entra com o motion do pacote",
   "hl": null,
   "pause": 0.0,
@@ -281,7 +326,7 @@
  {
   "text": "Isso ajuda muito este trabalho a chegar em mais gente.",
   "say": "Isso ajuda muito este trabalho a chegar em mais gente.",
-  "scene": 7,
+  "scene": 8,
   "scene_desc": "o Benlomond navegando ao pôr do sol, calmo; o botão de inscrição entra com o motion do pacote",
   "hl": null,
   "pause": 0.0,
@@ -290,7 +335,7 @@
  {
   "text": "E me conta nos comentários: você acha que sobreviveria um único dia no lugar dele?",
   "say": "E me conta nos comentários: você acha que sobreviveria um único dia no lugar dele?",
-  "scene": 7,
+  "scene": 8,
   "scene_desc": "o Benlomond navegando ao pôr do sol, calmo; o botão de inscrição entra com o motion do pacote",
   "hl": null,
   "pause": 0.0,
@@ -299,7 +344,7 @@
  {
   "text": "Agora, voltando para a noite que mudou a vida de Poon Lim.",
   "say": "Agora, voltando para a noite que mudou a vida de Poon Lim.",
-  "scene": 7,
+  "scene": 8,
   "scene_desc": "o Benlomond navegando ao pôr do sol, calmo; o botão de inscrição entra com o motion do pacote",
   "hl": null,
   "pause": 0.0,
@@ -308,7 +353,7 @@
  {
   "text": "Vinte e três de novembro de 1942.",
   "say": "Vinte e três de novembro de 1942.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": "data/local · \"23 DE NOVEMBRO DE 1942 · ATLÂNTICO\"",
   "pause": 0.0,
@@ -317,7 +362,7 @@
  {
   "text": "O Benlomond está no Atlântico, a cerca de quatrocentos quilômetros da costa norte do Brasil.",
   "say": "O Ben-lômond está no Atlântico, a cerca de quatrocentos quilômetros da costa norte do Brasil.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": null,
   "pause": 0.0,
@@ -326,7 +371,7 @@
  {
   "text": "Sem que ninguém a bordo perceba, um submarino alemão está na mesma área.",
   "say": "Sem que ninguém a bordo perceba, um submarino alemão está na mesma área.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": null,
   "pause": 0.0,
@@ -335,7 +380,7 @@
  {
   "text": "O nome dele era U-172.",
   "say": "O nome dele era U cento e setenta e dois.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": "etiqueta de nome · \"U-172 · SUBMARINO ALEMÃO\"",
   "pause": 0.0,
@@ -344,7 +389,7 @@
  {
   "text": "O submarino dispara.",
   "say": "O submarino dispara.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": null,
   "pause": 0.0,
@@ -353,7 +398,7 @@
  {
   "text": "Dois torpedos atingem o Benlomond.",
   "say": "Dois torpedos atingem o Ben-lômond.",
-  "scene": 8,
+  "scene": 9,
   "scene_desc": "noite, o Benlomond em mar aberto; abaixo d'água, a silhueta do submarino",
   "hl": null,
   "pause": 0.9,
@@ -362,7 +407,7 @@
  {
   "text": "Poon estava na cabine. Ele pega o colete salva-vidas e corre para o seu posto no barco salva-vidas.",
   "say": "Poon estava na cabine. Ele pega o colete salva-vidas e corre para o seu posto no barco salva-vidas.",
-  "scene": 9,
+  "scene": 10,
   "scene_desc": "explosão no casco, o navio inclina",
   "hl": null,
   "pause": 0.0,
@@ -371,7 +416,7 @@
  {
   "text": "Lá estão dois oficiais e um marinheiro tentando soltar um dos botes.",
   "say": "Lá estão dois oficiais e um marinheiro tentando soltar um dos botes.",
-  "scene": 9,
+  "scene": 10,
   "scene_desc": "explosão no casco, o navio inclina",
   "hl": null,
   "pause": 0.0,
@@ -380,7 +425,7 @@
  {
   "text": "Eles conseguem levantar o barco do suporte. Estão prestes a baixá-lo até a água…",
   "say": "Eles conseguem levantar o barco do suporte. Estão prestes a baixá-lo até a água…",
-  "scene": 9,
+  "scene": 10,
   "scene_desc": "explosão no casco, o navio inclina",
   "hl": null,
   "pause": 0.0,
@@ -389,7 +434,7 @@
  {
   "text": "Quando uma onda arrasta Poon para fora do navio.",
   "say": "Quando uma onda arrasta Poon para fora do navio.",
-  "scene": 9,
+  "scene": 10,
   "scene_desc": "explosão no casco, o navio inclina",
   "hl": null,
   "pause": 0.9,
@@ -398,7 +443,7 @@
  {
   "text": "O Benlomond afundou em cerca de dois minutos.",
   "say": "O Ben-lômond afundou em cerca de dois minutos.",
-  "scene": 10,
+  "scene": 11,
   "scene_desc": "o navio afundando rápido",
   "hl": "cronômetro · \"2 MINUTOS\"",
   "pause": 0.0,
@@ -407,7 +452,7 @@
  {
   "text": "E, quando um navio desse tamanho afunda, ele puxa tudo o que está perto.",
   "say": "E, quando um navio desse tamanho afunda, ele puxa tudo o que está perto.",
-  "scene": 10,
+  "scene": 11,
   "scene_desc": "o navio afundando rápido",
   "hl": null,
   "pause": 0.0,
@@ -416,7 +461,7 @@
  {
   "text": "Poon foi arrastado para baixo d'água.",
   "say": "Poon foi arrastado para baixo d'água.",
-  "scene": 10,
+  "scene": 11,
   "scene_desc": "o navio afundando rápido",
   "hl": null,
   "pause": 0.0,
@@ -425,7 +470,7 @@
  {
   "text": "Quando finalmente voltou à superfície, o navio não existia mais.",
   "say": "Quando finalmente voltou à superfície, o navio não existia mais.",
-  "scene": 11,
+  "scene": 12,
   "scene_desc": "debaixo d'água, bolhas, ele subindo",
   "hl": null,
   "pause": 0.0,
@@ -434,7 +479,7 @@
  {
   "text": "Restavam só algumas tábuas boiando.",
   "say": "Restavam só algumas tábuas boiando.",
-  "scene": 11,
+  "scene": 12,
   "scene_desc": "debaixo d'água, bolhas, ele subindo",
   "hl": null,
   "pause": 0.0,
@@ -443,7 +488,7 @@
  {
   "text": "Ele agarrou uma delas, para ajudar o colete a mantê-lo flutuando.",
   "say": "Ele agarrou uma delas, para ajudar o colete a mantê-lo flutuando.",
-  "scene": 11,
+  "scene": 12,
   "scene_desc": "debaixo d'água, bolhas, ele subindo",
   "hl": null,
   "pause": 0.0,
@@ -452,7 +497,7 @@
  {
   "text": "E foi então que aconteceu a cena do começo deste vídeo.",
   "say": "E foi então que aconteceu a cena do começo deste vídeo.",
-  "scene": 12,
+  "scene": 13,
   "scene_desc": "o submarino emerge ao lado; tripulantes no convés",
   "hl": null,
   "pause": 0.0,
@@ -461,7 +506,7 @@
  {
   "text": "O submarino subiu à superfície. A tripulação viu Poon na água.",
   "say": "O submarino subiu à superfície. A tripulação viu Poon na água.",
-  "scene": 12,
+  "scene": 13,
   "scene_desc": "o submarino emerge ao lado; tripulantes no convés",
   "hl": null,
   "pause": 0.0,
@@ -470,7 +515,7 @@
  {
   "text": "Em vez de resgatá-lo, os marinheiros riram e fizeram sinal para ele ir embora.",
   "say": "Em vez de resgatá-lo, os marinheiros riram e fizeram sinal para ele ir embora.",
-  "scene": 12,
+  "scene": 13,
   "scene_desc": "o submarino emerge ao lado; tripulantes no convés",
   "hl": null,
   "pause": 0.0,
@@ -479,7 +524,7 @@
  {
   "text": "O U-172 partiu. E Poon ficou sozinho, no escuro, no meio do oceano.",
   "say": "O U cento e setenta e dois partiu. E Poon ficou sozinho, no escuro, no meio do oceano.",
-  "scene": 12,
+  "scene": 13,
   "scene_desc": "o submarino emerge ao lado; tripulantes no convés",
   "hl": null,
   "pause": 0.0,
@@ -488,7 +533,7 @@
  {
   "text": "Ele ficou cerca de duas horas na água, agarrado à tábua.",
   "say": "Ele ficou cerca de duas horas na água, agarrado à tábua.",
-  "scene": 13,
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": "cronômetro · \"2 HORAS NA ÁGUA\"",
   "pause": 0.0,
@@ -497,7 +542,7 @@
  {
   "text": "Até que viu uma coisa flutuando.",
   "say": "Até que viu uma coisa flutuando.",
-  "scene": 13,
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": null,
   "pause": 0.0,
@@ -506,7 +551,7 @@
  {
   "text": "Uma jangada salva-vidas de madeira. Vazia.",
   "say": "Uma jangada salva-vidas de madeira. Vazia.",
-  "scene": 13,
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": null,
   "pause": 0.0,
@@ -515,16 +560,43 @@
  {
   "text": "Era uma balsa do tipo Carley, um modelo de jangada salva-vidas que os navios levavam justamente para emergências como aquela.",
   "say": "Era uma balsa do tipo Carley, um modelo de jangada salva-vidas que os navios levavam justamente para emergências como aquela.",
-  "scene": 13,
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": "etiqueta · \"BALSA CARLEY\"",
   "pause": 0.0,
   "chap": "CAPÍTULO 2 · DOIS MINUTOS (3:15 – 5:45)"
  },
  {
-  "text": "Ela não afunda e não vira com facilidade. Mas não tem como ser guiada: vai para onde o mar levar.",
-  "say": "Ela não afunda e não vira com facilidade. Mas não tem como ser guiada: vai para onde o mar levar.",
-  "scene": 13,
+  "text": "Ela foi inventada por um americano chamado Horace Carley, que a patenteou em 1903.",
+  "say": "Ela foi inventada por um americano chamado Horace Carley, que a patenteou em 1903.",
+  "scene": 14,
+  "scene_desc": "ele boiando, o céu mudando aos poucos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · DOIS MINUTOS (3:15 – 5:45)"
+ },
+ {
+  "text": "A ideia era simples: um anel de tubo de metal, envolto em cortiça ou paina e coberto de lona, com um piso de ripas de madeira.",
+  "say": "A ideia era simples: um anel de tubo de metal, envolto em cortiça ou paina e coberto de lona, com um piso de ripas de madeira.",
+  "scene": 14,
+  "scene_desc": "ele boiando, o céu mudando aos poucos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · DOIS MINUTOS (3:15 – 5:45)"
+ },
+ {
+  "text": "Mesmo se virasse de cabeça para baixo, ela continuava flutuando do mesmo jeito.",
+  "say": "Mesmo se virasse de cabeça para baixo, ela continuava flutuando do mesmo jeito.",
+  "scene": 14,
+  "scene_desc": "ele boiando, o céu mudando aos poucos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · DOIS MINUTOS (3:15 – 5:45)"
+ },
+ {
+  "text": "Mas ela não tinha leme, nem vela. Ia para onde o mar levasse.",
+  "say": "Mas ela não tinha leme, nem vela. Ia para onde o mar levasse.",
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": null,
   "pause": 0.0,
@@ -533,7 +605,7 @@
  {
   "text": "Poon nadou como conseguiu e subiu a bordo.",
   "say": "Poon nadou como conseguiu e subiu a bordo.",
-  "scene": 13,
+  "scene": 14,
   "scene_desc": "ele boiando, o céu mudando aos poucos",
   "hl": null,
   "pause": 0.0,
@@ -542,7 +614,7 @@
  {
   "text": "E, à distância, viu mais uma esperança: outra jangada, com quatro ou cinco homens.",
   "say": "E, à distância, viu mais uma esperança: outra jangada, com quatro ou cinco homens.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -551,7 +623,7 @@
  {
   "text": "Eles acenavam, chamando Poon para se juntar a eles.",
   "say": "Eles acenavam, chamando Poon para se juntar a eles.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -560,7 +632,7 @@
  {
   "text": "Poon achou que eram artilheiros do navio, os homens que operavam as armas de defesa a bordo.",
   "say": "Poon achou que eram artilheiros do navio, os homens que operavam as armas de defesa a bordo.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -569,7 +641,7 @@
  {
   "text": "Mas a jangada dele não tinha remo, nem vela, nem nenhum jeito de se mover.",
   "say": "Mas a jangada dele não tinha remo, nem vela, nem nenhum jeito de se mover.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -578,7 +650,7 @@
  {
   "text": "Ele só podia olhar.",
   "say": "Ele só podia olhar.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -587,7 +659,7 @@
  {
   "text": "E, aos poucos, as correntes afastaram as duas jangadas, até que a outra sumiu no horizonte.",
   "say": "E, aos poucos, as correntes afastaram as duas jangadas, até que a outra sumiu no horizonte.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -596,7 +668,7 @@
  {
   "text": "Aqueles homens nunca mais foram vistos.",
   "say": "Aqueles homens nunca mais foram vistos.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.9,
@@ -605,7 +677,7 @@
  {
   "text": "Dos tripulantes do Benlomond, cinquenta e dois morreram, incluindo o capitão, John Maul.",
   "say": "Dos tripulantes do Ben-lômond, cinquenta e dois morreram, incluindo o capitão, John Maul.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": null,
   "pause": 0.0,
@@ -614,7 +686,7 @@
  {
   "text": "Só um homem sobreviveu.",
   "say": "Só um homem sobreviveu.",
-  "scene": 14,
+  "scene": 15,
   "scene_desc": "ao longe, outra jangada com quatro ou cinco homens acenando",
   "hl": "contador · \"1 SOBREVIVENTE\"",
   "pause": 0.0,
@@ -623,7 +695,7 @@
  {
   "text": "Quando o sol nasceu, Poon pôde ver onde estava.",
   "say": "Quando o sol nasceu, Poon pôde ver onde estava.",
-  "scene": 15,
+  "scene": 16,
   "scene_desc": "amanhecer, a jangada pequena no mar imenso",
   "hl": "contador · \"DIA 1\"",
   "pause": 0.0,
@@ -632,7 +704,7 @@
  {
   "text": "A jangada tinha cerca de dois metros e meio. Uma plataforma de madeira no meio do Atlântico.",
   "say": "A jangada tinha cerca de dois metros e meio. Uma plataforma de madeira no meio do Atlântico.",
-  "scene": 15,
+  "scene": 16,
   "scene_desc": "amanhecer, a jangada pequena no mar imenso",
   "hl": "etiqueta · \"JANGADA · 2,4 METROS\"",
   "pause": 0.0,
@@ -641,7 +713,7 @@
  {
   "text": "Mas ela não estava vazia.",
   "say": "Mas ela não estava vazia.",
-  "scene": 15,
+  "scene": 16,
   "scene_desc": "amanhecer, a jangada pequena no mar imenso",
   "hl": null,
   "pause": 0.0,
@@ -650,7 +722,7 @@
  {
   "text": "Jangadas salva-vidas daquela época levavam um estoque de emergência. E aquela tinha:",
   "say": "Jangadas salva-vidas daquela época levavam um estoque de emergência. E aquela tinha:",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -659,7 +731,7 @@
  {
   "text": "um tanque com quarenta e cinco litros de água doce;",
   "say": "um tanque com quarenta e cinco litros de água doce;",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -668,7 +740,7 @@
  {
   "text": "seis caixas de bolacha dura, um biscoito seco feito para durar meses;",
   "say": "seis caixas de bolacha dura, um biscoito seco feito para durar meses;",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -677,16 +749,16 @@
  {
   "text": "quase um quilo de chocolate;",
   "say": "quase um quilo de chocolate;",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
   "chap": "CAPÍTULO 3 · DIA 1: O INVENTÁRIO (5:45 – 8:15)"
  },
  {
-  "text": "dez latas de pemmican, uma mistura de carne seca e gordura;",
-  "say": "dez latas de pêmican, uma mistura de carne seca e gordura;",
-  "scene": 16,
+  "text": "dez latas de pemmican, uma mistura de carne seca e gordura, criada por povos indígenas da América do Norte. É um alimento muito calórico, feito justamente para durar;",
+  "say": "dez latas de pêmican, uma mistura de carne seca e gordura, criada por povos indígenas da América do Norte. É um alimento muito calórico, feito justamente para durar;",
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -695,7 +767,7 @@
  {
   "text": "cinco latas de leite evaporado;",
   "say": "cinco latas de leite evaporado;",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -704,7 +776,7 @@
  {
   "text": "uma garrafa de suco de limão;",
   "say": "uma garrafa de suco de limão;",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -713,7 +785,7 @@
  {
   "text": "e uma lata de óleo de massagem.",
   "say": "e uma lata de óleo de massagem.",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -722,7 +794,7 @@
  {
   "text": "Para pedir socorro, havia sinalizadores, duas latas de fumaça e uma lanterna.",
   "say": "Para pedir socorro, havia sinalizadores, duas latas de fumaça e uma lanterna.",
-  "scene": 16,
+  "scene": 17,
   "scene_desc": "itens aparecendo um a um ao redor da jangada, com ícones",
   "hl": null,
   "pause": 0.0,
@@ -731,7 +803,7 @@
  {
   "text": "Para quem achava que ia ser resgatado em poucos dias, era bastante.",
   "say": "Para quem achava que ia ser resgatado em poucos dias, era bastante.",
-  "scene": 17,
+  "scene": 18,
   "scene_desc": "ele organizando os itens, comendo pouco",
   "hl": null,
   "pause": 0.0,
@@ -740,7 +812,7 @@
  {
   "text": "Poon começou a comer e a beber o que tinha. Mas ainda não sabia quanto tempo aquilo teria que durar.",
   "say": "Poon começou a comer e a beber o que tinha. Mas ainda não sabia quanto tempo aquilo teria que durar.",
-  "scene": 17,
+  "scene": 18,
   "scene_desc": "ele organizando os itens, comendo pouco",
   "hl": null,
   "pause": 0.0,
@@ -749,7 +821,7 @@
  {
   "text": "O primeiro inimigo apareceu logo: o sol.",
   "say": "O primeiro inimigo apareceu logo: o sol.",
-  "scene": 18,
+  "scene": 19,
   "scene_desc": "céu limpo, sol forte, ele protegendo o rosto",
   "hl": null,
   "pause": 0.0,
@@ -758,7 +830,7 @@
  {
   "text": "Perto da linha do Equador, não existe sombra no mar.",
   "say": "Perto da linha do Equador, não existe sombra no mar.",
-  "scene": 18,
+  "scene": 19,
   "scene_desc": "céu limpo, sol forte, ele protegendo o rosto",
   "hl": null,
   "pause": 0.0,
@@ -767,7 +839,7 @@
  {
   "text": "Por sorte, a jangada tinha quatro mastros e uma lona.",
   "say": "Por sorte, a jangada tinha quatro mastros e uma lona.",
-  "scene": 18,
+  "scene": 19,
   "scene_desc": "céu limpo, sol forte, ele protegendo o rosto",
   "hl": null,
   "pause": 0.0,
@@ -776,7 +848,7 @@
  {
   "text": "Poon montou um toldo.",
   "say": "Poon montou um toldo.",
-  "scene": 18,
+  "scene": 19,
   "scene_desc": "céu limpo, sol forte, ele protegendo o rosto",
   "hl": null,
   "pause": 0.0,
@@ -785,7 +857,7 @@
  {
   "text": "Ele protegia do sol. E, como você vai ver, mais tarde ia salvar a vida dele de outra forma.",
   "say": "Ele protegia do sol. E, como você vai ver, mais tarde ia salvar a vida dele de outra forma.",
-  "scene": 18,
+  "scene": 19,
   "scene_desc": "céu limpo, sol forte, ele protegendo o rosto",
   "hl": null,
   "pause": 0.0,
@@ -794,7 +866,7 @@
  {
   "text": "E havia o problema de que ele não nadava bem.",
   "say": "E havia o problema de que ele não nadava bem.",
-  "scene": 19,
+  "scene": 20,
   "scene_desc": "ele amarrando uma corda no pulso",
   "hl": null,
   "pause": 0.0,
@@ -803,7 +875,7 @@
  {
   "text": "Uma onda mais forte, um escorregão, e ele poderia cair no mar e não conseguir voltar.",
   "say": "Uma onda mais forte, um escorregão, e ele poderia cair no mar e não conseguir voltar.",
-  "scene": 19,
+  "scene": 20,
   "scene_desc": "ele amarrando uma corda no pulso",
   "hl": null,
   "pause": 0.0,
@@ -812,7 +884,7 @@
  {
   "text": "Então Poon amarrou uma corda da jangada ao próprio pulso.",
   "say": "Então Poon amarrou uma corda da jangada ao próprio pulso.",
-  "scene": 19,
+  "scene": 20,
   "scene_desc": "ele amarrando uma corda no pulso",
   "hl": null,
   "pause": 0.0,
@@ -821,7 +893,7 @@
  {
   "text": "Se caísse, teria como se puxar de volta.",
   "say": "Se caísse, teria como se puxar de volta.",
-  "scene": 19,
+  "scene": 20,
   "scene_desc": "ele amarrando uma corda no pulso",
   "hl": null,
   "pause": 0.0,
@@ -830,7 +902,7 @@
  {
   "text": "Para não perder a noção do tempo, ele começou a contar os dias.",
   "say": "Para não perder a noção do tempo, ele começou a contar os dias.",
-  "scene": 20,
+  "scene": 21,
   "scene_desc": "close na corda com nós",
   "hl": null,
   "pause": 0.0,
@@ -839,7 +911,7 @@
  {
   "text": "Cada dia, um nó na corda.",
   "say": "Cada dia, um nó na corda.",
-  "scene": 20,
+  "scene": 21,
   "scene_desc": "close na corda com nós",
   "hl": null,
   "pause": 0.0,
@@ -848,7 +920,7 @@
  {
   "text": "Nas semanas seguintes, aconteceu algo que parece impossível.",
   "say": "Nas semanas seguintes, aconteceu algo que parece impossível.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.0,
@@ -857,7 +929,7 @@
  {
   "text": "Navios passaram perto da jangada.",
   "say": "Navios passaram perto da jangada.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.0,
@@ -866,7 +938,7 @@
  {
   "text": "As tripulações de cargueiros chegaram a vê-lo.",
   "say": "As tripulações de cargueiros chegaram a vê-lo.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.0,
@@ -875,7 +947,7 @@
  {
   "text": "E Poon gritava pedindo ajuda, em inglês, que ele falava bem.",
   "say": "E Poon gritava pedindo ajuda, em inglês, que ele falava bem.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.0,
@@ -884,7 +956,7 @@
  {
   "text": "Nenhum deles parou.",
   "say": "Nenhum deles parou.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.9,
@@ -893,7 +965,7 @@
  {
   "text": "Ninguém nem acenou de volta.",
   "say": "Ninguém nem acenou de volta.",
-  "scene": 21,
+  "scene": 22,
   "scene_desc": "um cargueiro no horizonte; ele se levanta, acena e grita",
   "hl": null,
   "pause": 0.0,
@@ -902,7 +974,7 @@
  {
   "text": "Por quê?",
   "say": "Por quê?",
-  "scene": 22,
+  "scene": 23,
   "scene_desc": "o navio se afastando, ele sentado",
   "hl": null,
   "pause": 0.0,
@@ -911,7 +983,7 @@
  {
   "text": "O próprio Poon tinha uma explicação. Ele acreditava que não o resgataram porque ele era asiático.",
   "say": "O próprio Poon tinha uma explicação. Ele acreditava que não o resgataram porque ele era asiático.",
-  "scene": 22,
+  "scene": 23,
   "scene_desc": "o navio se afastando, ele sentado",
   "hl": null,
   "pause": 0.0,
@@ -920,7 +992,7 @@
  {
   "text": "Em plena guerra, uma tripulação poderia achar que ele era um marinheiro japonês, ou seja, um inimigo.",
   "say": "Em plena guerra, uma tripulação poderia achar que ele era um marinheiro japonês, ou seja, um inimigo.",
-  "scene": 22,
+  "scene": 23,
   "scene_desc": "o navio se afastando, ele sentado",
   "hl": null,
   "pause": 0.0,
@@ -929,7 +1001,7 @@
  {
   "text": "Mas existe outra explicação, e as duas podem ser verdade ao mesmo tempo.",
   "say": "Mas existe outra explicação, e as duas podem ser verdade ao mesmo tempo.",
-  "scene": 23,
+  "scene": 24,
   "scene_desc": "diagrama simples: jangada com \"sobrevivente\", submarino escondido embaixo",
   "hl": null,
   "pause": 0.0,
@@ -938,7 +1010,7 @@
  {
   "text": "Durante a guerra, corria um boato entre os marinheiros: submarinos alemães usariam um \"sobrevivente\" numa jangada como isca.",
   "say": "Durante a guerra, corria um boato entre os marinheiros: submarinos alemães usariam um \"sobrevivente\" numa jangada como isca.",
-  "scene": 23,
+  "scene": 24,
   "scene_desc": "diagrama simples: jangada com \"sobrevivente\", submarino escondido embaixo",
   "hl": null,
   "pause": 0.0,
@@ -947,7 +1019,7 @@
  {
   "text": "O navio parava para o resgate… e virava um alvo parado, fácil de afundar.",
   "say": "O navio parava para o resgate… e virava um alvo parado, fácil de afundar.",
-  "scene": 23,
+  "scene": 24,
   "scene_desc": "diagrama simples: jangada com \"sobrevivente\", submarino escondido embaixo",
   "hl": null,
   "pause": 0.0,
@@ -956,7 +1028,7 @@
  {
   "text": "Num oceano cheio de submarinos, parar podia significar a morte da tripulação inteira.",
   "say": "Num oceano cheio de submarinos, parar podia significar a morte da tripulação inteira.",
-  "scene": 23,
+  "scene": 24,
   "scene_desc": "diagrama simples: jangada com \"sobrevivente\", submarino escondido embaixo",
   "hl": null,
   "pause": 0.0,
@@ -965,7 +1037,7 @@
  {
   "text": "Para Poon, o resultado era o mesmo: ele continuava sozinho.",
   "say": "Para Poon, o resultado era o mesmo: ele continuava sozinho.",
-  "scene": 23,
+  "scene": 24,
   "scene_desc": "diagrama simples: jangada com \"sobrevivente\", submarino escondido embaixo",
   "hl": null,
   "pause": 0.0,
@@ -974,7 +1046,7 @@
  {
   "text": "Uma ou duas vezes, a esperança veio do céu.",
   "say": "Uma ou duas vezes, a esperança veio do céu.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": null,
   "pause": 0.0,
@@ -983,7 +1055,7 @@
  {
   "text": "Aviões de patrulha da Marinha dos Estados Unidos chegaram a avistá-lo.",
   "say": "Aviões de patrulha da Marinha dos Estados Unidos chegaram a avistá-lo.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": null,
   "pause": 0.0,
@@ -992,7 +1064,7 @@
  {
   "text": "Um deles jogou uma boia de marcação na água, para marcar a posição dele.",
   "say": "Um deles jogou uma boia de marcação na água, para marcar a posição dele.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": "etiqueta · \"BOIA DE MARCAÇÃO\"",
   "pause": 0.0,
@@ -1001,7 +1073,7 @@
  {
   "text": "O avião informou o comando da Marinha americana em Belém, no Brasil.",
   "say": "O avião informou o comando da Marinha americana em Belém, no Brasil.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": null,
   "pause": 0.0,
@@ -1010,7 +1082,7 @@
  {
   "text": "Finalmente, alguém sabia onde Poon Lim estava.",
   "say": "Finalmente, alguém sabia onde Poon Lim estava.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": null,
   "pause": 0.0,
@@ -1019,7 +1091,7 @@
  {
   "text": "Mas, ao mesmo tempo, uma tempestade atingiu a região.",
   "say": "Mas, ao mesmo tempo, uma tempestade atingiu a região.",
-  "scene": 24,
+  "scene": 25,
   "scene_desc": "avião de patrulha americano passando baixo",
   "hl": null,
   "pause": 0.9,
@@ -1028,7 +1100,7 @@
  {
   "text": "Ondas, vento e chuva tiraram a jangada dali.",
   "say": "Ondas, vento e chuva tiraram a jangada dali.",
-  "scene": 25,
+  "scene": 26,
   "scene_desc": "tempestade, ondas altas, a jangada sacudindo",
   "hl": null,
   "pause": 0.0,
@@ -1037,7 +1109,7 @@
  {
   "text": "Quando a tempestade passou, Poon estava perdido de novo.",
   "say": "Quando a tempestade passou, Poon estava perdido de novo.",
-  "scene": 25,
+  "scene": 26,
   "scene_desc": "tempestade, ondas altas, a jangada sacudindo",
   "hl": null,
   "pause": 0.0,
@@ -1046,7 +1118,7 @@
  {
   "text": "Depois de cerca de cinquenta e cinco dias, a comida acabou.",
   "say": "Depois de cerca de cinquenta e cinco dias, a comida acabou.",
-  "scene": 26,
+  "scene": 27,
   "scene_desc": "a última lata, vazia",
   "hl": "contador · \"DIA 55\"",
   "pause": 0.0,
@@ -1055,7 +1127,7 @@
  {
   "text": "A bolacha, o chocolate, o pemmican, o leite. Tudo.",
   "say": "A bolacha, o chocolate, o pêmican, o leite. Tudo.",
-  "scene": 26,
+  "scene": 27,
   "scene_desc": "a última lata, vazia",
   "hl": null,
   "pause": 0.0,
@@ -1064,7 +1136,7 @@
  {
   "text": "Restava a água. E ela também estava no fim.",
   "say": "Restava a água. E ela também estava no fim.",
-  "scene": 26,
+  "scene": 27,
   "scene_desc": "a última lata, vazia",
   "hl": null,
   "pause": 0.0,
@@ -1073,7 +1145,7 @@
  {
   "text": "Poon precisava pescar. Mas ele não tinha anzol, nem linha, nem isca.",
   "say": "Poon precisava pescar. Mas ele não tinha anzol, nem linha, nem isca.",
-  "scene": 27,
+  "scene": 28,
   "scene_desc": "ele examinando a lanterna",
   "hl": null,
   "pause": 0.0,
@@ -1082,7 +1154,7 @@
  {
   "text": "Então começou a olhar para tudo o que havia na jangada como se fosse uma ferramenta.",
   "say": "Então começou a olhar para tudo o que havia na jangada como se fosse uma ferramenta.",
-  "scene": 27,
+  "scene": 28,
   "scene_desc": "ele examinando a lanterna",
   "hl": null,
   "pause": 0.0,
@@ -1091,7 +1163,7 @@
  {
   "text": "Da lanterna, ele tirou a mola e a dobrou até virar um anzol.",
   "say": "Da lanterna, ele tirou a mola e a dobrou até virar um anzol.",
-  "scene": 28,
+  "scene": 29,
   "scene_desc": "close: a mola saindo da lanterna e virando um anzol",
   "hl": null,
   "pause": 0.0,
@@ -1100,7 +1172,7 @@
  {
   "text": "Depois desfiou uma corda de cânhamo, fio por fio, para fazer uma linha de pesca.",
   "say": "Depois desfiou uma corda de cânhamo, fio por fio, para fazer uma linha de pesca.",
-  "scene": 28,
+  "scene": 29,
   "scene_desc": "close: a mola saindo da lanterna e virando um anzol",
   "hl": "etiqueta · \"MOLA DA LANTERNA → ANZOL\"",
   "pause": 0.0,
@@ -1109,7 +1181,7 @@
  {
   "text": "E, para a isca, esmigalhou pedaços da bolacha que tinham sobrado.",
   "say": "E, para a isca, esmigalhou pedaços da bolacha que tinham sobrado.",
-  "scene": 28,
+  "scene": 29,
   "scene_desc": "close: a mola saindo da lanterna e virando um anzol",
   "hl": null,
   "pause": 0.0,
@@ -1118,7 +1190,7 @@
  {
   "text": "A mola funcionava, mas era frágil.",
   "say": "A mola funcionava, mas era frágil.",
-  "scene": 29,
+  "scene": 30,
   "scene_desc": "ele arrancando um prego das tábuas",
   "hl": null,
   "pause": 0.0,
@@ -1127,7 +1199,7 @@
  {
   "text": "Então ele foi atrás de algo mais resistente: arrancou um prego das tábuas da própria jangada.",
   "say": "Então ele foi atrás de algo mais resistente: arrancou um prego das tábuas da própria jangada.",
-  "scene": 29,
+  "scene": 30,
   "scene_desc": "ele arrancando um prego das tábuas",
   "hl": null,
   "pause": 0.0,
@@ -1136,7 +1208,7 @@
  {
   "text": "Usando a chave de ferro do tanque de água como ferramenta, transformou o prego num anzol mais forte.",
   "say": "Usando a chave de ferro do tanque de água como ferramenta, transformou o prego num anzol mais forte.",
-  "scene": 29,
+  "scene": 30,
   "scene_desc": "ele arrancando um prego das tábuas",
   "hl": "etiqueta · \"PREGO → ANZOL FORTE\"",
   "pause": 0.0,
@@ -1145,7 +1217,7 @@
  {
   "text": "E fez uma faca com um pedaço de uma lata de pemmican.",
   "say": "E fez uma faca com um pedaço de uma lata de pêmican.",
-  "scene": 29,
+  "scene": 30,
   "scene_desc": "ele arrancando um prego das tábuas",
   "hl": null,
   "pause": 0.0,
@@ -1154,7 +1226,7 @@
  {
   "text": "Quando pegava um peixe pequeno, ele não comia.",
   "say": "Quando pegava um peixe pequeno, ele não comia.",
-  "scene": 30,
+  "scene": 31,
   "scene_desc": "peixe pequeno, depois peixe maior",
   "hl": null,
   "pause": 0.0,
@@ -1163,7 +1235,7 @@
  {
   "text": "Usava como isca para pegar um peixe maior.",
   "say": "Usava como isca para pegar um peixe maior.",
-  "scene": 30,
+  "scene": 31,
   "scene_desc": "peixe pequeno, depois peixe maior",
   "hl": null,
   "pause": 0.0,
@@ -1172,16 +1244,43 @@
  {
   "text": "Assim, aos poucos, Poon montou um sistema de pesca com sucata.",
   "say": "Assim, aos poucos, Poon montou um sistema de pesca com sucata.",
-  "scene": 30,
+  "scene": 31,
   "scene_desc": "peixe pequeno, depois peixe maior",
   "hl": null,
   "pause": 0.0,
   "chap": "CAPÍTULO 5 · DIA 55: A COMIDA ACABA (10:30 – 13:15)"
  },
  {
+  "text": "Vamos parar um segundo para entender onde Poon estava neste momento.",
+  "say": "Vamos parar um segundo para entender onde Poon estava neste momento.",
+  "scene": 32,
+  "scene_desc": "a jangada pequena no mar imenso",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · DIA 70: A SEDE (13:15 – 15:15)"
+ },
+ {
+  "text": "Ele tinha perdido o navio, sido abandonado por um submarino, ignorado por navios e perdido de vista por um avião.",
+  "say": "Ele tinha perdido o navio, sido abandonado por um submarino, ignorado por navios e perdido de vista por um avião.",
+  "scene": 32,
+  "scene_desc": "a jangada pequena no mar imenso",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · DIA 70: A SEDE (13:15 – 15:15)"
+ },
+ {
+  "text": "A comida tinha acabado. E ele ainda não sabia que estava, mais ou menos, na metade da sua história.",
+  "say": "A comida tinha acabado. E ele ainda não sabia que estava, mais ou menos, na metade da sua história.",
+  "scene": 32,
+  "scene_desc": "a jangada pequena no mar imenso",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · DIA 70: A SEDE (13:15 – 15:15)"
+ },
+ {
   "text": "Cerca de quinze dias depois da comida, acabou a água.",
   "say": "Cerca de quinze dias depois da comida, acabou a água.",
-  "scene": 31,
+  "scene": 33,
   "scene_desc": "o tanque de água vazio, sol forte",
   "hl": "contador · \"DIA 70\"",
   "pause": 0.0,
@@ -1190,7 +1289,7 @@
  {
   "text": "E no mar existe uma regra cruel: você está cercado de água, mas não pode beber.",
   "say": "E no mar existe uma regra cruel: você está cercado de água, mas não pode beber.",
-  "scene": 31,
+  "scene": 33,
   "scene_desc": "o tanque de água vazio, sol forte",
   "hl": null,
   "pause": 0.0,
@@ -1199,7 +1298,7 @@
  {
   "text": "A água salgada desidrata ainda mais o corpo.",
   "say": "A água salgada desidrata ainda mais o corpo.",
-  "scene": 31,
+  "scene": 33,
   "scene_desc": "o tanque de água vazio, sol forte",
   "hl": null,
   "pause": 0.0,
@@ -1208,7 +1307,7 @@
  {
   "text": "Poon passou cinco dias sem uma gota de água doce.",
   "say": "Poon passou cinco dias sem uma gota de água doce.",
-  "scene": 32,
+  "scene": 34,
   "scene_desc": "ele deitado sob o toldo, lábios rachados",
   "hl": "cronômetro · \"5 DIAS SEM ÁGUA\"",
   "pause": 0.0,
@@ -1217,7 +1316,7 @@
  {
   "text": "Até que veio a chuva.",
   "say": "Até que veio a chuva.",
-  "scene": 33,
+  "scene": 35,
   "scene_desc": "nuvens escuras chegando, as primeiras gotas",
   "hl": null,
   "pause": 0.0,
@@ -1226,7 +1325,7 @@
  {
   "text": "E aí o toldo de lona mostrou seu segundo uso.",
   "say": "E aí o toldo de lona mostrou seu segundo uso.",
-  "scene": 33,
+  "scene": 35,
   "scene_desc": "nuvens escuras chegando, as primeiras gotas",
   "hl": null,
   "pause": 0.0,
@@ -1235,7 +1334,7 @@
  {
   "text": "Poon usou a lona e a capa de tecido do colete salva-vidas para recolher a água da chuva e guardar o máximo que podia.",
   "say": "Poon usou a lona e a capa de tecido do colete salva-vidas para recolher a água da chuva e guardar o máximo que podia.",
-  "scene": 33,
+  "scene": 35,
   "scene_desc": "nuvens escuras chegando, as primeiras gotas",
   "hl": null,
   "pause": 0.0,
@@ -1244,7 +1343,7 @@
  {
   "text": "A partir dali, cada chuva era uma salvação.",
   "say": "A partir dali, cada chuva era uma salvação.",
-  "scene": 33,
+  "scene": 35,
   "scene_desc": "nuvens escuras chegando, as primeiras gotas",
   "hl": "etiqueta · \"LONA + COLETE = RESERVATÓRIO\"",
   "pause": 0.0,
@@ -1253,7 +1352,7 @@
  {
   "text": "Mas a chuva não tinha hora para vir.",
   "say": "Mas a chuva não tinha hora para vir.",
-  "scene": 33,
+  "scene": 35,
   "scene_desc": "nuvens escuras chegando, as primeiras gotas",
   "hl": null,
   "pause": 0.0,
@@ -1262,7 +1361,7 @@
  {
   "text": "O mar também trazia visitantes.",
   "say": "O mar também trazia visitantes.",
-  "scene": 34,
+  "scene": 36,
   "scene_desc": "gaivotas pousando na jangada",
   "hl": null,
   "pause": 0.0,
@@ -1271,7 +1370,7 @@
  {
   "text": "Gaivotas às vezes pousavam na jangada para descansar.",
   "say": "Gaivotas às vezes pousavam na jangada para descansar.",
-  "scene": 34,
+  "scene": 36,
   "scene_desc": "gaivotas pousando na jangada",
   "hl": null,
   "pause": 0.0,
@@ -1280,7 +1379,7 @@
  {
   "text": "E Poon as capturava.",
   "say": "E Poon as capturava.",
-  "scene": 34,
+  "scene": 36,
   "scene_desc": "gaivotas pousando na jangada",
   "hl": null,
   "pause": 0.0,
@@ -1289,7 +1388,7 @@
  {
   "text": "Ele mergulhava a carne na água do mar para salgar e deixava secar ao sol, em cima das tábuas.",
   "say": "Ele mergulhava a carne na água do mar para salgar e deixava secar ao sol, em cima das tábuas.",
-  "scene": 34,
+  "scene": 36,
   "scene_desc": "gaivotas pousando na jangada",
   "hl": null,
   "pause": 0.0,
@@ -1298,7 +1397,7 @@
  {
   "text": "Era um tipo de carne seca, que durava mais.",
   "say": "Era um tipo de carne seca, que durava mais.",
-  "scene": 34,
+  "scene": 36,
   "scene_desc": "gaivotas pousando na jangada",
   "hl": null,
   "pause": 0.0,
@@ -1307,7 +1406,7 @@
  {
   "text": "Mas, um dia, apareceram tubarões.",
   "say": "Mas, um dia, apareceram tubarões.",
-  "scene": 35,
+  "scene": 37,
   "scene_desc": "barbatanas circulando a jangada",
   "hl": null,
   "pause": 0.0,
@@ -1316,7 +1415,7 @@
  {
   "text": "E Poon tomou uma decisão arriscada: pescar um deles.",
   "say": "E Poon tomou uma decisão arriscada: pescar um deles.",
-  "scene": 35,
+  "scene": 37,
   "scene_desc": "barbatanas circulando a jangada",
   "hl": null,
   "pause": 0.0,
@@ -1325,7 +1424,7 @@
  {
   "text": "Ele se preparou.",
   "say": "Ele se preparou.",
-  "scene": 36,
+  "scene": 38,
   "scene_desc": "ele trançando a linha, enrolando as mãos em lona",
   "hl": null,
   "pause": 0.0,
@@ -1334,7 +1433,7 @@
  {
   "text": "Trançou a linha de pesca para dobrar a espessura.",
   "say": "Trançou a linha de pesca para dobrar a espessura.",
-  "scene": 36,
+  "scene": 38,
   "scene_desc": "ele trançando a linha, enrolando as mãos em lona",
   "hl": null,
   "pause": 0.0,
@@ -1343,7 +1442,7 @@
  {
   "text": "Enrolou as mãos em pedaços de lona para protegê-las.",
   "say": "Enrolou as mãos em pedaços de lona para protegê-las.",
-  "scene": 36,
+  "scene": 38,
   "scene_desc": "ele trançando a linha, enrolando as mãos em lona",
   "hl": null,
   "pause": 0.0,
@@ -1352,7 +1451,7 @@
  {
   "text": "E usou como isca os restos das gaivotas.",
   "say": "E usou como isca os restos das gaivotas.",
-  "scene": 36,
+  "scene": 38,
   "scene_desc": "ele trançando a linha, enrolando as mãos em lona",
   "hl": null,
   "pause": 0.0,
@@ -1361,7 +1460,7 @@
  {
   "text": "Um tubarão mordeu.",
   "say": "Um tubarão mordeu.",
-  "scene": 37,
+  "scene": 39,
   "scene_desc": "o puxão, o tubarão subindo à jangada",
   "hl": null,
   "pause": 0.0,
@@ -1370,7 +1469,7 @@
  {
   "text": "Poon puxou com tudo e trouxe o animal para cima da jangada.",
   "say": "Poon puxou com tudo e trouxe o animal para cima da jangada.",
-  "scene": 37,
+  "scene": 39,
   "scene_desc": "o puxão, o tubarão subindo à jangada",
   "hl": null,
   "pause": 0.0,
@@ -1379,7 +1478,7 @@
  {
   "text": "E o tubarão atacou.",
   "say": "E o tubarão atacou.",
-  "scene": 37,
+  "scene": 39,
   "scene_desc": "o puxão, o tubarão subindo à jangada",
   "hl": null,
   "pause": 0.9,
@@ -1388,7 +1487,7 @@
  {
   "text": "Numa plataforma de dois metros e meio, sem ter para onde fugir, Poon pegou o recipiente de água e golpeou o tubarão até matá-lo.",
   "say": "Numa plataforma de dois metros e meio, sem ter para onde fugir, Poon pegou o recipiente de água e golpeou o tubarão até matá-lo.",
-  "scene": 38,
+  "scene": 40,
   "scene_desc": "luta, sugerida por sombras e movimento, sem violência gráfica",
   "hl": null,
   "pause": 0.0,
@@ -1397,7 +1496,7 @@
  {
   "text": "E então veio o detalhe que explica por que ele correu esse risco.",
   "say": "E então veio o detalhe que explica por que ele correu esse risco.",
-  "scene": 39,
+  "scene": 41,
   "scene_desc": "céu limpo, sem nuvens",
   "hl": null,
   "pause": 0.0,
@@ -1406,7 +1505,7 @@
  {
   "text": "Fazia dias que não chovia. Ele estava sem água de novo.",
   "say": "Fazia dias que não chovia. Ele estava sem água de novo.",
-  "scene": 39,
+  "scene": 41,
   "scene_desc": "céu limpo, sem nuvens",
   "hl": null,
   "pause": 0.0,
@@ -1415,7 +1514,7 @@
  {
   "text": "Poon abriu o tubarão e sugou o sangue do fígado.",
   "say": "Poon abriu o tubarão e sugou o sangue do fígado.",
-  "scene": 39,
+  "scene": 41,
   "scene_desc": "céu limpo, sem nuvens",
   "hl": null,
   "pause": 0.0,
@@ -1424,7 +1523,7 @@
  {
   "text": "Isso matou a sede dele.",
   "say": "Isso matou a sede dele.",
-  "scene": 39,
+  "scene": 41,
   "scene_desc": "céu limpo, sem nuvens",
   "hl": "etiqueta · \"SANGUE DO FÍGADO = ÁGUA\"",
   "pause": 0.0,
@@ -1433,7 +1532,7 @@
  {
   "text": "Depois, cortou as barbatanas e deixou secar ao sol, para comer nos dias seguintes.",
   "say": "Depois, cortou as barbatanas e deixou secar ao sol, para comer nos dias seguintes.",
-  "scene": 39,
+  "scene": 41,
   "scene_desc": "céu limpo, sem nuvens",
   "hl": null,
   "pause": 0.0,
@@ -1442,7 +1541,7 @@
  {
   "text": "A essa altura, o mar tinha levado quase tudo.",
   "say": "A essa altura, o mar tinha levado quase tudo.",
-  "scene": 40,
+  "scene": 42,
   "scene_desc": "ele vestido com a saia de saco de juta",
   "hl": null,
   "pause": 0.0,
@@ -1451,7 +1550,7 @@
  {
   "text": "Das roupas, só restavam a camisa e a camiseta de baixo.",
   "say": "Das roupas, só restavam a camisa e a camiseta de baixo.",
-  "scene": 40,
+  "scene": 42,
   "scene_desc": "ele vestido com a saia de saco de juta",
   "hl": null,
   "pause": 0.0,
@@ -1460,7 +1559,7 @@
  {
   "text": "Com o saco de juta onde vinha a garrafa de suco de limão, ele fez uma saia.",
   "say": "Com o saco de juta onde vinha a garrafa de suco de limão, ele fez uma saia.",
-  "scene": 40,
+  "scene": 42,
   "scene_desc": "ele vestido com a saia de saco de juta",
   "hl": null,
   "pause": 0.0,
@@ -1469,7 +1568,7 @@
  {
   "text": "Lembra da corda com nós, um para cada dia?",
   "say": "Lembra da corda com nós, um para cada dia?",
-  "scene": 41,
+  "scene": 43,
   "scene_desc": "a corda cheia de nós",
   "hl": null,
   "pause": 0.0,
@@ -1478,7 +1577,7 @@
  {
   "text": "Com o tempo, Poon parou de contar.",
   "say": "Com o tempo, Poon parou de contar.",
-  "scene": 41,
+  "scene": 43,
   "scene_desc": "a corda cheia de nós",
   "hl": null,
   "pause": 0.0,
@@ -1487,7 +1586,7 @@
  {
   "text": "Ele decidiu que não fazia sentido contar os dias.",
   "say": "Ele decidiu que não fazia sentido contar os dias.",
-  "scene": 41,
+  "scene": 43,
   "scene_desc": "a corda cheia de nós",
   "hl": null,
   "pause": 0.0,
@@ -1496,7 +1595,7 @@
  {
   "text": "Passou a contar só as luas cheias.",
   "say": "Passou a contar só as luas cheias.",
-  "scene": 42,
+  "scene": 44,
   "scene_desc": "lua cheia nascendo sobre o mar",
   "hl": "etiqueta · \"1 LUA CHEIA ≈ 1 MÊS\"",
   "pause": 0.0,
@@ -1505,7 +1604,7 @@
  {
   "text": "Uma lua cheia, um mês.",
   "say": "Uma lua cheia, um mês.",
-  "scene": 42,
+  "scene": 44,
   "scene_desc": "lua cheia nascendo sobre o mar",
   "hl": null,
   "pause": 0.0,
@@ -1514,16 +1613,34 @@
  {
   "text": "E as luas foram passando. Uma. Duas. Três. Quatro.",
   "say": "E as luas foram passando. Uma. Duas. Três. Quatro.",
-  "scene": 42,
+  "scene": 44,
   "scene_desc": "lua cheia nascendo sobre o mar",
   "hl": null,
   "pause": 0.9,
   "chap": "CAPÍTULO 8 · CONTANDO LUAS (17:45 – 19:15)"
  },
  {
+  "text": "Para ter uma ideia do que são cento e trinta e três dias: é mais de quatro meses.",
+  "say": "Para ter uma ideia do que são cento e trinta e três dias: é mais de quatro meses.",
+  "scene": 45,
+  "scene_desc": "lua cheia nascendo sobre o mar",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · CONTANDO LUAS (17:45 – 19:15)"
+ },
+ {
+  "text": "Poon entrou na jangada em novembro de 1942. Viu o Natal e o Ano Novo passarem no meio do oceano. E continuava lá quando chegou abril.",
+  "say": "Poon entrou na jangada em novembro de 1942. Viu o Natal e o Ano Novo passarem no meio do oceano. E continuava lá quando chegou abril.",
+  "scene": 45,
+  "scene_desc": "lua cheia nascendo sobre o mar",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · CONTANDO LUAS (17:45 – 19:15)"
+ },
+ {
   "text": "O que Poon não sabia é que ele não estava parado.",
   "say": "O que Poon não sabia é que ele não estava parado.",
-  "scene": 43,
+  "scene": 46,
   "scene_desc": "mapa: a jangada derivando para oeste, linha pontilhada",
   "hl": null,
   "pause": 0.0,
@@ -1532,7 +1649,7 @@
  {
   "text": "As correntes do Atlântico empurravam a jangada para oeste, devagar, dia após dia.",
   "say": "As correntes do Atlântico empurravam a jangada para oeste, devagar, dia após dia.",
-  "scene": 43,
+  "scene": 46,
   "scene_desc": "mapa: a jangada derivando para oeste, linha pontilhada",
   "hl": null,
   "pause": 0.0,
@@ -1541,7 +1658,7 @@
  {
   "text": "No total, ele derivou cerca de mil e duzentos quilômetros.",
   "say": "No total, ele derivou cerca de mil e duzentos quilômetros.",
-  "scene": 43,
+  "scene": 46,
   "scene_desc": "mapa: a jangada derivando para oeste, linha pontilhada",
   "hl": "mapa · deriva ~1.200 km para oeste",
   "pause": 0.0,
@@ -1550,7 +1667,7 @@
  {
   "text": "Direto em direção ao Brasil.",
   "say": "Direto em direção ao Brasil.",
-  "scene": 43,
+  "scene": 46,
   "scene_desc": "mapa: a jangada derivando para oeste, linha pontilhada",
   "hl": null,
   "pause": 0.0,
@@ -1559,7 +1676,7 @@
  {
   "text": "Em abril de 1943, Poon percebeu uma mudança.",
   "say": "Em abril de 1943, Poon percebeu uma mudança.",
-  "scene": 44,
+  "scene": 47,
   "scene_desc": "o azul profundo do mar mudando para verde",
   "hl": "data · \"ABRIL DE 1943\"",
   "pause": 0.0,
@@ -1568,7 +1685,7 @@
  {
   "text": "A cor do mar não era mais aquele azul profundo de oceano aberto.",
   "say": "A cor do mar não era mais aquele azul profundo de oceano aberto.",
-  "scene": 44,
+  "scene": 47,
   "scene_desc": "o azul profundo do mar mudando para verde",
   "hl": null,
   "pause": 0.0,
@@ -1577,7 +1694,7 @@
  {
   "text": "Ele entendeu o que isso significava.",
   "say": "Ele entendeu o que isso significava.",
-  "scene": 44,
+  "scene": 47,
   "scene_desc": "o azul profundo do mar mudando para verde",
   "hl": null,
   "pause": 0.0,
@@ -1586,7 +1703,7 @@
  {
   "text": "Havia terra perto.",
   "say": "Havia terra perto.",
-  "scene": 44,
+  "scene": 47,
   "scene_desc": "o azul profundo do mar mudando para verde",
   "hl": null,
   "pause": 0.9,
@@ -1595,7 +1712,7 @@
  {
   "text": "Perto da costa, o mar fica mais raso e muda de cor.",
   "say": "Perto da costa, o mar fica mais raso e muda de cor.",
-  "scene": 44,
+  "scene": 47,
   "scene_desc": "o azul profundo do mar mudando para verde",
   "hl": null,
   "pause": 0.0,
@@ -1604,7 +1721,7 @@
  {
   "text": "Em 5 de abril de 1943, três pescadores brasileiros avistaram a jangada.",
   "say": "Em 5 de abril de 1943, três pescadores brasileiros avistaram a jangada.",
-  "scene": 45,
+  "scene": 48,
   "scene_desc": "um barco de pesca pequeno se aproximando",
   "hl": "contador · \"DIA 133\" · \"5 DE ABRIL DE 1943\"",
   "pause": 0.0,
@@ -1613,7 +1730,7 @@
  {
   "text": "Ela estava a cerca de dezesseis quilômetros da costa do Pará, a leste de Salinas.",
   "say": "Ela estava a cerca de dezesseis quilômetros da costa do Pará, a leste de Salinas.",
-  "scene": 45,
+  "scene": 48,
   "scene_desc": "um barco de pesca pequeno se aproximando",
   "hl": null,
   "pause": 0.0,
@@ -1622,7 +1739,7 @@
  {
   "text": "Poon tinha perdido nove quilos.",
   "say": "Poon tinha perdido nove quilos.",
-  "scene": 46,
+  "scene": 49,
   "scene_desc": "os pescadores levantando Poon da jangada",
   "hl": null,
   "pause": 0.0,
@@ -1631,7 +1748,7 @@
  {
   "text": "Estava tão fraco que os pescadores tiveram que carregá-lo para fora da jangada.",
   "say": "Estava tão fraco que os pescadores tiveram que carregá-lo para fora da jangada.",
-  "scene": 46,
+  "scene": 49,
   "scene_desc": "os pescadores levantando Poon da jangada",
   "hl": null,
   "pause": 0.0,
@@ -1640,7 +1757,7 @@
  {
   "text": "Eles cuidaram dele e o alimentaram.",
   "say": "Eles cuidaram dele e o alimentaram.",
-  "scene": 46,
+  "scene": 49,
   "scene_desc": "os pescadores levantando Poon da jangada",
   "hl": null,
   "pause": 0.0,
@@ -1649,7 +1766,7 @@
  {
   "text": "Três dias depois, quando o desembarcaram em Belém, Poon já conseguia andar de novo, com as próprias pernas.",
   "say": "Três dias depois, quando o desembarcaram em Belém, Poon já conseguia andar de novo, com as próprias pernas.",
-  "scene": 46,
+  "scene": 49,
   "scene_desc": "os pescadores levantando Poon da jangada",
   "hl": "data/local · \"BELÉM, PARÁ\"",
   "pause": 0.0,
@@ -1658,7 +1775,7 @@
  {
   "text": "Em Belém, ele foi internado num hospital.",
   "say": "Em Belém, ele foi internado num hospital.",
-  "scene": 47,
+  "scene": 50,
   "scene_desc": "hospital em Belém",
   "hl": null,
   "pause": 0.0,
@@ -1667,7 +1784,7 @@
  {
   "text": "O cônsul britânico no Pará mandou um telegrama para Londres, pedindo a confirmação de que o Benlomond tinha mesmo sido perdido.",
   "say": "O cônsul britânico no Pará mandou um telegrama para Londres, pedindo a confirmação de que o Ben-lômond tinha mesmo sido perdido.",
-  "scene": 47,
+  "scene": 50,
   "scene_desc": "hospital em Belém",
   "hl": null,
   "pause": 0.0,
@@ -1676,7 +1793,7 @@
  {
   "text": "Até ali, muita gente nem sabia o que tinha acontecido com o navio.",
   "say": "Até ali, muita gente nem sabia o que tinha acontecido com o navio.",
-  "scene": 47,
+  "scene": 50,
   "scene_desc": "hospital em Belém",
   "hl": null,
   "pause": 0.0,
@@ -1685,7 +1802,7 @@
  {
   "text": "Recuperado, Poon viajou do Brasil para Miami e depois para Nova York.",
   "say": "Recuperado, Poon viajou do Brasil para Miami e depois para Nova York.",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": null,
   "pause": 0.0,
@@ -1694,7 +1811,7 @@
  {
   "text": "Em 16 de julho de 1943, numa cerimônia em Nova York, ele recebeu uma notícia:",
   "say": "Em 16 de julho de 1943, numa cerimônia em Nova York, ele recebeu uma notícia:",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": "data · \"16 DE JULHO DE 1943 · NOVA YORK\"",
   "pause": 0.0,
@@ -1703,7 +1820,7 @@
  {
   "text": "o rei George VI, da Inglaterra, ia condecorá-lo com a Medalha do Império Britânico.",
   "say": "o rei George VI, da Inglaterra, ia condecorá-lo com a Medalha do Império Britânico.",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": null,
   "pause": 0.0,
@@ -1712,7 +1829,7 @@
  {
   "text": "A citação oficial dizia que Poon Lim demonstrou coragem, força e engenhosidade excepcionais para superar as enormes dificuldades da longa e perigosa viagem na jangada.",
   "say": "A citação oficial dizia que Poon Lim demonstrou coragem, força e engenhosidade excepcionais para superar as enormes dificuldades da longa e perigosa viagem na jangada.",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": "etiqueta · \"MEDALHA DO IMPÉRIO BRITÂNICO\"",
   "pause": 0.0,
@@ -1721,7 +1838,7 @@
  {
   "text": "A companhia dona do navio deu a ele um relógio de ouro.",
   "say": "A companhia dona do navio deu a ele um relógio de ouro.",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": null,
   "pause": 0.0,
@@ -1730,7 +1847,7 @@
  {
   "text": "E a Marinha Real britânica incluiu a história dele nos seus manuais de técnicas de sobrevivência.",
   "say": "E a Marinha Real britânica incluiu a história dele nos seus manuais de técnicas de sobrevivência.",
-  "scene": 48,
+  "scene": 51,
   "scene_desc": "Nova York, 1943",
   "hl": null,
   "pause": 0.0,
@@ -1739,7 +1856,7 @@
  {
   "text": "O recorde anterior de sobrevivência numa jangada salva-vidas era de oitenta e três dias, de três sobreviventes de outro navio, o Zaandam, também afundado por um submarino alemão.",
   "say": "O recorde anterior de sobrevivência numa jangada salva-vidas era de oitenta e três dias, de três sobreviventes de outro navio, o Zaandam, também afundado por um submarino alemão.",
-  "scene": 49,
+  "scene": 52,
   "scene_desc": "placar comparando recordes",
   "hl": null,
   "pause": 0.0,
@@ -1748,7 +1865,7 @@
  {
   "text": "Poon superou essa marca em cinquenta dias.",
   "say": "Poon superou essa marca em cinquenta dias.",
-  "scene": 49,
+  "scene": 52,
   "scene_desc": "placar comparando recordes",
   "hl": null,
   "pause": 0.0,
@@ -1757,7 +1874,7 @@
  {
   "text": "E, assim como ele, aqueles homens também tinham perdido o navio para um submarino alemão, poucos meses antes do resgate de Poon.",
   "say": "E, assim como ele, aqueles homens também tinham perdido o navio para um submarino alemão, poucos meses antes do resgate de Poon.",
-  "scene": 49,
+  "scene": 52,
   "scene_desc": "placar comparando recordes",
   "hl": null,
   "pause": 0.0,
@@ -1766,7 +1883,7 @@
  {
   "text": "Quando contaram a ele que ninguém nunca tinha sobrevivido tanto tempo numa jangada no mar, ele respondeu:",
   "say": "Quando contaram a ele que ninguém nunca tinha sobrevivido tanto tempo numa jangada no mar, ele respondeu:",
-  "scene": 49,
+  "scene": 52,
   "scene_desc": "placar comparando recordes",
   "hl": null,
   "pause": 0.0,
@@ -1775,7 +1892,7 @@
  {
   "text": "\"Espero que ninguém nunca precise quebrar esse recorde.\"",
   "say": "\"Espero que ninguém nunca precise quebrar esse recorde.\"",
-  "scene": 49,
+  "scene": 52,
   "scene_desc": "placar comparando recordes",
   "hl": null,
   "pause": 0.9,
@@ -1784,7 +1901,7 @@
  {
   "text": "Mas e hoje? Alguém já ficou mais tempo perdido no mar?",
   "say": "Mas e hoje? Alguém já ficou mais tempo perdido no mar?",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": null,
   "pause": 0.0,
@@ -1793,7 +1910,7 @@
  {
   "text": "Sim, mas em outras condições.",
   "say": "Sim, mas em outras condições.",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": null,
   "pause": 0.0,
@@ -1802,7 +1919,7 @@
  {
   "text": "Entre 2005 e 2006, três pescadores mexicanos passaram cerca de dez meses à deriva no Pacífico, num barco de pesca quebrado.",
   "say": "Entre 2005 e 2006, três pescadores mexicanos passaram cerca de dez meses à deriva no Pacífico, num barco de pesca quebrado.",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": null,
   "pause": 0.0,
@@ -1811,7 +1928,7 @@
  {
   "text": "E o salvadorenho José Salvador Alvarenga ficou mais de quatrocentos dias perdido, atravessando o Pacífico do México até as Ilhas Marshall, também num barco.",
   "say": "E o salvadorenho José Salvador Alvarenga ficou mais de quatrocentos dias perdido, atravessando o Pacífico do México até as Ilhas Marshall, também num barco.",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": null,
   "pause": 0.0,
@@ -1820,7 +1937,7 @@
  {
   "text": "Barcos têm casco, espaço e alguma proteção. Poon tinha uma plataforma de madeira de dois metros e meio.",
   "say": "Barcos têm casco, espaço e alguma proteção. Poon tinha uma plataforma de madeira de dois metros e meio.",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": null,
   "pause": 0.0,
@@ -1829,7 +1946,7 @@
  {
   "text": "Até hoje, ninguém superou o recorde de Poon Lim numa jangada salva-vidas.",
   "say": "Até hoje, ninguém superou o recorde de Poon Lim numa jangada salva-vidas.",
-  "scene": 50,
+  "scene": 53,
   "scene_desc": "contador final",
   "hl": "contador · \"133 DIAS · RECORDE\"",
   "pause": 0.0,
@@ -1838,7 +1955,7 @@
  {
   "text": "E o submarino que deixou Poon para trás?",
   "say": "E o submarino que deixou Poon para trás?",
-  "scene": 51,
+  "scene": 54,
   "scene_desc": "o submarino U-172 no mar; depois aviões e navios cercando",
   "hl": null,
   "pause": 0.0,
@@ -1847,7 +1964,7 @@
  {
   "text": "O U-172 era comandado pelo capitão-tenente Carl Emmermann.",
   "say": "O U cento e setenta e dois era comandado pelo capitão-tenente Carl Emmermann.",
-  "scene": 51,
+  "scene": 54,
   "scene_desc": "o submarino U-172 no mar; depois aviões e navios cercando",
   "hl": "etiqueta de nome · \"U-172 · CAP. CARL EMMERMANN\"",
   "pause": 0.0,
@@ -1856,7 +1973,7 @@
  {
   "text": "Ao longo da guerra, afundou vinte e seis navios.",
   "say": "Ao longo da guerra, afundou vinte e seis navios.",
-  "scene": 51,
+  "scene": 54,
   "scene_desc": "o submarino U-172 no mar; depois aviões e navios cercando",
   "hl": null,
   "pause": 0.0,
@@ -1865,7 +1982,7 @@
  {
   "text": "Em dezembro de 1943, oito meses depois do resgate de Poon, o U-172 foi cercado por aviões e navios de guerra americanos a oeste das Ilhas Canárias.",
   "say": "Em dezembro de 1943, oito meses depois do resgate de Poon, o U cento e setenta e dois foi cercado por aviões e navios de guerra americanos a oeste das Ilhas Canárias.",
-  "scene": 51,
+  "scene": 54,
   "scene_desc": "o submarino U-172 no mar; depois aviões e navios cercando",
   "hl": "data · \"DEZEMBRO DE 1943\"",
   "pause": 0.0,
@@ -1874,7 +1991,7 @@
  {
   "text": "E foi afundado.",
   "say": "E foi afundado.",
-  "scene": 51,
+  "scene": 54,
   "scene_desc": "o submarino U-172 no mar; depois aviões e navios cercando",
   "hl": null,
   "pause": 0.0,
@@ -1883,7 +2000,7 @@
  {
   "text": "Depois de tudo isso, Poon voltou ao mar.",
   "say": "Depois de tudo isso, Poon voltou ao mar.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1892,7 +2009,7 @@
  {
   "text": "Primeiro trabalhou numa fábrica nos Estados Unidos até o fim da guerra. Depois voltou a ser marinheiro e trabalhou em navios por décadas, até se aposentar em 1983.",
   "say": "Primeiro trabalhou numa fábrica nos Estados Unidos até o fim da guerra. Depois voltou a ser marinheiro e trabalhou em navios por décadas, até se aposentar em 1983.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1901,7 +2018,7 @@
  {
   "text": "Ele quis morar nos Estados Unidos, mas havia um problema: a cota de imigrantes chineses já estava cheia.",
   "say": "Ele quis morar nos Estados Unidos, mas havia um problema: a cota de imigrantes chineses já estava cheia.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1910,7 +2027,7 @@
  {
   "text": "Por causa da fama da história e com a ajuda de um senador, Warren Magnuson, ele recebeu uma autorização especial.",
   "say": "Por causa da fama da história e com a ajuda de um senador, Warren Magnuson, ele recebeu uma autorização especial.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1919,7 +2036,7 @@
  {
   "text": "Em 1952, virou cidadão americano.",
   "say": "Em 1952, virou cidadão americano.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": "data · \"1952 · CIDADÃO AMERICANO\"",
   "pause": 0.0,
@@ -1928,7 +2045,7 @@
  {
   "text": "No mesmo ano, casou com a filha de um antigo colega de navio. Eles tiveram quatro filhos.",
   "say": "No mesmo ano, casou com a filha de um antigo colega de navio. Eles tiveram quatro filhos.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1937,7 +2054,7 @@
  {
   "text": "E um detalhe quase irônico: Poon tentou entrar para a Marinha dos Estados Unidos, e foi recusado porque tinha pés chatos.",
   "say": "E um detalhe quase irônico: Poon tentou entrar para a Marinha dos Estados Unidos, e foi recusado porque tinha pés chatos.",
-  "scene": 52,
+  "scene": 55,
   "scene_desc": "fábrica nos EUA; depois navios",
   "hl": null,
   "pause": 0.0,
@@ -1946,7 +2063,7 @@
  {
   "text": "A história dele foi além dos manuais da Marinha.",
   "say": "A história dele foi além dos manuais da Marinha.",
-  "scene": 53,
+  "scene": 56,
   "scene_desc": "céu estrelado, um homem flutuando no espaço, no mesmo traço do canal",
   "hl": null,
   "pause": 0.0,
@@ -1955,7 +2072,7 @@
  {
   "text": "O escritor de ficção científica Alfred Bester contou que se inspirou na provação de Poon para escrever o romance \"The Stars My Destination\", publicado no Brasil como \"Tigre! Tigre!\".",
   "say": "O escritor de ficção científica Alfred Bester contou que se inspirou na provação de Poon para escrever o romance \"The Stars My Destination\", publicado no Brasil como \"Tigre! Tigre!\".",
-  "scene": 53,
+  "scene": 56,
   "scene_desc": "céu estrelado, um homem flutuando no espaço, no mesmo traço do canal",
   "hl": null,
   "pause": 0.0,
@@ -1964,7 +2081,7 @@
  {
   "text": "O livro começa com um homem abandonado à deriva no espaço, vendo uma nave passar por ele sem parar.",
   "say": "O livro começa com um homem abandonado à deriva no espaço, vendo uma nave passar por ele sem parar.",
-  "scene": 53,
+  "scene": 56,
   "scene_desc": "céu estrelado, um homem flutuando no espaço, no mesmo traço do canal",
   "hl": null,
   "pause": 0.0,
@@ -1973,7 +2090,7 @@
  {
   "text": "Poon Lim morreu em 4 de janeiro de 1991, no Brooklyn, em Nova York, aos setenta e dois anos.",
   "say": "Poon Lim morreu em 4 de janeiro de 1991, no Brooklyn, em Nova York, aos setenta e dois anos.",
-  "scene": 54,
+  "scene": 57,
   "scene_desc": "lua cheia sobre o mar calmo",
   "hl": "data · \"1991 · BROOKLYN, NOVA YORK\"",
   "pause": 0.0,
@@ -1982,7 +2099,7 @@
  {
   "text": "O homem que não sabia nadar direito, que foi deixado para trás por um submarino, por navios e por uma tempestade, sobreviveu com uma mola de lanterna, um prego, uma lona e a decisão de não desistir.",
   "say": "O homem que não sabia nadar direito, que foi deixado para trás por um submarino, por navios e por uma tempestade, sobreviveu com uma mola de lanterna, um prego, uma lona e a decisão de não desistir.",
-  "scene": 54,
+  "scene": 57,
   "scene_desc": "lua cheia sobre o mar calmo",
   "hl": null,
   "pause": 0.0,
@@ -1991,7 +2108,7 @@
  {
   "text": "Se essa história te marcou, deixa o seu like e se inscreve no canal. É isso que mantém histórias reais como esta sendo contadas.",
   "say": "Se essa história te marcou, deixa o seu like e se inscreve no canal. É isso que mantém histórias reais como esta sendo contadas.",
-  "scene": 55,
+  "scene": 58,
   "scene_desc": "a jangada vazia ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,
@@ -2000,7 +2117,7 @@
  {
   "text": "E me responde nos comentários: o que você acha que foi mais difícil para Poon Lim, a fome, a sede ou a solidão?",
   "say": "E me responde nos comentários: o que você acha que foi mais difícil para Poon Lim, a fome, a sede ou a solidão?",
-  "scene": 55,
+  "scene": 58,
   "scene_desc": "a jangada vazia ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,
@@ -2009,7 +2126,7 @@
  {
   "text": "Obrigado por assistir até aqui.",
   "say": "Obrigado por assistir até aqui.",
-  "scene": 55,
+  "scene": 58,
   "scene_desc": "a jangada vazia ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,

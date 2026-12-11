@@ -5,7 +5,7 @@ const { spawn, execSync } = require('child_process');
 const fs = require('fs'), path = require('path');
 const DIR = path.resolve(process.argv[2] || '.'), CHECK = process.argv[3];
 const PART = process.env.PART ? process.env.PART.split('/').map(Number) : null; // "i/n"
-const FPS = 24, PAD = 0.35;
+const FPS = 24, PAD = 0.5;
 const segs = JSON.parse(fs.readFileSync(path.join(DIR, 'segs.json')));
 const WORDS = JSON.parse(fs.readFileSync(path.join(DIR, 'words.json')));
 const cfg = fs.existsSync(path.join(DIR, 'video.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'video.json'))) : {};
@@ -44,7 +44,7 @@ segs.forEach((s, i) => {
   const m = s.hl.match(/^([^·]+?)\s*·\s*(.*)$/); if (!m) return;
   const kind = m[1].trim(), q = [...m[2].matchAll(/"([^"]+)"/g)].map(x => x[1]);
   if (/contador/.test(kind)) {
-    const all = (m[2].match(/\d+/g) || []).map(Number), val = all.length ? all[all.length - 1] : 0;
+    const all = (s.hl.match(/\d+/g) || []).map(Number), val = all.length ? all[all.length - 1] : 0;
     const label = (q[0] || '').replace(/\b\d+\b/g, '').replace(/\s+/g, ' ').replace(/^\s*·\s*|\s*·\s*$/g, '').trim() || (q[1] || '');
     mk({ type: 'counter', value: /DIA \d+/.test(q[0] || '') ? Number((q[0].match(/\d+/) || [val])[0]) : val, text: [label, q[1]].filter(Boolean).join(' · ') || 'DIAS' });
   } else if (/cronômetro/.test(kind)) mk({ type: 'timer', text: q[0] });

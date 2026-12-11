@@ -265,7 +265,7 @@ const HL_TYPES = {
   // etiqueta simples (canto superior esquerdo)
   label: (h, age) => hlEnter(age, h.dur, 520, 170, () => card(560, h.sub ? 150 : 120, h.text, h.sub)),
   // botão de inscrição: entra, cursor clica, vira "INSCRITO"
-  subscribe: (h, age) => hlEnter(age, h.dur, 960, 820, (a) => {
+  subscribe: (h, age) => hlEnter(age, h.dur, 960, 690, (a) => {
     const done = a > 1.3, w = 560;
     shape(done ? '#6b6b6b' : '#d62d20', () => rr(-w / 2, -60, w, 120, 60));
     ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';

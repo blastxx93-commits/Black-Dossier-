@@ -31,11 +31,11 @@ function poonRaft(t, x, y, s, pose, o = {}, canopy = false, items = false) {
 function mix(c1, c2, p) { const a = c1.match(/\w\w/g).map(h => parseInt(h, 16)), b = c2.match(/\w\w/g).map(h => parseInt(h, 16)); return '#' + a.map((v, i) => Math.round(lerp(v, b[i], p)).toString(16).padStart(2, '0')).join(''); }
 function swimmer(t, x, y, s, o = VEST, mood = 'scared', water = '#18254a') { // homem na água: só cabeça e ombros
   ctx.save(); ctx.translate(0, bob(t, 1.6, 6));
-  person(t, x, y + 120 * s, s, 'hands', Object.assign({ mood, seed: 2 }, o));
-  shape('#8a5a33', () => rr(x - 160 * s, y - 40 * s, 320 * s, 34 * s, 8), 5);
+  person(t, x, y + 160 * s, s, 'hands', Object.assign({ mood, seed: 2 }, o));
+  shape('#8a5a33', () => rr(x - 160 * s, y + 20 * s, 320 * s, 34 * s, 8), 5);
   ctx.restore();
-  shape(water, () => { ctx.moveTo(x - 400 * s, H + 400); ctx.lineTo(x - 400 * s, y - 5 * s);
-    for (let i = 0; i <= 40; i++) { const xx = x - 400 * s + i * 20 * s; ctx.lineTo(xx, y - 5 * s + Math.sin(xx / 40 + t * 2) * 6 * s); }
+  shape(water, () => { ctx.moveTo(x - 400 * s, H + 400); ctx.lineTo(x - 400 * s, y + 45 * s);
+    for (let i = 0; i <= 40; i++) { const xx = x - 400 * s + i * 20 * s; ctx.lineTo(xx, y + 45 * s + Math.sin(xx / 40 + t * 2) * 6 * s); }
     ctx.lineTo(x + 400 * s, H + 400); ctx.closePath(); }, 0);
 }
 
@@ -377,3 +377,11 @@ window.SCENES = [
   // 55 a jangada vazia ao pôr do sol
   { shots: [[1, 960, 540], [1.3, 960, 640]], draw(t, s) { envSunset(t, 640); poonRaft(t, 960, 740, 0.5, null, {}, true); front(t, 'sunset'); } },
 ];
+
+// cenas acrescentadas ao roteiro (reaproveitam desenhos existentes)
+(() => {
+  const S0 = window.SCENES;
+  S0.splice(5, 0, S0[4]);                                   // contexto da Batalha do Atlântico (mapa)
+  S0.splice(32, 0, { shots: [[1, 960, 540], [1.5, 960, 700]], draw(t, s) { envHot(t); poonRaft(t, 960, 720, 0.35, 'sit', THIN, true); front(t, 'hot'); } }); // recapitulação
+  S0.splice(45, 0, S0[44]);                                 // escala do tempo (lua)
+})();
