@@ -1,0 +1,12 @@
+{
+  "theme": "blueprint",
+  "music": [
+    ["HOOK", "Lightless Dawn"], ["CAPÍTULO 1", "Echoes of Time"], ["CTA 1", "Echoes of Time"], ["CAPÍTULO 2", "Long Note Two"],
+    ["CAPÍTULO 3", "Despair and Triumph"], ["CAPÍTULO 4", "Dark Times"], ["CAPÍTULO 5", "Long Note Four"], ["CAPÍTULO 6", "Ossuary 6 - Air"],
+    ["CAPÍTULO 7", "Long Note Four"], ["CAPÍTULO 8", "Dark Times"], ["CAPÍTULO 9", "Lightless Dawn"], ["CAPÍTULO 10", "Despair and Triumph"],
+    ["CAPÍTULO 11", "Heartbreaking"], ["CAPÍTULO 12", "Sad Trio"], ["CONCLUSÃO", "Sad Trio"], ["CTA FINAL", "Sad Trio"]
+  ],
+  "ambience": {"default": "land", "1": "none", "8": "none", "11": "none", "12": "none", "14": "none", "15": "none", "18": "none", "19": "none", "20": "none",
+               "21": "under", "22": "none", "23": "under", "24": "under", "28": "none", "30": "none", "33": "none", "38": "none", "39": "none", "42": "none", "43": "none", "44": "none"},
+  "sfx": [{"scene": 4, "type": "boom", "at": 1.5}, {"scene": 31, "type": "boom", "at": 4}, {"scene": 21, "type": "thunder", "at": 2}]
+}

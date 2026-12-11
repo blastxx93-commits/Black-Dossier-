@@ -1,0 +1,1523 @@
+[
+ {
+  "text": "Noite de 24 de março de 1944. Alemanha nazista.",
+  "say": "Noite de 24 de março de 1944. Alemanha nazista.",
+  "scene": 0,
+  "scene_desc": "noite, neve, uma torre de vigia com holofote varrendo a escuridão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Num campo de prisioneiros de guerra, duzentos homens esperam em silêncio dentro de um barracão de madeira.",
+  "say": "Num campo de prisioneiros de guerra, duzentos homens esperam em silêncio dentro de um barracão de madeira.",
+  "scene": 0,
+  "scene_desc": "noite, neve, uma torre de vigia com holofote varrendo a escuridão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Embaixo deles existe um túnel cavado a nove metros de profundidade, ao longo de quase um ano.",
+  "say": "Embaixo deles existe um túnel cavado a nove metros de profundidade, ao longo de quase um ano.",
+  "scene": 1,
+  "scene_desc": "a planta de um túnel se desenhando por baixo da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Eles o chamam de Harry.",
+  "say": "Eles o chamam de Harry.",
+  "scene": 1,
+  "scene_desc": "a planta de um túnel se desenhando por baixo da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Mas, quando o primeiro homem põe a cabeça para fora, descobre um problema terrível:",
+  "say": "Mas, quando o primeiro homem põe a cabeça para fora, descobre um problema terrível:",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "o túnel não chegou até a floresta. Ele termina a poucos metros de uma torre de vigia.",
+  "say": "o túnel não chegou até a floresta. Ele termina a poucos metros de uma torre de vigia.",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Mesmo assim, setenta e seis homens rastejam para a liberdade naquela noite.",
+  "say": "Mesmo assim, setenta e seis homens rastejam para a liberdade naquela noite.",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": null,
+  "pause": 0.9,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Só três conseguiriam chegar em casa.",
+  "say": "Só três conseguiriam chegar em casa.",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": "contador · \"3 CHEGARAM À LIBERDADE\"",
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "E cinquenta seriam executados por ordem direta de Hitler.",
+  "say": "E cinquenta seriam executados por ordem direta de Hitler.",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Esta é a história real da Grande Fuga. Bem diferente do filme.",
+  "say": "Esta é a história real da Grande Fuga. Bem diferente do filme.",
+  "scene": 2,
+  "scene_desc": "um homem sai de um buraco na neve, a poucos metros de uma torre de vigia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "HOOK (0:00 – 0:55)"
+ },
+ {
+  "text": "Tudo começa com um homem: Roger Bushell.",
+  "say": "Tudo começa com um homem: Roger Bushell.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": "etiqueta de nome · \"ROGER BUSHELL · BIG X\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Nasceu em 1910, na África do Sul, filho de pais ingleses.",
+  "say": "Nasceu em 1910, na África do Sul, filho de pais ingleses.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Estudou Direito em Cambridge, virou advogado em Londres e foi um dos esquiadores mais rápidos da Grã-Bretanha.",
+  "say": "Estudou Direito em Cambridge, virou advogado em Londres e foi um dos esquiadores mais rápidos da Grã-Bretanha.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "E falava francês e alemão fluentemente, com bom sotaque. Isso ia ser muito útil.",
+  "say": "E falava francês e alemão fluentemente, com bom sotaque. Isso ia ser muito útil.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Num acidente de esqui no Canadá, um esqui passou raspando no olho esquerdo dele. A cicatriz deixou a pálpebra caída para sempre.",
+  "say": "Num acidente de esqui no Canadá, um esqui passou raspando no olho esquerdo dele. A cicatriz deixou a pálpebra caída para sempre.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Como advogado, ele chegou a defender dois pilotos da Força Aérea Real num tribunal militar, em 1939. E ganhou o caso.",
+  "say": "Como advogado, ele chegou a defender dois pilotos da Força Aérea Real num tribunal militar, em 1939. E ganhou o caso.",
+  "scene": 3,
+  "scene_desc": "um piloto de óculos de aviador ao lado de um avião Spitfire",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Em maio de 1940, como comandante de um esquadrão da Força Aérea Real, ele foi abatido perto de Calais, na França, durante a evacuação de Dunquerque.",
+  "say": "Em maio de 1940, como comandante de um esquadrão da Força Aérea Real, ele foi abatido perto de Calais, na França, durante a evacuação de Dunquerque.",
+  "scene": 4,
+  "scene_desc": "um Spitfire em chamas fazendo um pouso forçado; o piloto acendendo um cigarro",
+  "hl": "data/local · \"MAIO DE 1940 · CALAIS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Fez um pouso forçado e achou que estava em território amigo.",
+  "say": "Fez um pouso forçado e achou que estava em território amigo.",
+  "scene": 4,
+  "scene_desc": "um Spitfire em chamas fazendo um pouso forçado; o piloto acendendo um cigarro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Acendeu um cigarro.",
+  "say": "Acendeu um cigarro.",
+  "scene": 4,
+  "scene_desc": "um Spitfire em chamas fazendo um pouso forçado; o piloto acendendo um cigarro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "E se rendeu a um soldado alemão que passou de motocicleta.",
+  "say": "E se rendeu a um soldado alemão que passou de motocicleta.",
+  "scene": 4,
+  "scene_desc": "um Spitfire em chamas fazendo um pouso forçado; o piloto acendendo um cigarro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Para um oficial, fugir era considerado um dever. E Bushell levava isso a sério.",
+  "say": "Para um oficial, fugir era considerado um dever. E Bushell levava isso a sério.",
+  "scene": 5,
+  "scene_desc": "um homem rastejando sob arame farpado à noite; depois a fronteira com a Suíça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Em 1941, ele escapou do campo de Dulag Luft, se escondendo num abrigo de cabras e cortando o arame quando escureceu.",
+  "say": "Em 1941, ele escapou do campo de Dulag Luft, se escondendo num abrigo de cabras e cortando o arame quando escureceu.",
+  "scene": 5,
+  "scene_desc": "um homem rastejando sob arame farpado à noite; depois a fronteira com a Suíça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Foi recapturado na fronteira com a Suíça, a apenas algumas centenas de metros da liberdade.",
+  "say": "Foi recapturado na fronteira com a Suíça, a apenas algumas centenas de metros da liberdade.",
+  "scene": 5,
+  "scene_desc": "um homem rastejando sob arame farpado à noite; depois a fronteira com a Suíça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Meses depois, numa transferência de trem, ele pulou do vagão com um piloto tcheco e chegou até Praga.",
+  "say": "Meses depois, numa transferência de trem, ele pulou do vagão com um piloto tcheco e chegou até Praga.",
+  "scene": 6,
+  "scene_desc": "um trem parado à noite; dois homens pulando para fora",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Os dois ficaram quase oito meses escondidos por uma família da resistência tcheca.",
+  "say": "Os dois ficaram quase oito meses escondidos por uma família da resistência tcheca.",
+  "scene": 6,
+  "scene_desc": "um trem parado à noite; dois homens pulando para fora",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Até que foram traídos por um informante da Gestapo.",
+  "say": "Até que foram traídos por um informante da Gestapo.",
+  "scene": 6,
+  "scene_desc": "um trem parado à noite; dois homens pulando para fora",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "A família que os escondeu foi fuzilada.",
+  "say": "A família que os escondeu foi fuzilada.",
+  "scene": 6,
+  "scene_desc": "um trem parado à noite; dois homens pulando para fora",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "E Bushell recebeu um aviso direto da Gestapo: se caísse nas mãos deles de novo, seria morto.",
+  "say": "E Bushell recebeu um aviso direto da Gestapo: se caísse nas mãos deles de novo, seria morto.",
+  "scene": 6,
+  "scene_desc": "um trem parado à noite; dois homens pulando para fora",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · O HOMEM QUE JÁ TINHA FUGIDO DUAS VEZES (0:55 – 3:00)"
+ },
+ {
+  "text": "Antes de continuar, se você gosta de histórias reais que parecem filme, se inscreve no canal e deixa o seu like. Isso ajuda muito.",
+  "say": "Antes de continuar, se você gosta de histórias reais que parecem filme, se inscreve no canal e deixa o seu like. Isso ajuda muito.",
+  "scene": 7,
+  "scene_desc": "o campo de prisioneiros à noite, holofotes; o botão de inscrição entra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA 1 (≈3:00 – 3:25)"
+ },
+ {
+  "text": "E me conta nos comentários: você já tinha assistido ao filme \"Fugindo do Inferno\"?",
+  "say": "E me conta nos comentários: você já tinha assistido ao filme \"Fugindo do Inferno\"?",
+  "scene": 7,
+  "scene_desc": "o campo de prisioneiros à noite, holofotes; o botão de inscrição entra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA 1 (≈3:00 – 3:25)"
+ },
+ {
+  "text": "Porque, daqui a pouco, você vai descobrir o que o filme mudou.",
+  "say": "Porque, daqui a pouco, você vai descobrir o que o filme mudou.",
+  "scene": 7,
+  "scene_desc": "o campo de prisioneiros à noite, holofotes; o botão de inscrição entra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA 1 (≈3:00 – 3:25)"
+ },
+ {
+  "text": "Bushell foi mandado para o Stalag Luft III, um campo para aviadores aliados capturados, perto da cidade de Sagan, hoje Żagań, na Polônia, a cento e sessenta quilômetros de Berlim.",
+  "say": "Bushell foi mandado para o Stalag Luft III, um campo para aviadores aliados capturados, perto da cidade de Sagan, hoje Żagań, na Polônia, a cento e sessenta quilômetros de Berlim.",
+  "scene": 8,
+  "scene_desc": "mapa: Berlim e, 160 km a sudeste, o campo",
+  "hl": "data/local · \"STALAG LUFT III · SAGAN\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E aquele lugar tinha sido escolhido justamente para impedir túneis.",
+  "say": "E aquele lugar tinha sido escolhido justamente para impedir túneis.",
+  "scene": 8,
+  "scene_desc": "mapa: Berlim e, 160 km a sudeste, o campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "O solo era de areia muito solta, que desmoronava fácil.",
+  "say": "O solo era de areia muito solta, que desmoronava fácil.",
+  "scene": 9,
+  "scene_desc": "corte do solo: uma camada fina de terra cinza e, embaixo, areia amarela",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E por cima havia uma camada de terra cinza-escura. Qualquer pouquinho da areia amarela de baixo, jogada na superfície ou presa na roupa de alguém, aparecia na hora.",
+  "say": "E por cima havia uma camada de terra cinza-escura. Qualquer pouquinho da areia amarela de baixo, jogada na superfície ou presa na roupa de alguém, aparecia na hora.",
+  "scene": 9,
+  "scene_desc": "corte do solo: uma camada fina de terra cinza e, embaixo, areia amarela",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Os barracões ficavam erguidos uns sessenta centímetros acima do chão, para que os guardas vissem se alguém estava cavando por baixo.",
+  "say": "Os barracões ficavam erguidos uns sessenta centímetros acima do chão, para que os guardas vissem se alguém estava cavando por baixo.",
+  "scene": 10,
+  "scene_desc": "barracão erguido do chão sobre estacas; guardas olhando por baixo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E ao redor de todo o perímetro havia microfones sísmicos, enterrados para captar o som de qualquer escavação.",
+  "say": "E ao redor de todo o perímetro havia microfones sísmicos, enterrados para captar o som de qualquer escavação.",
+  "scene": 10,
+  "scene_desc": "barracão erguido do chão sobre estacas; guardas olhando por baixo",
+  "hl": "etiqueta · \"MICROFONES SÍSMICOS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Cada quartinho de três por quatro metros abrigava quinze homens em beliches de três andares.",
+  "say": "Cada quartinho de três por quatro metros abrigava quinze homens em beliches de três andares.",
+  "scene": 11,
+  "scene_desc": "o campo visto de cima; quartos com beliches triplos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "O campo chegou a ter quase onze mil prisioneiros.",
+  "say": "O campo chegou a ter quase onze mil prisioneiros.",
+  "scene": 11,
+  "scene_desc": "o campo visto de cima; quartos com beliches triplos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Mas, por ser administrado pela Luftwaffe, a força aérea alemã, os aviadores eram tratados bem melhor do que outros prisioneiros na Alemanha.",
+  "say": "Mas, por ser administrado pela Luftwaffe, a força aérea alemã, os aviadores eram tratados bem melhor do que outros prisioneiros na Alemanha.",
+  "scene": 11,
+  "scene_desc": "o campo visto de cima; quartos com beliches triplos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Havia uma biblioteca, onde muitos estudavam idiomas, engenharia e direito.",
+  "say": "Havia uma biblioteca, onde muitos estudavam idiomas, engenharia e direito.",
+  "scene": 12,
+  "scene_desc": "prisioneiros num teatro improvisado, numa biblioteca, jogando vôlei",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Havia um teatro, uma rádio interna e até dois jornais.",
+  "say": "Havia um teatro, uma rádio interna e até dois jornais.",
+  "scene": 12,
+  "scene_desc": "prisioneiros num teatro improvisado, numa biblioteca, jogando vôlei",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E os prisioneiros seguiam cada guarda por onde ele ia, anotando os movimentos num caderno. Os alemães não conseguiram acabar com isso e acabaram aceitando.",
+  "say": "E os prisioneiros seguiam cada guarda por onde ele ia, anotando os movimentos num caderno. Os alemães não conseguiram acabar com isso e acabaram aceitando.",
+  "scene": 12,
+  "scene_desc": "prisioneiros num teatro improvisado, numa biblioteca, jogando vôlei",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Os prisioneiros chamavam os guardas de \"goons\", uma gíria inglesa para pessoa boba.",
+  "say": "Os prisioneiros chamavam os guardas de \"goons\", uma gíria inglesa para pessoa boba.",
+  "scene": 13,
+  "scene_desc": "um guarda alemão sorrindo enquanto os prisioneiros o chamam de \"goon\"",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Os guardas não conheciam a palavra e perguntaram o que significava. Os prisioneiros explicaram que era uma sigla para \"Oficial ou Suboficial Alemão\" em inglês.",
+  "say": "Os guardas não conheciam a palavra e perguntaram o que significava. Os prisioneiros explicaram que era uma sigla para \"Oficial ou Suboficial Alemão\" em inglês.",
+  "scene": 13,
+  "scene_desc": "um guarda alemão sorrindo enquanto os prisioneiros o chamam de \"goon\"",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Os guardas aceitaram o apelido de bom grado.",
+  "say": "Os guardas aceitaram o apelido de bom grado.",
+  "scene": 13,
+  "scene_desc": "um guarda alemão sorrindo enquanto os prisioneiros o chamam de \"goon\"",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "A comida era sempre uma preocupação.",
+  "say": "A comida era sempre uma preocupação.",
+  "scene": 14,
+  "scene_desc": "pacotes da Cruz Vermelha sendo abertos; uma tabela de trocas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "A ração alemã dava cerca de mil novecentas e vinte e oito calorias por dia, menos do que o recomendado para um adulto.",
+  "say": "A ração alemã dava cerca de mil novecentas e vinte e oito calorias por dia, menos do que o recomendado para um adulto.",
+  "scene": 14,
+  "scene_desc": "pacotes da Cruz Vermelha sendo abertos; uma tabela de trocas",
+  "hl": "contador · \"1928 CALORIAS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "O resto vinha dos pacotes da Cruz Vermelha, divididos igualmente entre todos.",
+  "say": "O resto vinha dos pacotes da Cruz Vermelha, divididos igualmente entre todos.",
+  "scene": 14,
+  "scene_desc": "pacotes da Cruz Vermelha sendo abertos; uma tabela de trocas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E os prisioneiros criaram até uma espécie de mercado interno de trocas, onde o que sobrava valia pontos para comprar outras coisas.",
+  "say": "E os prisioneiros criaram até uma espécie de mercado interno de trocas, onde o que sobrava valia pontos para comprar outras coisas.",
+  "scene": 14,
+  "scene_desc": "pacotes da Cruz Vermelha sendo abertos; uma tabela de trocas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "A cada três meses, a cantina vendia uma cerveja fraca.",
+  "say": "A cada três meses, a cantina vendia uma cerveja fraca.",
+  "scene": 14,
+  "scene_desc": "pacotes da Cruz Vermelha sendo abertos; uma tabela de trocas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "E havia o medo de espiões.",
+  "say": "E havia o medo de espiões.",
+  "scene": 15,
+  "scene_desc": "um prisioneiro novo sendo interrogado por outros prisioneiros",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Todo prisioneiro novo precisava ser reconhecido por dois outros que o conhecessem de vista. Se não fosse, era interrogado pelos próprios colegas e vigiado o tempo todo, até provarem que era mesmo um aviador aliado.",
+  "say": "Todo prisioneiro novo precisava ser reconhecido por dois outros que o conhecessem de vista. Se não fosse, era interrogado pelos próprios colegas e vigiado o tempo todo, até provarem que era mesmo um aviador aliado.",
+  "scene": 15,
+  "scene_desc": "um prisioneiro novo sendo interrogado por outros prisioneiros",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Vários infiltrados alemães foram descobertos assim.",
+  "say": "Vários infiltrados alemães foram descobertos assim.",
+  "scene": 15,
+  "scene_desc": "um prisioneiro novo sendo interrogado por outros prisioneiros",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 2 · A PRISÃO À PROVA DE TÚNEIS (3:25 – 5:30)"
+ },
+ {
+  "text": "Antes da Grande Fuga, o campo já tinha visto uma fuga genial.",
+  "say": "Antes da Grande Fuga, o campo já tinha visto uma fuga genial.",
+  "scene": 16,
+  "scene_desc": "um cavalo de ginástica de madeira no pátio; prisioneiros saltando sobre ele",
+  "hl": "data/local · \"OUTUBRO DE 1943\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "Os prisioneiros construíram um cavalo de ginástica com a madeira das caixas da Cruz Vermelha.",
+  "say": "Os prisioneiros construíram um cavalo de ginástica com a madeira das caixas da Cruz Vermelha.",
+  "scene": 16,
+  "scene_desc": "um cavalo de ginástica de madeira no pátio; prisioneiros saltando sobre ele",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "Todo dia, o cavalo era levado até o mesmo ponto, perto da cerca. Enquanto uns faziam exercícios por cima, um ou dois homens escondidos dentro dele cavavam um túnel.",
+  "say": "Todo dia, o cavalo era levado até o mesmo ponto, perto da cerca. Enquanto uns faziam exercícios por cima, um ou dois homens escondidos dentro dele cavavam um túnel.",
+  "scene": 16,
+  "scene_desc": "um cavalo de ginástica de madeira no pátio; prisioneiros saltando sobre ele",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "Os saltos disfarçavam o barulho para os microfones.",
+  "say": "Os saltos disfarçavam o barulho para os microfones.",
+  "scene": 16,
+  "scene_desc": "um cavalo de ginástica de madeira no pátio; prisioneiros saltando sobre ele",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "Em três meses, cavaram mais de trinta metros usando tigelas como pás.",
+  "say": "Em três meses, cavaram mais de trinta metros usando tigelas como pás.",
+  "scene": 17,
+  "scene_desc": "corte: o túnel saindo debaixo do cavalo até depois da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "No dia 29 de outubro de 1943, três homens fugiram pelo túnel.",
+  "say": "No dia 29 de outubro de 1943, três homens fugiram pelo túnel.",
+  "scene": 17,
+  "scene_desc": "corte: o túnel saindo debaixo do cavalo até depois da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "E os três chegaram à Inglaterra, escondidos em navios dinamarqueses e suecos.",
+  "say": "E os três chegaram à Inglaterra, escondidos em navios dinamarqueses e suecos.",
+  "scene": 17,
+  "scene_desc": "corte: o túnel saindo debaixo do cavalo até depois da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "A ideia de fuga por túnel estava mais viva do que nunca.",
+  "say": "A ideia de fuga por túnel estava mais viva do que nunca.",
+  "scene": 17,
+  "scene_desc": "corte: o túnel saindo debaixo do cavalo até depois da cerca",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 3 · O CAVALO DE MADEIRA (5:30 – 7:00)"
+ },
+ {
+  "text": "Em março de 1943, Bushell, agora chefe do comitê de fuga e conhecido pelo codinome \"Big X\", reuniu os outros oficiais.",
+  "say": "Em março de 1943, Bushell, agora chefe do comitê de fuga e conhecido pelo codinome \"Big X\", reuniu os outros oficiais.",
+  "scene": 18,
+  "scene_desc": "uma sala de reunião secreta; Bushell em pé diante dos outros",
+  "hl": "data/local · \"MARÇO DE 1943 · O PLANO\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "E apresentou um plano diferente de tudo o que já tinha sido tentado.",
+  "say": "E apresentou um plano diferente de tudo o que já tinha sido tentado.",
+  "scene": 18,
+  "scene_desc": "uma sala de reunião secreta; Bushell em pé diante dos outros",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "As fugas anteriores tinham levado, no máximo, vinte homens.",
+  "say": "As fugas anteriores tinham levado, no máximo, vinte homens.",
+  "scene": 18,
+  "scene_desc": "uma sala de reunião secreta; Bushell em pé diante dos outros",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "Bushell queria tirar mais de duzentos. Todos com roupas civis, muitos com documentos falsos.",
+  "say": "Bushell queria tirar mais de duzentos. Todos com roupas civis, muitos com documentos falsos.",
+  "scene": 18,
+  "scene_desc": "uma sala de reunião secreta; Bushell em pé diante dos outros",
+  "hl": "contador · \"200 HOMENS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "Seriam três túneis, cavados ao mesmo tempo: Tom, Dick e Harry.",
+  "say": "Seriam três túneis, cavados ao mesmo tempo: Tom, Dick e Harry.",
+  "scene": 19,
+  "scene_desc": "a planta com três túneis saindo de três barracões",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "A lógica era simples: se os alemães descobrissem um, jamais imaginariam que havia outros dois.",
+  "say": "A lógica era simples: se os alemães descobrissem um, jamais imaginariam que havia outros dois.",
+  "scene": 19,
+  "scene_desc": "a planta com três túneis saindo de três barracões",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "O segredo era tão grande que ninguém podia dizer a palavra \"túnel\". Bushell ameaçou levar a corte marcial quem dissesse.",
+  "say": "O segredo era tão grande que ninguém podia dizer a palavra \"túnel\". Bushell ameaçou levar a corte marcial quem dissesse.",
+  "scene": 19,
+  "scene_desc": "a planta com três túneis saindo de três barracões",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "A entrada de Tom ficava num canto escuro, ao lado de uma chaminé de fogão.",
+  "say": "A entrada de Tom ficava num canto escuro, ao lado de uma chaminé de fogão.",
+  "scene": 20,
+  "scene_desc": "as três entradas: canto escuro perto de uma chaminé, um ralo de lavanderia, embaixo de um fogão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "A de Dick, escondida no ralo de uma lavanderia.",
+  "say": "A de Dick, escondida no ralo de uma lavanderia.",
+  "scene": 20,
+  "scene_desc": "as três entradas: canto escuro perto de uma chaminé, um ralo de lavanderia, embaixo de um fogão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "E a de Harry, embaixo de um fogão do barracão 104.",
+  "say": "E a de Harry, embaixo de um fogão do barracão 104.",
+  "scene": 20,
+  "scene_desc": "as três entradas: canto escuro perto de uma chaminé, um ralo de lavanderia, embaixo de um fogão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "Mais de seiscentos prisioneiros trabalharam na construção.",
+  "say": "Mais de seiscentos prisioneiros trabalharam na construção.",
+  "scene": 20,
+  "scene_desc": "as três entradas: canto escuro perto de uma chaminé, um ralo de lavanderia, embaixo de um fogão",
+  "hl": "contador · \"600 PRISIONEIROS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 4 · TOM, DICK E HARRY (7:00 – 9:00)"
+ },
+ {
+  "text": "Os túneis eram muito fundos: cerca de nove metros abaixo da superfície, para escapar dos microfones.",
+  "say": "Os túneis eram muito fundos: cerca de nove metros abaixo da superfície, para escapar dos microfones.",
+  "scene": 21,
+  "scene_desc": "corte: um poço vertical descendo até o túnel horizontal",
+  "hl": "etiqueta · \"9 METROS DE PROFUNDIDADE\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "E muito apertados: só sessenta centímetros de largura e de altura.",
+  "say": "E muito apertados: só sessenta centímetros de largura e de altura.",
+  "scene": 21,
+  "scene_desc": "corte: um poço vertical descendo até o túnel horizontal",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "Ao longo do caminho havia câmaras maiores para uma bomba de ar, uma oficina e pontos de parada.",
+  "say": "Ao longo do caminho havia câmaras maiores para uma bomba de ar, uma oficina e pontos de parada.",
+  "scene": 21,
+  "scene_desc": "corte: um poço vertical descendo até o túnel horizontal",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "Para que a areia não desmoronasse, as paredes eram escoradas com madeira.",
+  "say": "Para que a areia não desmoronasse, as paredes eram escoradas com madeira.",
+  "scene": 22,
+  "scene_desc": "um beliche perdendo as tábuas uma a uma",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "E a madeira vinha principalmente das próprias camas.",
+  "say": "E a madeira vinha principalmente das próprias camas.",
+  "scene": 22,
+  "scene_desc": "um beliche perdendo as tábuas uma a uma",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "Cada beliche tinha umas vinte tábuas segurando o colchão. No fim, sobravam cerca de oito.",
+  "say": "Cada beliche tinha umas vinte tábuas segurando o colchão. No fim, sobravam cerca de oito.",
+  "scene": 22,
+  "scene_desc": "um beliche perdendo as tábuas uma a uma",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "O material mais precioso eram as latas de leite em pó da Cruz Vermelha, da marca Klim.",
+  "say": "O material mais precioso eram as latas de leite em pó da Cruz Vermelha, da marca Klim.",
+  "scene": 23,
+  "scene_desc": "latas de leite em pó \"Klim\" virando dutos de ar, pás e lamparinas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "Com elas, os prisioneiros faziam pás e lamparinas. As lamparinas queimavam a gordura tirada da sopa, com pavios feitos de roupa velha.",
+  "say": "Com elas, os prisioneiros faziam pás e lamparinas. As lamparinas queimavam a gordura tirada da sopa, com pavios feitos de roupa velha.",
+  "scene": 23,
+  "scene_desc": "latas de leite em pó \"Klim\" virando dutos de ar, pás e lamparinas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "Mas o principal uso das latas era outro: emendadas umas nas outras, viravam os dutos de ventilação dos três túneis.",
+  "say": "Mas o principal uso das latas era outro: emendadas umas nas outras, viravam os dutos de ventilação dos três túneis.",
+  "scene": 23,
+  "scene_desc": "latas de leite em pó \"Klim\" virando dutos de ar, pás e lamparinas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "E para empurrar ar fresco até o fundo, um oficial chamado Bob Nelson inventou uma bomba de ar, feita com peças de camas, tacos de hóquei, mochilas e latas de leite.",
+  "say": "E para empurrar ar fresco até o fundo, um oficial chamado Bob Nelson inventou uma bomba de ar, feita com peças de camas, tacos de hóquei, mochilas e latas de leite.",
+  "scene": 24,
+  "scene_desc": "um homem bombeando um fole feito de mochila e tacos de hóquei",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 5 · COMO CAVAR NOVE METROS DE AREIA (9:00 – 11:15)"
+ },
+ {
+  "text": "O maior problema de cavar um túnel não é cavar. É esconder a terra.",
+  "say": "O maior problema de cavar um túnel não é cavar. É esconder a terra.",
+  "scene": 25,
+  "scene_desc": "prisioneiros andando pelo pátio de casaco longo, soltando areia pela barra da calça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Os prisioneiros costuraram pequenos sacos feitos de toalhas ou ceroulas e os prendiam por dentro das calças.",
+  "say": "Os prisioneiros costuraram pequenos sacos feitos de toalhas ou ceroulas e os prendiam por dentro das calças.",
+  "scene": 25,
+  "scene_desc": "prisioneiros andando pelo pátio de casaco longo, soltando areia pela barra da calça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Andando pelo pátio, eles soltavam a areia aos pouquinhos.",
+  "say": "Andando pelo pátio, eles soltavam a areia aos pouquinhos.",
+  "scene": 25,
+  "scene_desc": "prisioneiros andando pelo pátio de casaco longo, soltando areia pela barra da calça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Para esconder o volume, usavam casacos longos. E, por causa do jeito de andar, ganharam um apelido: os pinguins.",
+  "say": "Para esconder o volume, usavam casacos longos. E, por causa do jeito de andar, ganharam um apelido: os pinguins.",
+  "scene": 25,
+  "scene_desc": "prisioneiros andando pelo pátio de casaco longo, soltando areia pela barra da calça",
+  "hl": "etiqueta · \"OS PINGUINS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Nas pequenas hortas do campo, um prisioneiro revirava a terra enquanto o outro soltava a areia, como se os dois estivessem só conversando.",
+  "say": "Nas pequenas hortas do campo, um prisioneiro revirava a terra enquanto o outro soltava a areia, como se os dois estivessem só conversando.",
+  "scene": 26,
+  "scene_desc": "dois prisioneiros num pequeno jardim; um mexe a terra, o outro solta areia",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "No total, mais de duzentos homens fizeram uma estimativa de vinte e cinco mil viagens carregando areia.",
+  "say": "No total, mais de duzentos homens fizeram uma estimativa de vinte e cinco mil viagens carregando areia.",
+  "scene": 26,
+  "scene_desc": "dois prisioneiros num pequeno jardim; um mexe a terra, o outro solta areia",
+  "hl": "contador · \"25000 VIAGENS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Mas chegou o inverno. Com o pátio coberto de neve, era impossível espalhar areia amarela sem ser visto.",
+  "say": "Mas chegou o inverno. Com o pátio coberto de neve, era impossível espalhar areia amarela sem ser visto.",
+  "scene": 27,
+  "scene_desc": "neve cobrindo o pátio; depois uma poltrona do teatro com dobradiça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "A solução estava no teatro que os próprios prisioneiros tinham construído.",
+  "say": "A solução estava no teatro que os próprios prisioneiros tinham construído.",
+  "scene": 27,
+  "scene_desc": "neve cobrindo o pátio; depois uma poltrona do teatro com dobradiça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Havia um grande espaço vazio embaixo das poltronas.",
+  "say": "Havia um grande espaço vazio embaixo das poltronas.",
+  "scene": 27,
+  "scene_desc": "neve cobrindo o pátio; depois uma poltrona do teatro com dobradiça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Os prisioneiros tinham dado sua palavra de honra de não usar o material do teatro para fugas. Então os oficiais britânicos fizeram uma consulta \"jurídica\" interna e concluíram que o prédio já pronto não estava incluído na promessa.",
+  "say": "Os prisioneiros tinham dado sua palavra de honra de não usar o material do teatro para fugas. Então os oficiais britânicos fizeram uma consulta \"jurídica\" interna e concluíram que o prédio já pronto não estava incluído na promessa.",
+  "scene": 27,
+  "scene_desc": "neve cobrindo o pátio; depois uma poltrona do teatro com dobradiça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Uma poltrona da última fila ganhou uma dobradiça. E o problema da areia foi resolvido.",
+  "say": "Uma poltrona da última fila ganhou uma dobradiça. E o problema da areia foi resolvido.",
+  "scene": 27,
+  "scene_desc": "neve cobrindo o pátio; depois uma poltrona do teatro com dobradiça",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 6 · OS PINGUINS (11:15 – 13:00)"
+ },
+ {
+  "text": "Fugir do campo era só o começo. Depois, era preciso atravessar a Alemanha em guerra.",
+  "say": "Fugir do campo era só o começo. Depois, era preciso atravessar a Alemanha em guerra.",
+  "scene": 28,
+  "scene_desc": "uma mesa de trabalho: mapas, carimbos, passaportes, bússolas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Dick, o túnel que tinha sido abandonado, virou um depósito: mapas, selos, autorizações de viagem falsificadas, bússolas e roupas civis.",
+  "say": "Dick, o túnel que tinha sido abandonado, virou um depósito: mapas, selos, autorizações de viagem falsificadas, bússolas e roupas civis.",
+  "scene": 28,
+  "scene_desc": "uma mesa de trabalho: mapas, carimbos, passaportes, bússolas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Roupas civis verdadeiras eram compradas subornando funcionários alemães com cigarros, café ou chocolate.",
+  "say": "Roupas civis verdadeiras eram compradas subornando funcionários alemães com cigarros, café ou chocolate.",
+  "scene": 28,
+  "scene_desc": "uma mesa de trabalho: mapas, carimbos, passaportes, bússolas",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "E aqui está algo que o filme não mostra direito.",
+  "say": "E aqui está algo que o filme não mostra direito.",
+  "scene": 29,
+  "scene_desc": "um guarda alemão passando discretamente um horário de trem para um prisioneiro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Os falsificadores receberam muita ajuda de alemães, alguns vivendo do outro lado do país.",
+  "say": "Os falsificadores receberam muita ajuda de alemães, alguns vivendo do outro lado do país.",
+  "scene": 29,
+  "scene_desc": "um guarda alemão passando discretamente um horário de trem para um prisioneiro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Vários guardas que eram abertamente contra os nazistas entregavam horários de trem, mapas e documentos oficiais para serem copiados.",
+  "say": "Vários guardas que eram abertamente contra os nazistas entregavam horários de trem, mapas e documentos oficiais para serem copiados.",
+  "scene": 29,
+  "scene_desc": "um guarda alemão passando discretamente um horário de trem para um prisioneiro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "E a ajuda também vinha de longe.",
+  "say": "E a ajuda também vinha de longe.",
+  "scene": 30,
+  "scene_desc": "um botão de uniforme se abrindo e revelando uma bússola minúscula",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Um programa secreto americano, o MIS-X, enviava materiais de fuga para os campos escondidos em pacotes de ajuda humanitária.",
+  "say": "Um programa secreto americano, o MIS-X, enviava materiais de fuga para os campos escondidos em pacotes de ajuda humanitária.",
+  "scene": 30,
+  "scene_desc": "um botão de uniforme se abrindo e revelando uma bússola minúscula",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Eles produziram mapas de seda e cinco milhões de botões de uniforme com uma bússola escondida dentro.",
+  "say": "Eles produziram mapas de seda e cinco milhões de botões de uniforme com uma bússola escondida dentro.",
+  "scene": 30,
+  "scene_desc": "um botão de uniforme se abrindo e revelando uma bússola minúscula",
+  "hl": "contador · \"5000000 BOTÕES\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Durante os cinco meses antes da fuga, esses materiais estavam chegando ao Stalag Luft III.",
+  "say": "Durante os cinco meses antes da fuga, esses materiais estavam chegando ao Stalag Luft III.",
+  "scene": 30,
+  "scene_desc": "um botão de uniforme se abrindo e revelando uma bússola minúscula",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 7 · OS FALSIFICADORES (13:00 – 14:30)"
+ },
+ {
+  "text": "Os alemães sabiam que alguma coisa estava acontecendo.",
+  "say": "Os alemães sabiam que alguma coisa estava acontecendo.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": "data/local · \"SETEMBRO DE 1943\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Em setembro de 1943, guardas na floresta viram areia sendo retirada de um barracão.",
+  "say": "Em setembro de 1943, guardas na floresta viram areia sendo retirada de um barracão.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "A entrada de Tom foi encontrada. Foi o nonagésimo oitavo túnel descoberto naquele campo.",
+  "say": "A entrada de Tom foi encontrada. Foi o nonagésimo oitavo túnel descoberto naquele campo.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": "contador · \"TÚNEL Nº 98\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Os alemães o explodiram com dinamite.",
+  "say": "Os alemães o explodiram com dinamite.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "O trabalho em Harry foi suspenso e só voltou em janeiro de 1944.",
+  "say": "O trabalho em Harry foi suspenso e só voltou em janeiro de 1944.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Para desmontar qualquer plano, os alemães transferiram de surpresa dezenove dos principais suspeitos para outro campo.",
+  "say": "Para desmontar qualquer plano, os alemães transferiram de surpresa dezenove dos principais suspeitos para outro campo.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Entre eles estava o canadense Wally Floody, que era o chefe da escavação.",
+  "say": "Entre eles estava o canadense Wally Floody, que era o chefe da escavação.",
+  "scene": 31,
+  "scene_desc": "guardas na floresta observando areia saindo de um barracão; depois uma explosão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Nesse meio tempo, os prisioneiros americanos, alguns dos quais tinham trabalhado em Tom, foram transferidos para outro setor do campo.",
+  "say": "Nesse meio tempo, os prisioneiros americanos, alguns dos quais tinham trabalhado em Tom, foram transferidos para outro setor do campo.",
+  "scene": 32,
+  "scene_desc": "prisioneiros americanos sendo levados de caminhão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Por isso, ao contrário do filme de Hollywood, que mostra três americanos na fuga, só um americano participou. E ele já tinha se tornado cidadão britânico.",
+  "say": "Por isso, ao contrário do filme de Hollywood, que mostra três americanos na fuga, só um americano participou. E ele já tinha se tornado cidadão britânico.",
+  "scene": 32,
+  "scene_desc": "prisioneiros americanos sendo levados de caminhão",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 8 · O TÚNEL NÚMERO 98 (14:30 – 15:45)"
+ },
+ {
+  "text": "Em março de 1944, Harry finalmente ficou pronto.",
+  "say": "Em março de 1944, Harry finalmente ficou pronto.",
+  "scene": 33,
+  "scene_desc": "a planta de Harry terminada; a Gestapo chegando ao portão do campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "O plano era fugir no verão, com tempo bom. Mas a Gestapo visitou o campo e ordenou mais vigilância. Bushell decidiu não esperar.",
+  "say": "O plano era fugir no verão, com tempo bom. Mas a Gestapo visitou o campo e ordenou mais vigilância. Bushell decidiu não esperar.",
+  "scene": 33,
+  "scene_desc": "a planta de Harry terminada; a Gestapo chegando ao portão do campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Dos seiscentos que trabalharam, só duzentos poderiam sair.",
+  "say": "Dos seiscentos que trabalharam, só duzentos poderiam sair.",
+  "scene": 33,
+  "scene_desc": "a planta de Harry terminada; a Gestapo chegando ao portão do campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Os primeiros cem foram escolhidos por saber alemão ou ter trabalhado mais. O resto foi sorteado.",
+  "say": "Os primeiros cem foram escolhidos por saber alemão ou ter trabalhado mais. O resto foi sorteado.",
+  "scene": 33,
+  "scene_desc": "a planta de Harry terminada; a Gestapo chegando ao portão do campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Eles esperaram uma semana por uma noite sem lua.",
+  "say": "Eles esperaram uma semana por uma noite sem lua.",
+  "scene": 33,
+  "scene_desc": "a planta de Harry terminada; a Gestapo chegando ao portão do campo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Na noite de 24 de março, a tampa de saída de Harry estava congelada. Só soltá-la atrasou a fuga em uma hora e meia.",
+  "say": "Na noite de 24 de março, a tampa de saída de Harry estava congelada. Só soltá-la atrasou a fuga em uma hora e meia.",
+  "scene": 34,
+  "scene_desc": "um homem forçando uma tampa de madeira congelada; depois saindo na neve perto da torre",
+  "hl": "cronômetro · \"22:30\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Às dez e meia da noite, o primeiro homem saiu e viu o problema: o túnel não chegava à floresta. Terminava a poucos metros de uma torre de vigia.",
+  "say": "Às dez e meia da noite, o primeiro homem saiu e viu o problema: o túnel não chegava à floresta. Terminava a poucos metros de uma torre de vigia.",
+  "scene": 34,
+  "scene_desc": "um homem forçando uma tampa de madeira congelada; depois saindo na neve perto da torre",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Existe outra versão, contada por Alan Burgess no livro \"The Longest Tunnel\": o túnel chegou à floresta, mas as primeiras árvores eram esparsas demais para esconder alguém.",
+  "say": "Existe outra versão, contada por Alan Burgess no livro \"The Longest Tunnel\": o túnel chegou à floresta, mas as primeiras árvores eram esparsas demais para esconder alguém.",
+  "scene": 34,
+  "scene_desc": "um homem forçando uma tampa de madeira congelada; depois saindo na neve perto da torre",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "De qualquer jeito, eles estavam expostos.",
+  "say": "De qualquer jeito, eles estavam expostos.",
+  "scene": 34,
+  "scene_desc": "um homem forçando uma tampa de madeira congelada; depois saindo na neve perto da torre",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "A temperatura estava abaixo de zero e havia neve no chão. Rastejar deixava um rastro escuro.",
+  "say": "A temperatura estava abaixo de zero e havia neve no chão. Rastejar deixava um rastro escuro.",
+  "scene": 35,
+  "scene_desc": "homens rastejando um a um na neve, deixando um rastro escuro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "O plano era um homem por minuto. Na prática, saíam uns dez por hora.",
+  "say": "O plano era um homem por minuto. Na prática, saíam uns dez por hora.",
+  "scene": 35,
+  "scene_desc": "homens rastejando um a um na neve, deixando um rastro escuro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Os homens com número acima de cem foram avisados de que não sairiam antes do amanhecer.",
+  "say": "Os homens com número acima de cem foram avisados de que não sairiam antes do amanhecer.",
+  "scene": 35,
+  "scene_desc": "homens rastejando um a um na neve, deixando um rastro escuro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Então um bombardeio aéreo desligou a eletricidade do campo e do túnel, atrasando tudo ainda mais.",
+  "say": "Então um bombardeio aéreo desligou a eletricidade do campo e do túnel, atrasando tudo ainda mais.",
+  "scene": 35,
+  "scene_desc": "homens rastejando um a um na neve, deixando um rastro escuro",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Por volta da uma da manhã, um trecho do túnel desabou e teve que ser consertado.",
+  "say": "Por volta da uma da manhã, um trecho do túnel desabou e teve que ser consertado.",
+  "scene": 35,
+  "scene_desc": "homens rastejando um a um na neve, deixando um rastro escuro",
+  "hl": "cronômetro · \"01:00\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Às quatro e cinquenta e cinco da manhã, o septuagésimo sétimo homem foi visto saindo do buraco por um guarda.",
+  "say": "Às quatro e cinquenta e cinco da manhã, o septuagésimo sétimo homem foi visto saindo do buraco por um guarda.",
+  "scene": 36,
+  "scene_desc": "um guarda com lanterna parado sobre a saída do túnel",
+  "hl": "cronômetro · \"04:55\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Quem já estava nas árvores correu.",
+  "say": "Quem já estava nas árvores correu.",
+  "scene": 36,
+  "scene_desc": "um guarda com lanterna parado sobre a saída do túnel",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Os guardas não sabiam onde ficava a entrada. Revistaram os barracões, com cães, e não acharam.",
+  "say": "Os guardas não sabiam onde ficava a entrada. Revistaram os barracões, com cães, e não acharam.",
+  "scene": 36,
+  "scene_desc": "um guarda com lanterna parado sobre a saída do túnel",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Até que um guarda alemão, Charlie Pilz, entrou rastejando pelo túnel a partir da saída e ficou preso do lado do campo. Ele começou a pedir socorro. Os prisioneiros abriram a entrada para deixá-lo sair, e só então os alemães descobriram onde ela estava.",
+  "say": "Até que um guarda alemão, Charlie Pilz, entrou rastejando pelo túnel a partir da saída e ficou preso do lado do campo. Ele começou a pedir socorro. Os prisioneiros abriram a entrada para deixá-lo sair, e só então os alemães descobriram onde ela estava.",
+  "scene": 36,
+  "scene_desc": "um guarda com lanterna parado sobre a saída do túnel",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · A NOITE DE 24 DE MARÇO (15:45 – 18:30)"
+ },
+ {
+  "text": "Lá fora, os problemas continuaram.",
+  "say": "Lá fora, os problemas continuaram.",
+  "scene": 37,
+  "scene_desc": "uma estação de trem à noite; homens perdidos procurando a entrada",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "A maioria não conseguiu achar a entrada da estação de trem no escuro: ela ficava num túnel de pedestres, e só apareceu com a luz do dia. Muitos perderam os trens da noite.",
+  "say": "A maioria não conseguiu achar a entrada da estação de trem no escuro: ela ficava num túnel de pedestres, e só apareceu com a luz do dia. Muitos perderam os trens da noite.",
+  "scene": 37,
+  "scene_desc": "uma estação de trem à noite; homens perdidos procurando a entrada",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "E aquele foi o março mais frio da região em trinta anos, com neve de até um metro e meio. Sem conseguir andar pelo mato, eles tinham que usar as estradas.",
+  "say": "E aquele foi o março mais frio da região em trinta anos, com neve de até um metro e meio. Sem conseguir andar pelo mato, eles tinham que usar as estradas.",
+  "scene": 37,
+  "scene_desc": "uma estação de trem à noite; homens perdidos procurando a entrada",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "Dos setenta e seis fugitivos, setenta e três foram recapturados.",
+  "say": "Dos setenta e seis fugitivos, setenta e três foram recapturados.",
+  "scene": 37,
+  "scene_desc": "uma estação de trem à noite; homens perdidos procurando a entrada",
+  "hl": "contador · \"73 RECAPTURADOS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "Só três conseguiram.",
+  "say": "Só três conseguiram.",
+  "scene": 38,
+  "scene_desc": "mapa da Europa com duas rotas: uma até a Suécia, outra até a Espanha",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "Dois pilotos noruegueses, Per Bergsland e Jens Müller, chegaram juntos à Suécia, que era neutra, de trem e barco, com a ajuda de marinheiros suecos.",
+  "say": "Dois pilotos noruegueses, Per Bergsland e Jens Müller, chegaram juntos à Suécia, que era neutra, de trem e barco, com a ajuda de marinheiros suecos.",
+  "scene": 38,
+  "scene_desc": "mapa da Europa com duas rotas: uma até a Suécia, outra até a Espanha",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "E o piloto holandês Bram van der Stok atravessou boa parte da Europa ocupada com a ajuda da Resistência Francesa, até chegar a um consulado britânico na Espanha.",
+  "say": "E o piloto holandês Bram van der Stok atravessou boa parte da Europa ocupada com a ajuda da Resistência Francesa, até chegar a um consulado britânico na Espanha.",
+  "scene": 38,
+  "scene_desc": "mapa da Europa com duas rotas: uma até a Suécia, outra até a Espanha",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 10 · OS TRÊS QUE CHEGARAM (18:30 – 20:00)"
+ },
+ {
+  "text": "Quando soube da fuga, Hitler quis que todos os recapturados fossem fuzilados.",
+  "say": "Quando soube da fuga, Hitler quis que todos os recapturados fossem fuzilados.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Alguns de seus comandantes, como Göring e Keitel, alertaram que um massacre poderia provocar represálias contra pilotos alemães presos pelos aliados.",
+  "say": "Alguns de seus comandantes, como Göring e Keitel, alertaram que um massacre poderia provocar represálias contra pilotos alemães presos pelos aliados.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Hitler cedeu em parte. Mas exigiu que mais da metade fosse executada.",
+  "say": "Hitler cedeu em parte. Mas exigiu que mais da metade fosse executada.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Cinquenta homens foram mortos pela Gestapo, sozinhos ou em duplas.",
+  "say": "Cinquenta homens foram mortos pela Gestapo, sozinhos ou em duplas.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": "contador · \"50 EXECUTADOS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Entre eles, Roger Bushell, como a Gestapo tinha prometido.",
+  "say": "Entre eles, Roger Bushell, como a Gestapo tinha prometido.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Bob Nelson, o inventor da bomba de ar, provavelmente foi poupado porque os alemães acharam que ele podia ser parente do famoso almirante Nelson.",
+  "say": "Bob Nelson, o inventor da bomba de ar, provavelmente foi poupado porque os alemães acharam que ele podia ser parente do famoso almirante Nelson.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "E o amigo dele, Dick Churchill, provavelmente porque tinha o mesmo sobrenome do primeiro-ministro britânico.",
+  "say": "E o amigo dele, Dick Churchill, provavelmente porque tinha o mesmo sobrenome do primeiro-ministro britânico.",
+  "scene": 39,
+  "scene_desc": "uma mesa de comando nazista, sombria",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Dezessete dos recapturados voltaram ao Stalag Luft III.",
+  "say": "Dezessete dos recapturados voltaram ao Stalag Luft III.",
+  "scene": 40,
+  "scene_desc": "um campo de concentração cinzento; quatro homens cavando de novo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Quatro foram mandados para o campo de concentração de Sachsenhausen.",
+  "say": "Quatro foram mandados para o campo de concentração de Sachsenhausen.",
+  "scene": 40,
+  "scene_desc": "um campo de concentração cinzento; quatro homens cavando de novo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "E mesmo lá, eles cavaram outro túnel e fugiram de novo, três meses depois. Foram recapturados mais uma vez.",
+  "say": "E mesmo lá, eles cavaram outro túnel e fugiram de novo, três meses depois. Foram recapturados mais uma vez.",
+  "scene": 40,
+  "scene_desc": "um campo de concentração cinzento; quatro homens cavando de novo",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "No campo, o novo comandante anunciou que quarenta e um fugitivos tinham sido \"mortos ao resistir à prisão\".",
+  "say": "No campo, o novo comandante anunciou que quarenta e um fugitivos tinham sido \"mortos ao resistir à prisão\".",
+  "scene": 41,
+  "scene_desc": "prisioneiros construindo um memorial de pedra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Os prisioneiros contaram e descobriram cinquenta nomes. E passaram a lista escondida a um visitante da Cruz Vermelha suíça.",
+  "say": "Os prisioneiros contaram e descobriram cinquenta nomes. E passaram a lista escondida a um visitante da Cruz Vermelha suíça.",
+  "scene": 41,
+  "scene_desc": "prisioneiros construindo um memorial de pedra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "O comandante seguinte ficou chocado com as mortes. Permitiu que os prisioneiros construíssem um memorial e até contribuiu com ele. O memorial existe até hoje.",
+  "say": "O comandante seguinte ficou chocado com as mortes. Permitiu que os prisioneiros construíssem um memorial e até contribuiu com ele. O memorial existe até hoje.",
+  "scene": 41,
+  "scene_desc": "prisioneiros construindo um memorial de pedra",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS CINQUENTA (20:00 – 22:00)"
+ },
+ {
+  "text": "Depois da fuga, os alemães fizeram um inventário do campo e finalmente entenderam o tamanho da operação.",
+  "say": "Depois da fuga, os alemães fizeram um inventário do campo e finalmente entenderam o tamanho da operação.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Tinham sumido quatro mil tábuas de cama, seiscentos e trinta e cinco colchões, mil duzentas e dezenove facas, duzentos e quarenta e seis regadores, trezentos metros de fio elétrico.",
+  "say": "Tinham sumido quatro mil tábuas de cama, seiscentos e trinta e cinco colchões, mil duzentas e dezenove facas, duzentos e quarenta e seis regadores, trezentos metros de fio elétrico.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": "contador · \"4000 TÁBUAS\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "E três mil quatrocentas e vinte e quatro toalhas.",
+  "say": "E três mil quatrocentas e vinte e quatro toalhas.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "A partir dali, cada cama passou a ter só nove tábuas, contadas regularmente pelos guardas.",
+  "say": "A partir dali, cada cama passou a ter só nove tábuas, contadas regularmente pelos guardas.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "E houve vítimas alemãs também: trabalhadores que deixaram um cabo elétrico sem vigilância e não relataram o furto foram executados pela Gestapo.",
+  "say": "E houve vítimas alemãs também: trabalhadores que deixaram um cabo elétrico sem vigilância e não relataram o furto foram executados pela Gestapo.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "O comandante do campo, que tinha seguido as Convenções de Genebra e conquistado o respeito dos prisioneiros, foi afastado e ameaçado de corte marcial.",
+  "say": "O comandante do campo, que tinha seguido as Convenções de Genebra e conquistado o respeito dos prisioneiros, foi afastado e ameaçado de corte marcial.",
+  "scene": 42,
+  "scene_desc": "uma lista longa sendo desenrolada com números",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Depois da guerra, a polícia da Força Aérea Real iniciou uma caçada aos responsáveis pelas execuções.",
+  "say": "Depois da guerra, a polícia da Força Aérea Real iniciou uma caçada aos responsáveis pelas execuções.",
+  "scene": 43,
+  "scene_desc": "um tribunal em Hamburgo, 1947",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Em julho de 1947, começou em Hamburgo o primeiro julgamento sobre os assassinatos do Stalag Luft III.",
+  "say": "Em julho de 1947, começou em Hamburgo o primeiro julgamento sobre os assassinatos do Stalag Luft III.",
+  "scene": 43,
+  "scene_desc": "um tribunal em Hamburgo, 1947",
+  "hl": "data/local · \"1947 · HAMBURGO\"",
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Vários ex-agentes da Gestapo e militares foram condenados por crimes de guerra. Vinte e um acabaram executados, alguns também por outros crimes.",
+  "say": "Vários ex-agentes da Gestapo e militares foram condenados por crimes de guerra. Vinte e um acabaram executados, alguns também por outros crimes.",
+  "scene": 43,
+  "scene_desc": "um tribunal em Hamburgo, 1947",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Nos julgamentos de Nuremberg, o promotor britânico provou que Göring e Keitel estavam presentes na reunião, dois dias depois da fuga, em que se decidiu pelas execuções.",
+  "say": "Nos julgamentos de Nuremberg, o promotor britânico provou que Göring e Keitel estavam presentes na reunião, dois dias depois da fuga, em que se decidiu pelas execuções.",
+  "scene": 43,
+  "scene_desc": "um tribunal em Hamburgo, 1947",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "E o general da SS Arthur Nebe, que teria escolhido quais prisioneiros seriam mortos, já tinha sido executado pelos próprios nazistas em 1945, por participar do plano de 20 de julho para matar Hitler.",
+  "say": "E o general da SS Arthur Nebe, que teria escolhido quais prisioneiros seriam mortos, já tinha sido executado pelos próprios nazistas em 1945, por participar do plano de 20 de julho para matar Hitler.",
+  "scene": 43,
+  "scene_desc": "um tribunal em Hamburgo, 1947",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 12 · O INVENTÁRIO E A JUSTIÇA (22:00 – 23:30)"
+ },
+ {
+  "text": "Então, a Grande Fuga deu certo?",
+  "say": "Então, a Grande Fuga deu certo?",
+  "scene": 44,
+  "scene_desc": "a planta do túnel Harry sobre a floresta, ao amanhecer",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CONCLUSÃO (23:30 – 24:15)"
+ },
+ {
+  "text": "Do ponto de vista dos números, ela foi uma tragédia: setenta e seis saíram, três chegaram em casa e cinquenta foram mortos.",
+  "say": "Do ponto de vista dos números, ela foi uma tragédia: setenta e seis saíram, três chegaram em casa e cinquenta foram mortos.",
+  "scene": 44,
+  "scene_desc": "a planta do túnel Harry sobre a floresta, ao amanhecer",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CONCLUSÃO (23:30 – 24:15)"
+ },
+ {
+  "text": "Mas ela mostrou do que seiscentos homens eram capazes com tábuas de cama, latas de leite e toalhas.",
+  "say": "Mas ela mostrou do que seiscentos homens eram capazes com tábuas de cama, latas de leite e toalhas.",
+  "scene": 44,
+  "scene_desc": "a planta do túnel Harry sobre a floresta, ao amanhecer",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CONCLUSÃO (23:30 – 24:15)"
+ },
+ {
+  "text": "Roger Bushell sabia do risco. E decidiu cavar mesmo assim.",
+  "say": "Roger Bushell sabia do risco. E decidiu cavar mesmo assim.",
+  "scene": 44,
+  "scene_desc": "a planta do túnel Harry sobre a floresta, ao amanhecer",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CONCLUSÃO (23:30 – 24:15)"
+ },
+ {
+  "text": "Se essa história te impressionou, deixa o seu like e se inscreve no canal.",
+  "say": "Se essa história te impressionou, deixa o seu like e se inscreve no canal.",
+  "scene": 45,
+  "scene_desc": "o memorial de pedra na floresta; botão de inscrição",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA FINAL (24:15 – 24:45)"
+ },
+ {
+  "text": "E me conta nos comentários: você teria entrado no túnel naquela noite?",
+  "say": "E me conta nos comentários: você teria entrado no túnel naquela noite?",
+  "scene": 45,
+  "scene_desc": "o memorial de pedra na floresta; botão de inscrição",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA FINAL (24:15 – 24:45)"
+ },
+ {
+  "text": "Obrigado por assistir até aqui.",
+  "say": "Obrigado por assistir até aqui.",
+  "scene": 45,
+  "scene_desc": "o memorial de pedra na floresta; botão de inscrição",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CTA FINAL (24:15 – 24:45)"
+ }
+]

@@ -232,6 +232,8 @@ const THEMES = {
   dossie:    { bg: '#e9dcc0', fg: '#2a1c14', acc: '#9e1b1b', enter: 'stamp',   font: '900' }, // carimbo batendo
   blueprint: { bg: '#1f4f86', fg: '#eaf4ff', acc: '#ffd34d', enter: 'draw',    font: '800' }, // linhas se desenhando
   pergaminho:{ bg: '#efd9a7', fg: '#4a2e14', acc: '#b8860b', enter: 'unroll',  font: '800' }, // pergaminho desenrolando
+  gelo:      { bg: '#e8f4fb', fg: '#1d3f5e', acc: '#6fb7e0', enter: 'freeze',  font: '900' }, // cristaliza: surge borrado e "congela" com rachaduras
+  tesouro:   { bg: '#f2dfae', fg: '#3a2210', acc: '#9e1b1b', enter: 'seal',    font: '900' }, // selo de cera carimbando + cartão de mapa antigo
 };
 let THEME = THEMES.maritimo, HLS = [], EV = { boom: 0 };
 const spring = x => 1 - Math.cos(x * Math.PI * 2.5) * Math.exp(-6 * x);
@@ -243,7 +245,9 @@ function hlEnter(age, dur, x, y, drawFn) {
   else if (th.enter === 'stamp') { const k = clamp(age / 0.18, 0, 1); s = lerp(2.4, 1, ease(k)); r = -0.07;
     if (k >= 1) { const q = clamp((age - 0.18) / 0.4, 0, 1); ctx.globalAlpha = (1 - q) * 0.6; ctx.strokeStyle = th.acc; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(0, 0, 260 + q * 120, 90 + q * 60, 0, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1; } }
   else if (th.enter === 'draw' || th.enter === 'unroll') clipW = ease(pin);
-  s *= lerp(0.85, 1, pout); ctx.globalAlpha = pout;
+  else if (th.enter === 'freeze') { s = lerp(1.15, 1, ease(pin)); ctx.globalAlpha = pin; if (pin < 1) ctx.filter = `blur(${(1 - pin) * 14}px)`; }
+  else if (th.enter === 'seal') { s = spring(pin); r = 0.04; }
+  s *= lerp(0.85, 1, pout); ctx.globalAlpha = Math.min(ctx.globalAlpha, pout);
   ctx.rotate(r); ctx.scale(s, s);
   if (clipW < 1) { ctx.beginPath(); ctx.rect(-700 * clipW, -400, 1400 * clipW, 800); ctx.clip(); }
   // flutuação sutil enquanto está na tela (sem tremor)
@@ -260,6 +264,8 @@ function card(w, h, title, sub) {
   ctx.font = `${th.font} ${sub ? 64 : 76}px "Inter Display", Inter, sans-serif`;
   ctx.fillText(title, 0, sub ? -18 : 4);
   if (sub) { ctx.font = `700 34px "Inter Display", Inter, sans-serif`; ctx.fillStyle = th.acc; ctx.fillText(sub, 0, 40); }
+  if (th.enter === 'freeze') { ctx.filter = 'none'; ctx.strokeStyle = 'rgba(111,183,224,.9)'; ctx.lineWidth = 3; for (const [x0, y0, d] of [[-w / 2, -h / 2, 1], [w / 2, h / 2, -1]]) { ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x0 + d * 40, y0 + d * 18); ctx.lineTo(x0 + d * 62, y0 + d * 10); ctx.moveTo(x0 + d * 40, y0 + d * 18); ctx.lineTo(x0 + d * 52, y0 + d * 40); ctx.stroke(); } }
+  if (th.enter === 'seal') { shape('#9e1b1b', () => { for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, rr2 = i % 2 ? 34 : 40; ctx.lineTo(w / 2 - 10 + Math.cos(a) * rr2, -h / 2 + 10 + Math.sin(a) * rr2); } ctx.closePath(); }, 4); shape('#b83030', () => circ(w / 2 - 10, -h / 2 + 10, 20), 3); }
 }
 const HL_TYPES = {
   // etiqueta simples (canto superior esquerdo)
