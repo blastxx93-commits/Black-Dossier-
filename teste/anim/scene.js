@@ -239,13 +239,12 @@ const SCENES = [
   (t, p) => {
     camera(p, [1.15, 960, 560], [1.05, 960, 540]);
     L(0.25); sky('#0d1630', '#33355a', 640); stars(t, 60);
-    const flash = clamp(1 - t * 2.2, 0, 1);
+    const tb = t - EV.boom, flash = tb < 0 ? 0 : clamp(1 - tb * 2.2, 0, 1);
     L(0.6); sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 12);
     L(1);
     smoke(t, 965, 450, 1.0);
     ship(t, 960, 700, 1.0, 0.02 + p * 0.03, true);
-    explosion(t, 1150, 690, clamp(t / 2.2, 0, 1));
-    smoke(t * 1.4, 1150, 620, 1.4, 1);
+    if (tb > 0) { explosion(t, 1150, 690, clamp(tb / 2.2, 0, 1)); ctx.globalAlpha = clamp(tb * 3, 0, 1); smoke(t * 1.4, 1150, 620, 1.4, 1); ctx.globalAlpha = 1; }
     sea(t, 770, ['#18254a'], 12);
     if (flash > 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,220,160,${flash * 0.6})`; ctx.fillRect(0, 0, W, H); }
   },
@@ -360,10 +359,10 @@ const THEMES = {
   blueprint: { bg: '#1f4f86', fg: '#eaf4ff', acc: '#ffd34d', enter: 'draw',    font: '800' }, // linhas se desenhando
   pergaminho:{ bg: '#efd9a7', fg: '#4a2e14', acc: '#b8860b', enter: 'unroll',  font: '800' }, // pergaminho desenrolando
 };
-let THEME = THEMES.maritimo, HLS = [];
+let THEME = THEMES.maritimo, HLS = [], EV = { boom: 0 };
 const spring = x => 1 - Math.cos(x * Math.PI * 2.5) * Math.exp(-6 * x);
 function hlEnter(age, dur, x, y, drawFn) {
-  const th = THEME, pin = clamp(age / 0.6, 0, 1), pout = clamp((dur - age) / 0.25, 0, 1);
+  const th = THEME, pin = clamp(age / 0.45, 0, 1), pout = clamp((dur - age) / 0.25, 0, 1);
   ctx.save(); ctx.translate(x, y);
   let s = 1, r = 0, clipW = 1;
   if (th.enter === 'spring') { s = spring(pin); r = (1 - spring(pin)) * -0.15; }
@@ -434,7 +433,7 @@ function caption(T) {
 }
 
 let TIMES = []; // [{start,dur}]
-window.setup = (times, caps, hls, theme) => { TIMES = times; CAPS = caps; HLS = hls || []; THEME = THEMES[theme] || THEMES.maritimo; };
+window.setup = (times, caps, hls, theme, ev) => { EV = ev || EV; TIMES = times; CAPS = caps; HLS = hls || []; THEME = THEMES[theme] || THEMES.maritimo; };
 window.render = (T) => {
   const cv = document.getElementById('c'); ctx = cv.getContext('2d');
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
