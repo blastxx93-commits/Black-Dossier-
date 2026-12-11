@@ -684,6 +684,15 @@
   "chap": "MITO 3 · \"OS DEJETOS SIMPLESMENTE SUMIAM\" (5:30 – 10:00)"
  },
  {
+  "text": "Esses depósitos de lixo e dejetos, normalmente na beira das cidades, tinham até nome próprio em inglês: \"laystalls\".",
+  "say": "Esses depósitos de lixo e dejetos, normalmente na beira das cidades, tinham até nome próprio em inglês: \"laystalls\".",
+  "scene": 19,
+  "scene_desc": "um monte enorme, com casinhas ao redor",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "MITO 3 · \"OS DEJETOS SIMPLESMENTE SUMIAM\" (5:30 – 10:00)"
+ },
+ {
   "text": "E quem desrespeitasse as regras pagava caro.",
   "say": "E quem desrespeitasse as regras pagava caro.",
   "scene": 20,
@@ -740,6 +749,15 @@
  {
   "text": "Normalmente, ele ficava guardado embaixo da cama.",
   "say": "Normalmente, ele ficava guardado embaixo da cama.",
+  "scene": 21,
+  "scene_desc": "um quarto à noite, um penico embaixo da cama",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "MITO 4 · \"NINGUÉM JOGAVA O PENICO PELA JANELA\" (10:00 – 12:00)"
+ },
+ {
+  "text": "Quem tinha mais dinheiro escondia o penico dentro de um pequeno armário com portas. Esse móvel era chamado de \"commode\". E por isso, em inglês, essa palavra acabou virando sinônimo de vaso sanitário.",
+  "say": "Quem tinha mais dinheiro escondia o penico dentro de um pequeno armário com portas. Esse móvel era chamado de \"commode\". E por isso, em inglês, essa palavra acabou virando sinônimo de vaso sanitário.",
   "scene": 21,
   "scene_desc": "um quarto à noite, um penico embaixo da cama",
   "hl": null,
@@ -851,7 +869,7 @@
   "scene": 26,
   "scene_desc": "uma mesa com vários materiais aparecendo um a um",
   "hl": "etiqueta · \"MITO 5 · NADA PARA SE LIMPAR\"",
-  "pause": 0.0,
+  "pause": 0.9,
   "chap": "MITO 5 · \"NÃO EXISTIA NADA PARA SE LIMPAR\" (12:00 – 15:00)"
  },
  {
@@ -1244,6 +1262,24 @@
  {
   "text": "E esses lugares acabaram virando pontos de encontro, onde as pessoas conversavam.",
   "say": "E esses lugares acabaram virando pontos de encontro, onde as pessoas conversavam.",
+  "scene": 34,
+  "scene_desc": "latrina romana com água correndo embaixo dos bancos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "MITO 7 · \"A DESCARGA É UMA INVENÇÃO MODERNA\" (17:30 – 20:30)"
+ },
+ {
+  "text": "As latrinas públicas romanas existiam pelo menos desde o século dois antes de Cristo. Algumas eram gratuitas. Em outras, se pagava uma pequena taxa.",
+  "say": "As latrinas públicas romanas existiam pelo menos desde o século dois antes de Cristo. Algumas eram gratuitas. Em outras, se pagava uma pequena taxa.",
+  "scene": 34,
+  "scene_desc": "latrina romana com água correndo embaixo dos bancos",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "MITO 7 · \"A DESCARGA É UMA INVENÇÃO MODERNA\" (17:30 – 20:30)"
+ },
+ {
+  "text": "E os mais pobres, que não tinham banheiro em casa, usavam potes que deveriam ser esvaziados no esgoto, ou iam às latrinas públicas.",
+  "say": "E os mais pobres, que não tinham banheiro em casa, usavam potes que deveriam ser esvaziados no esgoto, ou iam às latrinas públicas.",
   "scene": 34,
   "scene_desc": "latrina romana com água correndo embaixo dos bancos",
   "hl": null,

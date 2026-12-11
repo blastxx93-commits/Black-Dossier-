@@ -163,6 +163,7 @@ Durante a Idade Média, na Grã-Bretanha, não era incomum espalhar fezes humana
 Alguns desses depósitos ficaram gigantes.
 Um deles, em Londres, recebeu o nome de Mount Pleasant, ou "Monte Agradável".
 Em 1780, ele ocupava uma área de três hectares.
+Esses depósitos de lixo e dejetos, normalmente na beira das cidades, tinham até nome próprio em inglês: "laystalls".
 
 [CENA: um homem preso dentro de um barril até o pescoço, com uma placa]
 
@@ -179,6 +180,7 @@ E à noite? Ninguém queria descer escadas no escuro e no frio até a latrina.
 Para isso existia o penico.
 Ele é muito mais antigo que a Idade Média: os gregos já usavam penicos pelo menos desde o século seis antes de Cristo.
 Normalmente, ele ficava guardado embaixo da cama.
+Quem tinha mais dinheiro escondia o penico dentro de um pequeno armário com portas. Esse móvel era chamado de "commode". E por isso, em inglês, essa palavra acabou virando sinônimo de vaso sanitário.
 Em inglês, ele ganhou apelidos que vão de "Jordan" a "pote do trovão".
 
 [CENA: um mercador chinês subindo uma escada para usar um penico de ouro gigante]
@@ -205,6 +207,7 @@ Em 1615, a cidade de Manchester já empregava dezenove varredores, comandados po
 Até aqui, já derrubamos quatro mitos.
 Os castelos tinham banheiro, a garderobe. A garderobe também servia como guarda-roupa. Os dejetos não sumiam: eram retirados à noite pelos gong farmers. E os penicos, sim, às vezes eram esvaziados pela janela.
 Mas ainda faltam três. E o próximo responde à pergunta que todo mundo faz.
+(pausa)
 
 {DESTAQUE: etiqueta · "MITO 5 · NADA PARA SE LIMPAR"}
 [CENA: uma mesa com vários materiais aparecendo um a um]
@@ -290,6 +293,8 @@ Muito antes da Idade Média, os romanos já tinham latrinas públicas com água 
 A água usada nos banhos públicos era reaproveitada para lavar as latrinas.
 Os assentos eram bancos compridos com buracos, lado a lado, quase sem privacidade nenhuma.
 E esses lugares acabaram virando pontos de encontro, onde as pessoas conversavam.
+As latrinas públicas romanas existiam pelo menos desde o século dois antes de Cristo. Algumas eram gratuitas. Em outras, se pagava uma pequena taxa.
+E os mais pobres, que não tinham banheiro em casa, usavam potes que deveriam ser esvaziados no esgoto, ou iam às latrinas públicas.
 
 [CENA: soldados romanos sentados lado a lado numa latrina de um forte]
 

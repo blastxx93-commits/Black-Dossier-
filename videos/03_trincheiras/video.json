@@ -1,0 +1,12 @@
+{
+  "theme": "dossie",
+  "music": [
+    ["HOOK", "Lightless Dawn"], ["CAPÍTULO 1", "Dark Times"], ["CAPÍTULO 2", "Echoes of Time"], ["CTA 1", "Echoes of Time"],
+    ["CAPÍTULO 3", "Long Note Two"], ["CAPÍTULO 4", "Ossuary 6 - Air"], ["CAPÍTULO 5", "Long Note Four"], ["CAPÍTULO 6", "Dark Times"],
+    ["CAPÍTULO 7", "Long Note Two"], ["CAPÍTULO 8", "Heartbreaking"], ["CAPÍTULO 9", "Despair and Triumph"], ["CONCLUSÃO", "Sad Trio"], ["CTA FINAL", "Sad Trio"]
+  ],
+  "ambience": {"default": "land", "1": "none", "2": "none", "6": "none", "10": "none", "15": "none", "17": "none", "18": "none", "19": "none",
+               "20": "rain", "21": "rain", "22": "none", "24": "rain", "31": "under", "32": "none", "36": "none", "43": "none"},
+  "sfx": [{"scene": 5, "type": "boom", "at": 0.2}, {"scene": 5, "type": "boom", "at": 2.5}, {"scene": 8, "type": "boom", "at": 4},
+          {"scene": 24, "type": "thunder", "at": 1}, {"scene": 31, "type": "boom", "at": 8}]
+}
