@@ -115,3 +115,6 @@ window.SCENES = [
   // 44 bandeira pirata ao pôr do sol (CTA final)
   { shots: [[1, 960, 540], [1.3, 960, 460]], draw(t, s) { tropicSky(t, true); flagPirate(t, 860, 760, 2.4, 'skull'); frontSea(t, true); } },
 ];
+
+// cena acrescentada: fila para a muda de roupa no navio capturado (índice 32)
+(() => { window.SCENES.splice(32, 0, { shots: [[1, 960, 540], [1.4, 1250, 620]], draw(t, s) { deck(t); chest(1450, 920, 1.1, 1); for (let k = 0; k < 4; k++) shape(['#3f6f8f', '#c9a13b', '#e9e2cf', '#7a2e3a'][k], () => rr(1330 + k * 50, 760 - k * 10, 60, 90, 8), 3); for (let i = 0; i < 4; i++) pirate(t, 300 + i * 230 + (s.p * 40), 960, 0.85, i === 3 ? 'hands' : 'stand', i, { mood: 'happy' }); pirate(t, 1700, 960, 0.85, 'hands', 3, { mood: 'focus' }); shape('#f2dfae', () => rr(1640, 830, 80, 90, 6)); } }); })();

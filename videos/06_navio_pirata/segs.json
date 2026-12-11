@@ -153,6 +153,24 @@
   "chap": "CAPÍTULO 1 · A ERA DE OURO (0:55 – 3:00)"
  },
  {
+  "text": "Port Royal tinha sido tomada da Espanha pelos ingleses em 1655 e virou um refúgio de bucaneiros bem no meio do império espanhol.",
+  "say": "Port Royal tinha sido tomada da Espanha pelos ingleses em 1655 e virou um refúgio de bucaneiros bem no meio do império espanhol.",
+  "scene": 4,
+  "scene_desc": "portos piratas: Port Royal, Tortuga, Nassau",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · A ERA DE OURO (0:55 – 3:00)"
+ },
+ {
+  "text": "E muitos desses homens sabiam muito bem o que faziam no mar: tinham aprendido o ofício nas marinhas europeias, principalmente na Marinha Real britânica.",
+  "say": "E muitos desses homens sabiam muito bem o que faziam no mar: tinham aprendido o ofício nas marinhas europeias, principalmente na Marinha Real britânica.",
+  "scene": 4,
+  "scene_desc": "portos piratas: Port Royal, Tortuga, Nassau",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 1 · A ERA DE OURO (0:55 – 3:00)"
+ },
+ {
   "text": "Os historiadores costumam dividir essa era em três fases.",
   "say": "Os historiadores costumam dividir essa era em três fases.",
   "scene": 5,
@@ -954,9 +972,45 @@
   "chap": "CAPÍTULO 8 · ARTIGO VIII: BRIGAS SÓ EM TERRA (14:00 – 15:45)"
  },
  {
+  "text": "O artigo dois começava com um direito curioso.",
+  "say": "O artigo dois começava com um direito curioso.",
+  "scene": 32,
+  "scene_desc": "piratas fazendo fila diante de um baú de roupas num navio capturado",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · ARTIGOS II E VII: AS PUNIÇÕES (15:45 – 17:15)"
+ },
+ {
+  "text": "Quando o navio capturava outro, cada homem era chamado na sua vez, por uma lista, para subir a bordo do navio capturado.",
+  "say": "Quando o navio capturava outro, cada homem era chamado na sua vez, por uma lista, para subir a bordo do navio capturado.",
+  "scene": 32,
+  "scene_desc": "piratas fazendo fila diante de um baú de roupas num navio capturado",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · ARTIGOS II E VII: AS PUNIÇÕES (15:45 – 17:15)"
+ },
+ {
+  "text": "E, além da sua parte do saque, tinha direito a pegar uma muda de roupa.",
+  "say": "E, além da sua parte do saque, tinha direito a pegar uma muda de roupa.",
+  "scene": 32,
+  "scene_desc": "piratas fazendo fila diante de um baú de roupas num navio capturado",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · ARTIGOS II E VII: AS PUNIÇÕES (15:45 – 17:15)"
+ },
+ {
+  "text": "Mas o mesmo artigo trazia o outro lado da moeda.",
+  "say": "Mas o mesmo artigo trazia o outro lado da moeda.",
+  "scene": 32,
+  "scene_desc": "piratas fazendo fila diante de um baú de roupas num navio capturado",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 9 · ARTIGOS II E VII: AS PUNIÇÕES (15:45 – 17:15)"
+ },
+ {
   "text": "As regras eram duras.",
   "say": "As regras eram duras.",
-  "scene": 32,
+  "scene": 33,
   "scene_desc": "um pirata abandonado numa ilhota minúscula com uma garrafa e uma pistola",
   "hl": "etiqueta · \"ARTIGO VII · DESERÇÃO = MORTE\"",
   "pause": 0.0,
@@ -965,7 +1019,7 @@
  {
   "text": "Abandonar o navio ou o posto durante uma batalha era punido com a morte ou com o abandono numa ilha.",
   "say": "Abandonar o navio ou o posto durante uma batalha era punido com a morte ou com o abandono numa ilha.",
-  "scene": 32,
+  "scene": 33,
   "scene_desc": "um pirata abandonado numa ilhota minúscula com uma garrafa e uma pistola",
   "hl": null,
   "pause": 0.0,
@@ -974,7 +1028,7 @@
  {
   "text": "Esse abandono tinha até um nome: \"marooning\".",
   "say": "Esse abandono tinha até um nome: \"marooning\".",
-  "scene": 32,
+  "scene": 33,
   "scene_desc": "um pirata abandonado numa ilhota minúscula com uma garrafa e uma pistola",
   "hl": null,
   "pause": 0.0,
@@ -983,7 +1037,7 @@
  {
   "text": "O código de Phillips detalha como era: o homem era deixado com uma garrafa de pólvora, uma garrafa de água, uma arma pequena e munição.",
   "say": "O código de Phillips detalha como era: o homem era deixado com uma garrafa de pólvora, uma garrafa de água, uma arma pequena e munição.",
-  "scene": 32,
+  "scene": 33,
   "scene_desc": "um pirata abandonado numa ilhota minúscula com uma garrafa e uma pistola",
   "hl": null,
   "pause": 0.0,
@@ -992,7 +1046,7 @@
  {
   "text": "Roubar a tripulação também era punido com o abandono numa ilha.",
   "say": "Roubar a tripulação também era punido com o abandono numa ilha.",
-  "scene": 33,
+  "scene": 34,
   "scene_desc": "um pirata escondendo uma joia no bolso; os outros olhando",
   "hl": null,
   "pause": 0.0,
@@ -1001,7 +1055,7 @@
  {
   "text": "E quem roubasse de um companheiro sofria punições cruéis e era deixado em terra, num lugar onde certamente passaria dificuldades.",
   "say": "E quem roubasse de um companheiro sofria punições cruéis e era deixado em terra, num lugar onde certamente passaria dificuldades.",
-  "scene": 33,
+  "scene": 34,
   "scene_desc": "um pirata escondendo uma joia no bolso; os outros olhando",
   "hl": null,
   "pause": 0.0,
@@ -1010,7 +1064,7 @@
  {
   "text": "O artigo seis proibia levar mulheres ou meninos para o navio. Quem levasse uma mulher disfarçada a bordo seria punido com a morte.",
   "say": "O artigo seis proibia levar mulheres ou meninos para o navio. Quem levasse uma mulher disfarçada a bordo seria punido com a morte.",
-  "scene": 34,
+  "scene": 35,
   "scene_desc": "um navio com uma placa \"PROIBIDO\"; nenhuma mulher a bordo",
   "hl": null,
   "pause": 0.0,
@@ -1019,7 +1073,7 @@
  {
   "text": "Para os piratas, isso era visto como uma fonte de brigas e divisão na tripulação.",
   "say": "Para os piratas, isso era visto como uma fonte de brigas e divisão na tripulação.",
-  "scene": 34,
+  "scene": 35,
   "scene_desc": "um navio com uma placa \"PROIBIDO\"; nenhuma mulher a bordo",
   "hl": null,
   "pause": 0.0,
@@ -1028,7 +1082,7 @@
  {
   "text": "E o último artigo de Roberts é o mais inesperado de todos.",
   "say": "E o último artigo de Roberts é o mais inesperado de todos.",
-  "scene": 35,
+  "scene": 36,
   "scene_desc": "músicos piratas com violino e tambor, descansando no domingo",
   "hl": "etiqueta · \"ARTIGO XI · OS MÚSICOS\"",
   "pause": 0.0,
@@ -1037,7 +1091,7 @@
  {
   "text": "Os músicos do navio tinham direito a descanso no domingo.",
   "say": "Os músicos do navio tinham direito a descanso no domingo.",
-  "scene": 35,
+  "scene": 36,
   "scene_desc": "músicos piratas com violino e tambor, descansando no domingo",
   "hl": null,
   "pause": 0.0,
@@ -1046,7 +1100,7 @@
  {
   "text": "Nos outros seis dias e noites, só com permissão especial.",
   "say": "Nos outros seis dias e noites, só com permissão especial.",
-  "scene": 35,
+  "scene": 36,
   "scene_desc": "músicos piratas com violino e tambor, descansando no domingo",
   "hl": null,
   "pause": 0.0,
@@ -1055,7 +1109,7 @@
  {
   "text": "Ou seja: um navio pirata tinha músicos fixos. E eles tocavam quase o tempo todo.",
   "say": "Ou seja: um navio pirata tinha músicos fixos. E eles tocavam quase o tempo todo.",
-  "scene": 35,
+  "scene": 36,
   "scene_desc": "músicos piratas com violino e tambor, descansando no domingo",
   "hl": null,
   "pause": 0.0,
@@ -1064,7 +1118,7 @@
  {
   "text": "E as cenas clássicas dos filmes?",
   "say": "E as cenas clássicas dos filmes?",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": null,
   "pause": 0.0,
@@ -1073,7 +1127,7 @@
  {
   "text": "Andar na prancha, por exemplo.",
   "say": "Andar na prancha, por exemplo.",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": null,
   "pause": 0.0,
@@ -1082,7 +1136,7 @@
  {
   "text": "Embora seja um símbolo dos piratas desde o século dezenove, poucos casos foram documentados.",
   "say": "Embora seja um símbolo dos piratas desde o século dezenove, poucos casos foram documentados.",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": "etiqueta · \"MITO · ANDAR NA PRANCHA\"",
   "pause": 0.0,
@@ -1091,7 +1145,7 @@
  {
   "text": "E todos eles aconteceram bem depois da Era de Ouro, que terminou por volta de 1730.",
   "say": "E todos eles aconteceram bem depois da Era de Ouro, que terminou por volta de 1730.",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": null,
   "pause": 0.0,
@@ -1100,16 +1154,25 @@
  {
   "text": "Uma das descrições mais antigas aparece num jornal de 1763: tripulantes de um navio capturado no Caribe foram obrigados a andar sobre uma prancha até o mar. E um deles sobreviveu nadando até a costa.",
   "say": "Uma das descrições mais antigas aparece num jornal de 1763: tripulantes de um navio capturado no Caribe foram obrigados a andar sobre uma prancha até o mar. E um deles sobreviveu nadando até a costa.",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": "data/local · \"1763 · PRIMEIRO REGISTRO\"",
   "pause": 0.0,
   "chap": "CAPÍTULO 11 · OS MITOS (18:00 – 20:15)"
  },
  {
+  "text": "Em 1769, um amotinado chamado George Wood confessou, numa prisão de Londres, que ele e os companheiros tinham obrigado os oficiais a andar na prancha. Mas até historiadores tratam essa confissão como duvidosa.",
+  "say": "Em 1769, um amotinado chamado George Wood confessou, numa prisão de Londres, que ele e os companheiros tinham obrigado os oficiais a andar na prancha. Mas até historiadores tratam essa confissão como duvidosa.",
+  "scene": 37,
+  "scene_desc": "um pirata vendado andando sobre uma prancha",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS MITOS (18:00 – 20:15)"
+ },
+ {
   "text": "Em 1788, um dicionário inglês de gírias explicou o costume: era um jeito de amotinados se livrarem de oficiais acreditando que, assim, não seriam acusados de assassinato.",
   "say": "Em 1788, um dicionário inglês de gírias explicou o costume: era um jeito de amotinados se livrarem de oficiais acreditando que, assim, não seriam acusados de assassinato.",
-  "scene": 36,
+  "scene": 37,
   "scene_desc": "um pirata vendado andando sobre uma prancha",
   "hl": null,
   "pause": 0.0,
@@ -1118,7 +1181,7 @@
  {
   "text": "E o tesouro enterrado?",
   "say": "E o tesouro enterrado?",
-  "scene": 37,
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": null,
   "pause": 0.0,
@@ -1127,16 +1190,25 @@
  {
   "text": "Piratas enterrando tesouros eram uma raridade.",
   "say": "Piratas enterrando tesouros eram uma raridade.",
-  "scene": 37,
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": "etiqueta · \"MITO · O TESOURO ENTERRADO\"",
   "pause": 0.0,
   "chap": "CAPÍTULO 11 · OS MITOS (18:00 – 20:15)"
  },
  {
-  "text": "O caso mais famoso é o do capitão William Kidd, que teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.",
-  "say": "O caso mais famoso é o do capitão William Kidd, que teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.",
-  "scene": 37,
+  "text": "O caso mais famoso é o do capitão William Kidd. Ele tinha começado como corsário a serviço da Inglaterra, com autorização do governo, mas acabou agindo como pirata.",
+  "say": "O caso mais famoso é o do capitão William Kidd. Ele tinha começado como corsário a serviço da Inglaterra, com autorização do governo, mas acabou agindo como pirata.",
+  "scene": 38,
+  "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
+  "hl": null,
+  "pause": 0.0,
+  "chap": "CAPÍTULO 11 · OS MITOS (18:00 – 20:15)"
+ },
+ {
+  "text": "Kidd teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.",
+  "say": "Kidd teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.",
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": null,
   "pause": 0.0,
@@ -1145,7 +1217,7 @@
  {
   "text": "A ideia de mapas do tesouro levando até um X é considerada uma invenção da ficção.",
   "say": "A ideia de mapas do tesouro levando até um X é considerada uma invenção da ficção.",
-  "scene": 37,
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": null,
   "pause": 0.0,
@@ -1154,7 +1226,7 @@
  {
   "text": "Ela foi popularizada no século dezenove por histórias de Washington Irving e Edgar Allan Poe, e principalmente pelo livro \"A Ilha do Tesouro\", de Robert Louis Stevenson.",
   "say": "Ela foi popularizada no século dezenove por histórias de Washington Irving e Edgar Allan Poe, e principalmente pelo livro \"A Ilha do Tesouro\", de Robert Louis Stevenson.",
-  "scene": 37,
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": null,
   "pause": 0.0,
@@ -1163,7 +1235,7 @@
  {
   "text": "E até hoje, as escavações gigantescas na Ilha Oak, no Canadá, famosa por lendas de tesouro pirata, não encontraram nenhum tesouro.",
   "say": "E até hoje, as escavações gigantescas na Ilha Oak, no Canadá, famosa por lendas de tesouro pirata, não encontraram nenhum tesouro.",
-  "scene": 37,
+  "scene": 38,
   "scene_desc": "um mapa do tesouro com um X; uma pá; uma ilha",
   "hl": null,
   "pause": 0.0,
@@ -1172,7 +1244,7 @@
  {
   "text": "E a famosa bandeira de caveira e ossos cruzados?",
   "say": "E a famosa bandeira de caveira e ossos cruzados?",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1181,7 +1253,7 @@
  {
   "text": "Essa é real.",
   "say": "Essa é real.",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1190,7 +1262,7 @@
  {
   "text": "Bandeiras pretas lisas já eram usadas por piratas pelo menos desde 1612.",
   "say": "Bandeiras pretas lisas já eram usadas por piratas pelo menos desde 1612.",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": "etiqueta · \"JOLLY ROGER\"",
   "pause": 0.0,
@@ -1199,7 +1271,7 @@
  {
   "text": "Um dos primeiros usos de uma bandeira preta com caveira, ossos cruzados e uma ampulheta é atribuído ao pirata Emanuel Wynn, em 1700.",
   "say": "Um dos primeiros usos de uma bandeira preta com caveira, ossos cruzados e uma ampulheta é atribuído ao pirata Emanuel Wynn, em 1700.",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1208,7 +1280,7 @@
  {
   "text": "E a bandeira preta com caveira e ossos cruzados foi usada por vários capitães piratas nos anos 1710.",
   "say": "E a bandeira preta com caveira e ossos cruzados foi usada por vários capitães piratas nos anos 1710.",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1217,7 +1289,7 @@
  {
   "text": "Em 1724, um homem capturado por piratas, Richard Hawkins, contou que eles tinham uma bandeira preta com um esqueleto atravessando um coração com uma lança. E que a chamavam de \"Jolly Roger\".",
   "say": "Em 1724, um homem capturado por piratas, Richard Hawkins, contou que eles tinham uma bandeira preta com um esqueleto atravessando um coração com uma lança. E que a chamavam de \"Jolly Roger\".",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": "data/local · \"1724 · JOLLY ROGER\"",
   "pause": 0.0,
@@ -1226,7 +1298,7 @@
  {
   "text": "Bartholomew Roberts adotou uma versão própria. E o oficial britânico que o derrotou descreveu a bandeira de um dos navios dele como \"uma bandeira preta, com um esqueleto branco\".",
   "say": "Bartholomew Roberts adotou uma versão própria. E o oficial britânico que o derrotou descreveu a bandeira de um dos navios dele como \"uma bandeira preta, com um esqueleto branco\".",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1235,7 +1307,7 @@
  {
   "text": "E o nome \"Jolly Roger\"? Uma explicação que aparece às vezes é que vem do francês \"Joli Rouge\", \"vermelho bonito\", por causa de uma bandeira vermelha. Mas essa é só uma das hipóteses.",
   "say": "E o nome \"Jolly Roger\"? Uma explicação que aparece às vezes é que vem do francês \"Joli Rouge\", \"vermelho bonito\", por causa de uma bandeira vermelha. Mas essa é só uma das hipóteses.",
-  "scene": 38,
+  "scene": 39,
   "scene_desc": "a bandeira preta com caveira e ossos cruzados tremulando",
   "hl": null,
   "pause": 0.0,
@@ -1244,7 +1316,7 @@
  {
   "text": "E como Roberts chegou até aquela batalha do começo do vídeo?",
   "say": "E como Roberts chegou até aquela batalha do começo do vídeo?",
-  "scene": 39,
+  "scene": 40,
   "scene_desc": "um marinheiro galês sendo capturado por piratas e obrigado a se juntar a eles",
   "hl": "etiqueta de nome · \"BARTHOLOMEW ROBERTS · 1682–1722\"",
   "pause": 0.0,
@@ -1253,7 +1325,7 @@
  {
   "text": "Ele nasceu no País de Gales, em 1682. Ele próprio foi forçado a se juntar aos piratas, quando o navio onde trabalhava foi capturado.",
   "say": "Ele nasceu no País de Gales, em 1682. Ele próprio foi forçado a se juntar aos piratas, quando o navio onde trabalhava foi capturado.",
-  "scene": 39,
+  "scene": 40,
   "scene_desc": "um marinheiro galês sendo capturado por piratas e obrigado a se juntar a eles",
   "hl": null,
   "pause": 0.0,
@@ -1262,7 +1334,7 @@
  {
   "text": "Entre 1719 e 1722, atacou navios nas Américas e na costa oeste da África.",
   "say": "Entre 1719 e 1722, atacou navios nas Américas e na costa oeste da África.",
-  "scene": 39,
+  "scene": 40,
   "scene_desc": "um marinheiro galês sendo capturado por piratas e obrigado a se juntar a eles",
   "hl": null,
   "pause": 0.0,
@@ -1271,7 +1343,7 @@
  {
   "text": "E se tornou, pelo número de navios capturados, o pirata mais bem-sucedido da Era de Ouro.",
   "say": "E se tornou, pelo número de navios capturados, o pirata mais bem-sucedido da Era de Ouro.",
-  "scene": 39,
+  "scene": 40,
   "scene_desc": "um marinheiro galês sendo capturado por piratas e obrigado a se juntar a eles",
   "hl": null,
   "pause": 0.0,
@@ -1280,7 +1352,7 @@
  {
   "text": "Roberts tinha um costume: quase todo navio principal que ele capturava e adotava ganhava o mesmo nome, \"Royal Fortune\", a \"Fortuna Real\". Houve pelo menos quatro.",
   "say": "Roberts tinha um costume: quase todo navio principal que ele capturava e adotava ganhava o mesmo nome, \"Royal Fortune\", a \"Fortuna Real\". Houve pelo menos quatro.",
-  "scene": 40,
+  "scene": 41,
   "scene_desc": "vários navios com o nome \"Royal Fortune\" pintado no casco",
   "hl": null,
   "pause": 0.0,
@@ -1289,7 +1361,7 @@
  {
   "text": "E ele impunha respeito.",
   "say": "E ele impunha respeito.",
-  "scene": 40,
+  "scene": 41,
   "scene_desc": "vários navios com o nome \"Royal Fortune\" pintado no casco",
   "hl": null,
   "pause": 0.0,
@@ -1298,7 +1370,7 @@
  {
   "text": "Num porto onde manteve vários navios capturados, mandava disparar um canhão toda manhã. Os capitães desses navios eram obrigados a se apresentar a bordo do navio dele. E quem faltasse teria o navio queimado.",
   "say": "Num porto onde manteve vários navios capturados, mandava disparar um canhão toda manhã. Os capitães desses navios eram obrigados a se apresentar a bordo do navio dele. E quem faltasse teria o navio queimado.",
-  "scene": 40,
+  "scene": 41,
   "scene_desc": "vários navios com o nome \"Royal Fortune\" pintado no casco",
   "hl": null,
   "pause": 0.0,
@@ -1307,7 +1379,7 @@
  {
   "text": "Os artigos de Roberts eram parecidos com os do seu antigo capitão, Howell Davis. E depois influenciaram os de piratas que tinham servido com ele, como Thomas Anstis.",
   "say": "Os artigos de Roberts eram parecidos com os do seu antigo capitão, Howell Davis. E depois influenciaram os de piratas que tinham servido com ele, como Thomas Anstis.",
-  "scene": 40,
+  "scene": 41,
   "scene_desc": "vários navios com o nome \"Royal Fortune\" pintado no casco",
   "hl": null,
   "pause": 0.0,
@@ -1316,7 +1388,7 @@
  {
   "text": "Ficou conhecido como \"O Grande Pirata\". O apelido \"Black Bart\" só apareceu depois da morte dele.",
   "say": "Ficou conhecido como \"O Grande Pirata\". O apelido \"Black Bart\" só apareceu depois da morte dele.",
-  "scene": 40,
+  "scene": 41,
   "scene_desc": "vários navios com o nome \"Royal Fortune\" pintado no casco",
   "hl": null,
   "pause": 0.0,
@@ -1325,7 +1397,7 @@
  {
   "text": "Em fevereiro de 1722, o navio de guerra britânico HMS Swallow, do capitão Chaloner Ogle, encontrou os navios de Roberts no Cabo Lopez, na costa da África.",
   "say": "Em fevereiro de 1722, o navio de guerra britânico HMS Swallow, do capitão Chaloner Ogle, encontrou os navios de Roberts no Cabo Lopez, na costa da África.",
-  "scene": 41,
+  "scene": 42,
   "scene_desc": "o navio de guerra HMS Swallow desviando de um banco de areia; os piratas pensando que ele foge",
   "hl": "data/local · \"5 DE FEVEREIRO DE 1722\"",
   "pause": 0.0,
@@ -1334,7 +1406,7 @@
  {
   "text": "O Swallow desviou para não encalhar num banco de areia. Os piratas acharam que era um navio mercante fugindo.",
   "say": "O Swallow desviou para não encalhar num banco de areia. Os piratas acharam que era um navio mercante fugindo.",
-  "scene": 41,
+  "scene": 42,
   "scene_desc": "o navio de guerra HMS Swallow desviando de um banco de areia; os piratas pensando que ele foge",
   "hl": null,
   "pause": 0.0,
@@ -1343,7 +1415,7 @@
  {
   "text": "Algumas fontes dizem que foi uma manobra de propósito para enganá-los.",
   "say": "Algumas fontes dizem que foi uma manobra de propósito para enganá-los.",
-  "scene": 41,
+  "scene": 42,
   "scene_desc": "o navio de guerra HMS Swallow desviando de um banco de areia; os piratas pensando que ele foge",
   "hl": null,
   "pause": 0.0,
@@ -1352,7 +1424,7 @@
  {
   "text": "Dias depois, veio a batalha final. Roberts foi atingido na garganta. E a tripulação cumpriu o último pedido dele.",
   "say": "Dias depois, veio a batalha final. Roberts foi atingido na garganta. E a tripulação cumpriu o último pedido dele.",
-  "scene": 41,
+  "scene": 42,
   "scene_desc": "o navio de guerra HMS Swallow desviando de um banco de areia; os piratas pensando que ele foge",
   "hl": null,
   "pause": 0.0,
@@ -1361,7 +1433,7 @@
  {
   "text": "Chaloner Ogle foi recompensado com o título de cavaleiro.",
   "say": "Chaloner Ogle foi recompensado com o título de cavaleiro.",
-  "scene": 42,
+  "scene": 43,
   "scene_desc": "o capitão Ogle sendo condecorado",
   "hl": null,
   "pause": 0.0,
@@ -1370,7 +1442,7 @@
  {
   "text": "Ele foi o único oficial da marinha britânica condecorado especificamente por combater piratas.",
   "say": "Ele foi o único oficial da marinha britânica condecorado especificamente por combater piratas.",
-  "scene": 42,
+  "scene": 43,
   "scene_desc": "o capitão Ogle sendo condecorado",
   "hl": null,
   "pause": 0.0,
@@ -1379,7 +1451,7 @@
  {
   "text": "Depois de 1730, os piratas desapareceram em grande número, perseguidos por um novo esquadrão da marinha britânica baseado em Port Royal e por corsários espanhóis.",
   "say": "Depois de 1730, os piratas desapareceram em grande número, perseguidos por um novo esquadrão da marinha britânica baseado em Port Royal e por corsários espanhóis.",
-  "scene": 43,
+  "scene": 44,
   "scene_desc": "o Caribe ao amanhecer, navios de guerra patrulhando",
   "hl": null,
   "pause": 0.0,
@@ -1388,7 +1460,7 @@
  {
   "text": "A Era de Ouro tinha acabado.",
   "say": "A Era de Ouro tinha acabado.",
-  "scene": 43,
+  "scene": 44,
   "scene_desc": "o Caribe ao amanhecer, navios de guerra patrulhando",
   "hl": null,
   "pause": 0.0,
@@ -1397,7 +1469,7 @@
  {
   "text": "Mas os artigos ficaram.",
   "say": "Mas os artigos ficaram.",
-  "scene": 43,
+  "scene": 44,
   "scene_desc": "o Caribe ao amanhecer, navios de guerra patrulhando",
   "hl": null,
   "pause": 0.0,
@@ -1406,7 +1478,7 @@
  {
   "text": "Eles mostram que, por trás das caveiras e das espadas, um navio pirata funcionava com votos, contratos, divisão de lucros e seguro contra acidentes.",
   "say": "Eles mostram que, por trás das caveiras e das espadas, um navio pirata funcionava com votos, contratos, divisão de lucros e seguro contra acidentes.",
-  "scene": 43,
+  "scene": 44,
   "scene_desc": "o Caribe ao amanhecer, navios de guerra patrulhando",
   "hl": null,
   "pause": 0.0,
@@ -1415,7 +1487,7 @@
  {
   "text": "Os piratas eram criminosos. Mas eram criminosos com regras. Muitas vezes mais justas do que as dos navios de onde eles tinham fugido.",
   "say": "Os piratas eram criminosos. Mas eram criminosos com regras. Muitas vezes mais justas do que as dos navios de onde eles tinham fugido.",
-  "scene": 43,
+  "scene": 44,
   "scene_desc": "o Caribe ao amanhecer, navios de guerra patrulhando",
   "hl": null,
   "pause": 0.0,
@@ -1424,7 +1496,7 @@
  {
   "text": "Se você gostou de conhecer o lado real dos piratas, deixa o seu like e se inscreve no canal.",
   "say": "Se você gostou de conhecer o lado real dos piratas, deixa o seu like e se inscreve no canal.",
-  "scene": 44,
+  "scene": 45,
   "scene_desc": "a bandeira pirata ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,
@@ -1433,7 +1505,7 @@
  {
   "text": "E me conta nos comentários: qual desses artigos você achou mais surpreendente?",
   "say": "E me conta nos comentários: qual desses artigos você achou mais surpreendente?",
-  "scene": 44,
+  "scene": 45,
   "scene_desc": "a bandeira pirata ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,
@@ -1442,7 +1514,7 @@
  {
   "text": "Obrigado por assistir até aqui.",
   "say": "Obrigado por assistir até aqui.",
-  "scene": 44,
+  "scene": 45,
   "scene_desc": "a bandeira pirata ao pôr do sol; botão de inscrição",
   "hl": null,
   "pause": 0.0,

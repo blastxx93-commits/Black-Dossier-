@@ -43,6 +43,8 @@ Em várias regiões, as marinhas europeias eram pequenas. E os governos das col�
 [CENA: portos piratas: Port Royal, Tortuga, Nassau]
 
 E havia portos onde os piratas eram bem-vindos: Port Royal, na Jamaica. Tortuga, no Haiti. Nassau, nas Bahamas.
+Port Royal tinha sido tomada da Espanha pelos ingleses em 1655 e virou um refúgio de bucaneiros bem no meio do império espanhol.
+E muitos desses homens sabiam muito bem o que faziam no mar: tinham aprendido o ofício nas marinhas europeias, principalmente na Marinha Real britânica.
 
 [CENA: uma linha do tempo com três fases]
 
@@ -249,6 +251,13 @@ No navio de John Phillips, quem batesse em outro tripulante recebia a "Lei de Mo
 
 ## CAPÍTULO 9 · ARTIGOS II E VII: AS PUNIÇÕES (15:45 – 17:15)
 
+[CENA: piratas fazendo fila diante de um baú de roupas num navio capturado]
+
+O artigo dois começava com um direito curioso.
+Quando o navio capturava outro, cada homem era chamado na sua vez, por uma lista, para subir a bordo do navio capturado.
+E, além da sua parte do saque, tinha direito a pegar uma muda de roupa.
+Mas o mesmo artigo trazia o outro lado da moeda.
+
 {DESTAQUE: etiqueta · "ARTIGO VII · DESERÇÃO = MORTE"}
 [CENA: um pirata abandonado numa ilhota minúscula com uma garrafa e uma pistola]
 
@@ -288,6 +297,7 @@ Embora seja um símbolo dos piratas desde o século dezenove, poucos casos foram
 E todos eles aconteceram bem depois da Era de Ouro, que terminou por volta de 1730.
 {DESTAQUE: data/local · "1763 · PRIMEIRO REGISTRO"}
 Uma das descrições mais antigas aparece num jornal de 1763: tripulantes de um navio capturado no Caribe foram obrigados a andar sobre uma prancha até o mar. E um deles sobreviveu nadando até a costa.
+Em 1769, um amotinado chamado George Wood confessou, numa prisão de Londres, que ele e os companheiros tinham obrigado os oficiais a andar na prancha. Mas até historiadores tratam essa confissão como duvidosa.
 Em 1788, um dicionário inglês de gírias explicou o costume: era um jeito de amotinados se livrarem de oficiais acreditando que, assim, não seriam acusados de assassinato.
 
 [CENA: um mapa do tesouro com um X; uma pá; uma ilha]
@@ -295,7 +305,8 @@ Em 1788, um dicionário inglês de gírias explicou o costume: era um jeito de a
 E o tesouro enterrado?
 {DESTAQUE: etiqueta · "MITO · O TESOURO ENTERRADO"}
 Piratas enterrando tesouros eram uma raridade.
-O caso mais famoso é o do capitão William Kidd, que teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.
+O caso mais famoso é o do capitão William Kidd. Ele tinha começado como corsário a serviço da Inglaterra, com autorização do governo, mas acabou agindo como pirata.
+Kidd teria enterrado parte da sua riqueza numa ilha perto de Nova York, na esperança de usá-la para negociar a própria vida. Não funcionou: Kidd foi enforcado.
 A ideia de mapas do tesouro levando até um X é considerada uma invenção da ficção.
 Ela foi popularizada no século dezenove por histórias de Washington Irving e Edgar Allan Poe, e principalmente pelo livro "A Ilha do Tesouro", de Robert Louis Stevenson.
 E até hoje, as escavações gigantescas na Ilha Oak, no Canadá, famosa por lendas de tesouro pirata, não encontraram nenhum tesouro.
