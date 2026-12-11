@@ -269,7 +269,7 @@ function card(w, h, title, sub) {
 }
 const HL_TYPES = {
   // etiqueta simples (canto superior esquerdo)
-  label: (h, age) => hlEnter(age, h.dur, 520, 170, () => card(560, h.sub ? 150 : 120, h.text, h.sub)),
+  label: (h, age) => { ctx.font = `${THEME.font} ${h.sub ? 64 : 76}px "Inter Display", Inter, sans-serif`; const w = Math.max(560, ctx.measureText(h.text).width + 90); const x = Math.max(520, w / 2 + 70); hlEnter(age, h.dur, Math.min(x, 960), 170, () => card(560, h.sub ? 150 : 120, h.text, h.sub)); },
   // botão de inscrição: entra, cursor clica, vira "INSCRITO"
   subscribe: (h, age) => hlEnter(age, h.dur, 960, 690, (a) => {
     const done = a > 1.3, w = 560;
