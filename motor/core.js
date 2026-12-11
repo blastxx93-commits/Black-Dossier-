@@ -135,7 +135,7 @@ function bob(t, f = 1.4, a = 8) { return Math.sin(t * f) * a; }
 // pose: 'stand' | 'sit' | 'wave' | 'climb' ; opts: arm angles etc.
 function person(t, x, y, s, pose, o = {}) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.flip ? -1 : 1), s);
-  const skin = '#f1c79b', shirt = '#f4f1ea', pants = '#3a4458', hair = '#1d1a1c';
+  const skin = o.skin || '#f1c79b', shirt = o.shirt || '#f4f1ea', pants = o.pants || '#3a4458', hair = o.hair || '#1d1a1c';
   const breathe = Math.sin(t * 2.2) * 3;
   const thin = o.thin || 0;
   // pernas
@@ -147,6 +147,7 @@ function person(t, x, y, s, pose, o = {}) {
   } else {
     limb([[-16, 0], [-20, 95]], pants, 26); limb([[16, 0], [20, 95]], pants, 26);
   }
+  if (o.skirt) shape('#b08a55', () => { ctx.moveTo(-46, -20); ctx.lineTo(46, -20); ctx.lineTo(58, 50); ctx.lineTo(-58, 50); ctx.closePath(); });
   // tronco
   shape(shirt, () => rr(-44 + thin, -120 + breathe, 88 - thin * 2, 128 - breathe, 26));
   ctx.strokeStyle = '#cfc8b8'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, -110 + breathe); ctx.lineTo(0, -10); ctx.stroke();
@@ -181,7 +182,9 @@ function person(t, x, y, s, pose, o = {}) {
   if (o.mood === 'scared') { ctx.moveTo(-30, hy - 22); ctx.lineTo(-10, hy - 28); ctx.moveTo(30, hy - 22); ctx.lineTo(10, hy - 28); ctx.stroke(); shape('#7a2e2a', () => ctx.ellipse(0, hy + 28, 10, 13, 0, 0, Math.PI * 2), 4); }
   else if (o.mood === 'sad') { ctx.moveTo(-30, hy - 20); ctx.lineTo(-12, hy - 25); ctx.moveTo(30, hy - 20); ctx.lineTo(12, hy - 25); ctx.stroke(); ctx.beginPath(); ctx.arc(0, hy + 36, 12, Math.PI * 1.15, Math.PI * 1.85); ctx.stroke(); }
   else if (o.mood === 'focus') { ctx.moveTo(-30, hy - 18); ctx.lineTo(-10, hy - 14); ctx.moveTo(30, hy - 18); ctx.lineTo(10, hy - 14); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-8, hy + 28); ctx.lineTo(8, hy + 28); ctx.stroke(); }
+  else if (o.mood === 'happy') { ctx.stroke(); shape('#7a2e2a', () => { ctx.arc(0, hy + 18, 18, 0, Math.PI); ctx.closePath(); }, 4); }
   else { ctx.stroke(); ctx.beginPath(); ctx.arc(0, hy + 18, 12, Math.PI * 0.2, Math.PI * 0.8); ctx.stroke(); }
+  if (o.hat) shape(o.hat === true ? '#e2c27a' : o.hat, () => { ctx.ellipse(0, hy - 40, 92, 18, 0, 0, Math.PI * 2); ctx.moveTo(-40, hy - 44); ctx.quadraticCurveTo(0, hy - 110, 40, hy - 44); });
   // bochechas
   ctx.fillStyle = 'rgba(230,120,110,.35)'; ctx.beginPath(); circ(-34, hy + 18, 9); circ(34, hy + 18, 9); ctx.fill();
   ctx.restore();
@@ -221,135 +224,6 @@ function L(d) {
   ctx.setTransform(z, 0, 0, z, W / 2 - cx * z, H / 2 - cy * z);
 }
 
-// ---------- cenas ----------
-const SCENES = [
-  // 0 navio à noite
-  (t, p) => {
-    camera(p, [1.0, 960, 540], [1.12, 1000, 520]);
-    L(0.25); sky('#0d1630', '#2a3a66', 640); stars(t); moon(1500, 200, 80);
-    cloud(300, 220, 1.2, 'rgba(70,85,130,.6)'); cloud(1100 - t * 8, 150, 0.9, 'rgba(70,85,130,.5)');
-    L(0.6); sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 10);
-    L(1);
-    const sx = 760 + t * 22;
-    smoke(t, sx + 5, 680 + bob(t, 1, 4) - 230 * 0.9, 0.9);
-    ship(t, sx, 690 + bob(t, 1, 4), 0.9, Math.sin(t * 1) * 0.012);
-    sea(t, 760, ['#18254a'], 10);
-  },
-  // 1 torpedo / explosão
-  (t, p) => {
-    camera(p, [1.15, 960, 560], [1.05, 960, 540]);
-    L(0.25); sky('#0d1630', '#33355a', 640); stars(t, 60);
-    const tb = t - EV.boom, flash = tb < 0 ? 0 : clamp(1 - tb * 2.2, 0, 1);
-    L(0.6); sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 12);
-    L(1);
-    smoke(t, 965, 450, 1.0);
-    ship(t, 960, 700, 1.0, 0.02 + p * 0.03, true);
-    if (tb > 0) { explosion(t, 1150, 690, clamp(tb / 2.2, 0, 1)); ctx.globalAlpha = clamp(tb * 3, 0, 1); smoke(t * 1.4, 1150, 620, 1.4, 1); ctx.globalAlpha = 1; }
-    sea(t, 770, ['#18254a'], 12);
-    if (flash > 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,220,160,${flash * 0.6})`; ctx.fillRect(0, 0, W, H); }
-  },
-  // 2 navio afundando
-  (t, p) => {
-    camera(p, [1.0, 960, 540], [1.1, 960, 600]);
-    L(0.25); sky('#0b1228', '#232d52', 640); stars(t, 50); moon(380, 180, 60);
-    L(0.6); sea(t, 640, ['#1d2c55', '#18254a'], 14);
-    L(1);
-    const k = ease(p);
-    ctx.save(); ctx.beginPath(); ctx.rect(-400, -400, W + 800, 1100 + 400 - 20); ctx.clip();
-    ship(t, 980, 700 + k * 420, 1.0, 0.25 + k * 0.35, false);
-    ctx.restore();
-    bubbles(t, 1000, 760);
-    sea(t, 720, ['#18254a', '#121c3a'], 14);
-    debris(t, 980, 760);
-  },
-  // 3 Poon Lim sobe na jangada (noite)
-  (t, p) => {
-    camera(p, [1.15, 900, 600], [1.3, 940, 560]);
-    L(0.25); sky('#0b1228', '#2b3966', 600); stars(t, 70); moon(1550, 170, 60);
-    L(0.6); sea(t, 600, ['#1d2c55', '#18254a'], 12);
-    L(1);
-    const b = bob(t), r = Math.sin(t * 1.4) * 0.03;
-    debris(t + 3, 900, 640, 4);
-    ctx.save(); ctx.translate(0, b);
-    raft(t, 960, 760, 1.1, r);
-    const climb = ease(clamp(p * 1.3, 0, 1));
-    person(t, lerp(860, 940, climb), lerp(800, 690, climb), 1.0, climb < 0.85 ? 'climb' : 'stand', { mood: 'scared' });
-    ctx.restore();
-    sea(t, 790, ['#18254a', '#121c3a'], 12);
-    particles(t, 'rgba(200,220,255,.35)', 40, 15);
-  },
-  // 4 amanhecer, água e biscoitos
-  (t, p) => {
-    camera(p, [1.2, 960, 560], [1.05, 960, 540]);
-    L(0.25); sky('#f2a65a', '#fbe0a6', 620); sun(1350, 610 - p * 60, 110, '#ffd66b');
-    cloud(200 + t * 10, 200, 1, 'rgba(255,236,200,.8)'); cloud(1500 - t * 6, 150, .8, 'rgba(255,236,200,.7)');
-    L(0.6); sea(t, 620, ['#3e6f96', '#2f5c82', '#244b6c'], 8, 0.7);
-    L(1);
-    const b = bob(t, 1.1, 6), r = Math.sin(t * 1.1) * 0.02;
-    ctx.save(); ctx.translate(0, b); ctx.translate(960, 790); ctx.rotate(r); ctx.translate(-960, -790);
-    raft(t, 960, 790, 1.2, 0);
-    tin(1080, 717); canister(1170, 698);
-    person(t, 860, 745, 0.95, 'sit', { mood: 'sad', seed: 1 });
-    ctx.restore();
-    sea(t, 830, ['#244b6c'], 8, 0.7);
-    particles(t, 'rgba(255,255,255,.35)', 30, 10);
-  },
-  // 5 close: prego vira anzol
-  (t, p) => {
-    camera(p, [1.0, 960, 540], [1.08, 960, 520]);
-    L(0.25); sky('#7ec3e6', '#d4eef7', 700);
-    cloud(200 + t * 12, 220, 1.2, '#ffffff'); cloud(1400 + t * 8, 160, 1, '#ffffff');
-    L(0.6); sea(t, 700, ['#3f8fbf', '#2f78a8'], 8, 0.6);
-    L(1);
-    ctx.save(); ctx.translate(0, bob(t, 1.2, 5));
-    raft(t, 960, 1060, 2.4, 0);
-    person(t, 960, 820, 2.3, 'stand', { mood: 'focus', hands: true, seed: 2 });
-    // prego dobrando
-    const k = ease(clamp((p - 0.15) / 0.6, 0, 1));
-    const hx = 960 + 30, hy = 820 + (-100 + 74) * 2.3 - 10;
-    ctx.lineCap = 'round';
-    for (const [c, w] of [[OL, 18], ['#c4ccd4', 9]]) {
-      ctx.strokeStyle = c; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(hx - 150, hy);
-      ctx.lineTo(hx + 20, hy);
-      ctx.quadraticCurveTo(hx + 20 + 90 * (1 - k) + 70 * k, hy - 0 - 60 * k, hx + 20 + 120 * (1 - k) + 10 * k, hy - 70 * k);
-      ctx.stroke();
-    }
-    shape('#9aa3ab', () => rr(hx - 166, hy - 14, 18, 28, 4), 5);
-    ctx.restore();
-    // brilho ao terminar
-    if (k > 0.98) { const g = clamp((p - 0.75) * 6, 0, 1); ctx.globalAlpha = g * (0.6 + 0.4 * Math.sin(t * 8)); ctx.fillStyle = '#fff'; ctx.beginPath(); circ(1060, 680, 16); ctx.fill(); ctx.globalAlpha = 1; }
-  },
-  // 6 navio passa e não para
-  (t, p) => {
-    camera(p, [1.05, 900, 540], [1.15, 1050, 520]);
-    L(0.25); sky('#7ec3e6', '#d4eef7', 600);
-    cloud(300, 200, 1, '#fff'); cloud(1300, 140, 1.1, '#fff');
-    L(0.6); sea(t, 600, ['#3f8fbf', '#2f78a8', '#256a98'], 8, 0.6);
-    L(1);
-    const sx = 1200 + p * 420;
-    smoke(t, sx + 2, 580 - 200 * 0.25, 0.25, 1); ship(t, sx, 590, 0.25, 0, false);
-    ctx.save(); ctx.translate(0, bob(t, 1.3, 6));
-    raft(t, 620, 830, 0.9, Math.sin(t * 1.3) * 0.03);
-    person(t, 620, 790, 0.85, 'wave', { mood: 'scared', thin: 6, seed: 3 });
-    ctx.restore();
-    sea(t, 860, ['#256a98'], 8, 0.6);
-  },
-  // 7 pôr do sol, 133 dias
-  (t, p) => {
-    camera(p, [1.25, 960, 640], [1.0, 960, 540]);
-    L(0.25); sky('#4a2f6b', '#f3955a', 640); sun(960, 600 + p * 40, 150, '#ffb25a');
-    cloud(250, 260, 1.3, 'rgba(255,170,140,.55)'); cloud(1450, 220, 1.1, 'rgba(255,170,140,.5)');
-    bird(t, 700 + t * 30, 330, 1); bird(t + 1, 760 + t * 30, 360, .8);
-    L(0.6); sea(t, 640, ['#7a4a78', '#5a3a68', '#3e2a55'], 6, 0.5);
-    L(1);
-    ctx.save(); ctx.translate(0, bob(t, 1, 4));
-    raft(t, 960, 700, 0.35, Math.sin(t) * 0.03);
-    person(t, 960, 688, 0.3, 'sit', { seed: 4 });
-    ctx.restore();
-    sea(t, 760, ['#3e2a55'], 6, 0.5);
-  },
-];
-
 
 // ---------- DESTAQUES (motion graphics para informações-chave) ----------
 // Cada vídeo usa UM pacote (THEME) diferente: muda cores, forma e animação de entrada.
@@ -388,6 +262,21 @@ function card(w, h, title, sub) {
   if (sub) { ctx.font = `700 34px "Inter Display", Inter, sans-serif`; ctx.fillStyle = th.acc; ctx.fillText(sub, 0, 40); }
 }
 const HL_TYPES = {
+  // etiqueta simples (canto superior esquerdo)
+  label: (h, age) => hlEnter(age, h.dur, 520, 170, () => card(560, h.sub ? 150 : 120, h.text, h.sub)),
+  // botão de inscrição: entra, cursor clica, vira "INSCRITO"
+  subscribe: (h, age) => hlEnter(age, h.dur, 960, 820, (a) => {
+    const done = a > 1.3, w = 560;
+    shape(done ? '#6b6b6b' : '#d62d20', () => rr(-w / 2, -60, w, 120, 60));
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '900 58px "Inter Display", Inter, sans-serif'; ctx.fillText(done ? 'INSCRITO ✓' : 'INSCREVA-SE', 20, 4);
+    // sino
+    shape('#ffd34d', () => { ctx.arc(w / 2 + 70, -6, 34, Math.PI, 0); ctx.lineTo(w / 2 + 112, 34); ctx.lineTo(w / 2 + 28, 34); ctx.closePath(); });
+    const k = clamp((a - 0.5) / 0.7, 0, 1), cx = lerp(420, 120, ease(k)), cy = lerp(200, 30, ease(k)), press = a > 1.2 && a < 1.4 ? 0.85 : 1;
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(press, press);
+    shape('#fff', () => { ctx.moveTo(0, 0); ctx.lineTo(0, 70); ctx.lineTo(18, 54); ctx.lineTo(32, 84); ctx.lineTo(44, 78); ctx.lineTo(30, 50); ctx.lineTo(54, 50); ctx.closePath(); }, 5);
+    ctx.restore();
+  }),
   // data/local: cartão no topo
   date: (h, age) => hlEnter(age, h.dur, 960, 150, () => card(760, 150, h.text, h.sub)),
   // cronômetro: relógio que se preenche + texto
@@ -432,19 +321,25 @@ function caption(T) {
   ctx.fillStyle = '#ffffff'; ctx.fillText(c.text, W / 2, H - 150);
 }
 
-let TIMES = []; // [{start,dur}]
-window.setup = (times, caps, hls, theme, ev) => { EV = ev || EV; TIMES = times; CAPS = caps; HLS = hls || []; THEME = THEMES[theme] || THEMES.maritimo; };
+// ---------- linha do tempo por PLANOS ----------
+// SHOTS: [{start, dur, scene, k (plano dentro da cena), sceneStart, sceneDur}]
+let SHOTS = [];
+window.setup = (shots, caps, hls, theme, ev) => { SHOTS = shots; CAPS = caps; HLS = hls || []; THEME = THEMES[theme] || THEMES.maritimo; EV = ev || EV; };
 window.render = (T) => {
   const cv = document.getElementById('c'); ctx = cv.getContext('2d');
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
-  let i = TIMES.findIndex(s => T >= s.start && T < s.start + s.dur); if (i < 0) i = TIMES.length - 1;
-  const lt = T - TIMES[i].start, p = clamp(lt / TIMES[i].dur, 0, 1);
-  ctx.save(); SCENES[i](lt, p); ctx.restore();
-  // vinheta leve
+  let i = SHOTS.findIndex(s => T >= s.start && T < s.start + s.dur); if (i < 0) i = SHOTS.length - 1;
+  const sh = SHOTS[i], sc = window.SCENES[sh.scene];
+  const st = { t: T - sh.sceneStart, p: clamp((T - sh.sceneStart) / sh.sceneDur, 0, 1),
+               lt: T - sh.start, lp: clamp((T - sh.start) / sh.dur, 0, 1), k: sh.k, n: sh.n, T };
+  // câmera: cada plano usa um enquadramento da cena e deriva suavemente (sem tremor)
+  const fr = sc.shots || [[1, 960, 540]], f = fr[sh.k % fr.length];
+  const dz = (sh.k % 2 ? -1 : 1) * 0.05, dx = ((sh.k * 37) % 3 - 1) * 40;
+  ctx.save(); camera(st.lp, [f[0], f[1], f[2]], [f[0] * (1 + dz), f[1] + dx, f[2]]);
+  sc.draw(st.t, st); ctx.restore();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05);
   g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.35)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-  highlights(T);
-  caption(T);
+  highlights(T); caption(T);
   ctx.setTransform(1, 0, 0, 1, 0, 0);
 };

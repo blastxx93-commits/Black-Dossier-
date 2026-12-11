@@ -1,12 +1,4 @@
-# media and renders stay out of git
-*.mp4
-*.mov
-*.wav
-*.mp3
-*.m4a
-*.jpg
-*.jpeg
-*.png
-*.webp
-__pycache__/
-*.pyc
+videos/*/*.mp4
+videos/*/parts/
+videos/*/music/
+videos/*/*.wav

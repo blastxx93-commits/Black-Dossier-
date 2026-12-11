@@ -1,0 +1,15 @@
+{
+  "theme": "maritimo",
+  "music": [
+    ["HOOK", "Lightless Dawn"], ["CAPÍTULO 1", "Echoes of Time"], ["CTA 1", "Echoes of Time"],
+    ["CAPÍTULO 2", "Dark Times"], ["CAPÍTULO 3", "Long Note Two"], ["CAPÍTULO 4", "Ossuary 6 - Air"],
+    ["CAPÍTULO 5", "Long Note Four"], ["CAPÍTULO 6", "Long Note Four"], ["CAPÍTULO 7", "Despair and Triumph"],
+    ["CAPÍTULO 8", "Sad Trio"], ["CAPÍTULO 9", "Heartbreaking"], ["CAPÍTULO 10", "Echoes of Time"],
+    ["EPÍLOGO", "Sad Trio"], ["CTA FINAL", "Sad Trio"]
+  ],
+  "ambience": {"default": "sea", "2": "land", "3": "city", "4": "none", "6": "none", "11": "under", "16": "sea",
+               "20": "none", "23": "none", "25": "storm", "28": "none", "29": "sea", "33": "rain", "41": "none",
+               "43": "none", "47": "land", "48": "city", "49": "none", "52": "city", "53": "none"},
+  "sfx": [{"scene": 9, "type": "boom"}, {"scene": 9, "type": "boom", "at": 0.6}, {"scene": 11, "type": "splash"},
+          {"scene": 37, "type": "splash", "at": 0.8}, {"scene": 25, "type": "thunder"}, {"scene": 51, "type": "boom", "at": 6}]
+}
