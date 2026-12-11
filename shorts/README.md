@@ -54,3 +54,9 @@ node <skill>/scripts/mix.mjs film-s01 --sfx-db -4                             # 
 - S10 (Krakatoa): gravuras vitorianas sépia, globo a tinta com onda de choque, medidor de decibéis, fita de telégrafo, transição de página queimando.
 - S11 (Luffy vs pulpo): recife submarino, marinheiro original inspirado (bandana, jaqueta verde), gráficos de borracha, Fredoka, legenda em bolha.
 - Regra para personagens de anime: NUNCA reproduzir o personagem original (o gerador tende a copiar); usar design original inspirado e citar o nome só no roteiro.
+
+## S12–S13 (ESTUDO, não publicar) — clipes animados por IA
+- Imagens: Nano Banana; animação: Replicate `bytedance/seedance-1-lite` (image-to-video, 5 s, 9:16, câmera fixa), ~US$0,18 por clipe.
+- Montagem nova em Python (`shorts/compose/engine.py` + `film-sXX/spec.py`), recorte do verde por dominância, áudio em `compose/audio.py`.
+- S12 Sukuna vs T-Rex: noite carmesim/selva cretácea, legenda uma palavra por vez em Permanent Marker vermelho, brasas, cortes diagonais vermelhos, taiko 88 BPM.
+- S13 Gojo vs Agujero Negro: espaço, legenda em linhas de 3 palavras Audiowide (palavra ativa violeta com brilho), campo de estrelas, anéis do Infinito, transição de anel gravitacional, pads ambientes.
