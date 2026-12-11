@@ -212,6 +212,12 @@ function bird(t, x, y, s) {
 function camera(p, from, to) { // from/to: [zoom, cx, cy]
   const e = ease(p);
   const z = lerp(from[0], to[0], e), cx = lerp(from[1], to[1], e), cy = lerp(from[2], to[2], e);
+  CAM = { z, cx, cy }; L(1);
+}
+let CAM = { z: 1, cx: 960, cy: 540 };
+// L(d): camada com profundidade d (0 = infinito/parado, 1 = primeiro plano)
+function L(d) {
+  const z = 1 + (CAM.z - 1) * d, cx = 960 + (CAM.cx - 960) * d, cy = 540 + (CAM.cy - 540) * d;
   ctx.setTransform(z, 0, 0, z, W / 2 - cx * z, H / 2 - cy * z);
 }
 
@@ -220,9 +226,10 @@ const SCENES = [
   // 0 navio à noite
   (t, p) => {
     camera(p, [1.0, 960, 540], [1.12, 1000, 520]);
-    sky('#0d1630', '#2a3a66', 640); stars(t); moon(1500, 200, 80);
+    L(0.25); sky('#0d1630', '#2a3a66', 640); stars(t); moon(1500, 200, 80);
     cloud(300, 220, 1.2, 'rgba(70,85,130,.6)'); cloud(1100 - t * 8, 150, 0.9, 'rgba(70,85,130,.5)');
-    sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 10);
+    L(0.6); sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 10);
+    L(1);
     const sx = 760 + t * 22;
     smoke(t, sx + 5, 680 + bob(t, 1, 4) - 230 * 0.9, 0.9);
     ship(t, sx, 690 + bob(t, 1, 4), 0.9, Math.sin(t * 1) * 0.012);
@@ -231,9 +238,10 @@ const SCENES = [
   // 1 torpedo / explosão
   (t, p) => {
     camera(p, [1.15, 960, 560], [1.05, 960, 540]);
-    sky('#0d1630', '#33355a', 640); stars(t, 60);
+    L(0.25); sky('#0d1630', '#33355a', 640); stars(t, 60);
     const flash = clamp(1 - t * 2.2, 0, 1);
-    sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 12);
+    L(0.6); sea(t, 640, ['#1d2c55', '#18254a', '#121c3a'], 12);
+    L(1);
     smoke(t, 965, 450, 1.0);
     ship(t, 960, 700, 1.0, 0.02 + p * 0.03, true);
     explosion(t, 1150, 690, clamp(t / 2.2, 0, 1));
@@ -244,8 +252,9 @@ const SCENES = [
   // 2 navio afundando
   (t, p) => {
     camera(p, [1.0, 960, 540], [1.1, 960, 600]);
-    sky('#0b1228', '#232d52', 640); stars(t, 50); moon(380, 180, 60);
-    sea(t, 640, ['#1d2c55', '#18254a'], 14);
+    L(0.25); sky('#0b1228', '#232d52', 640); stars(t, 50); moon(380, 180, 60);
+    L(0.6); sea(t, 640, ['#1d2c55', '#18254a'], 14);
+    L(1);
     const k = ease(p);
     ctx.save(); ctx.beginPath(); ctx.rect(-400, -400, W + 800, 1100 + 400 - 20); ctx.clip();
     ship(t, 980, 700 + k * 420, 1.0, 0.25 + k * 0.35, false);
@@ -257,8 +266,9 @@ const SCENES = [
   // 3 Poon Lim sobe na jangada (noite)
   (t, p) => {
     camera(p, [1.15, 900, 600], [1.3, 940, 560]);
-    sky('#0b1228', '#2b3966', 600); stars(t, 70); moon(1550, 170, 60);
-    sea(t, 600, ['#1d2c55', '#18254a'], 12);
+    L(0.25); sky('#0b1228', '#2b3966', 600); stars(t, 70); moon(1550, 170, 60);
+    L(0.6); sea(t, 600, ['#1d2c55', '#18254a'], 12);
+    L(1);
     const b = bob(t), r = Math.sin(t * 1.4) * 0.03;
     debris(t + 3, 900, 640, 4);
     ctx.save(); ctx.translate(0, b);
@@ -272,9 +282,10 @@ const SCENES = [
   // 4 amanhecer, água e biscoitos
   (t, p) => {
     camera(p, [1.2, 960, 560], [1.05, 960, 540]);
-    sky('#f2a65a', '#fbe0a6', 620); sun(1350, 610 - p * 60, 110, '#ffd66b');
+    L(0.25); sky('#f2a65a', '#fbe0a6', 620); sun(1350, 610 - p * 60, 110, '#ffd66b');
     cloud(200 + t * 10, 200, 1, 'rgba(255,236,200,.8)'); cloud(1500 - t * 6, 150, .8, 'rgba(255,236,200,.7)');
-    sea(t, 620, ['#3e6f96', '#2f5c82', '#244b6c'], 8, 0.7);
+    L(0.6); sea(t, 620, ['#3e6f96', '#2f5c82', '#244b6c'], 8, 0.7);
+    L(1);
     const b = bob(t, 1.1, 6), r = Math.sin(t * 1.1) * 0.02;
     ctx.save(); ctx.translate(0, b); ctx.translate(960, 790); ctx.rotate(r); ctx.translate(-960, -790);
     raft(t, 960, 790, 1.2, 0);
@@ -287,9 +298,10 @@ const SCENES = [
   // 5 close: prego vira anzol
   (t, p) => {
     camera(p, [1.0, 960, 540], [1.08, 960, 520]);
-    sky('#7ec3e6', '#d4eef7', 700);
+    L(0.25); sky('#7ec3e6', '#d4eef7', 700);
     cloud(200 + t * 12, 220, 1.2, '#ffffff'); cloud(1400 + t * 8, 160, 1, '#ffffff');
-    sea(t, 700, ['#3f8fbf', '#2f78a8'], 8, 0.6);
+    L(0.6); sea(t, 700, ['#3f8fbf', '#2f78a8'], 8, 0.6);
+    L(1);
     ctx.save(); ctx.translate(0, bob(t, 1.2, 5));
     raft(t, 960, 1060, 2.4, 0);
     person(t, 960, 820, 2.3, 'stand', { mood: 'focus', hands: true, seed: 2 });
@@ -311,9 +323,10 @@ const SCENES = [
   // 6 navio passa e não para
   (t, p) => {
     camera(p, [1.05, 900, 540], [1.15, 1050, 520]);
-    sky('#7ec3e6', '#d4eef7', 600);
+    L(0.25); sky('#7ec3e6', '#d4eef7', 600);
     cloud(300, 200, 1, '#fff'); cloud(1300, 140, 1.1, '#fff');
-    sea(t, 600, ['#3f8fbf', '#2f78a8', '#256a98'], 8, 0.6);
+    L(0.6); sea(t, 600, ['#3f8fbf', '#2f78a8', '#256a98'], 8, 0.6);
+    L(1);
     const sx = 1200 + p * 420;
     smoke(t, sx + 2, 580 - 200 * 0.25, 0.25, 1); ship(t, sx, 590, 0.25, 0, false);
     ctx.save(); ctx.translate(0, bob(t, 1.3, 6));
@@ -325,10 +338,11 @@ const SCENES = [
   // 7 pôr do sol, 133 dias
   (t, p) => {
     camera(p, [1.25, 960, 640], [1.0, 960, 540]);
-    sky('#4a2f6b', '#f3955a', 640); sun(960, 600 + p * 40, 150, '#ffb25a');
+    L(0.25); sky('#4a2f6b', '#f3955a', 640); sun(960, 600 + p * 40, 150, '#ffb25a');
     cloud(250, 260, 1.3, 'rgba(255,170,140,.55)'); cloud(1450, 220, 1.1, 'rgba(255,170,140,.5)');
     bird(t, 700 + t * 30, 330, 1); bird(t + 1, 760 + t * 30, 360, .8);
-    sea(t, 640, ['#7a4a78', '#5a3a68', '#3e2a55'], 6, 0.5);
+    L(0.6); sea(t, 640, ['#7a4a78', '#5a3a68', '#3e2a55'], 6, 0.5);
+    L(1);
     ctx.save(); ctx.translate(0, bob(t, 1, 4));
     raft(t, 960, 700, 0.35, Math.sin(t) * 0.03);
     person(t, 960, 688, 0.3, 'sit', { seed: 4 });
@@ -336,6 +350,77 @@ const SCENES = [
     sea(t, 760, ['#3e2a55'], 6, 0.5);
   },
 ];
+
+
+// ---------- DESTAQUES (motion graphics para informações-chave) ----------
+// Cada vídeo usa UM pacote (THEME) diferente: muda cores, forma e animação de entrada.
+const THEMES = {
+  maritimo:  { bg: '#f4ead2', fg: '#1d2c55', acc: '#c0392b', enter: 'spring',  font: '900' }, // etiqueta de bordo, entra com mola
+  dossie:    { bg: '#e9dcc0', fg: '#2a1c14', acc: '#9e1b1b', enter: 'stamp',   font: '900' }, // carimbo batendo
+  blueprint: { bg: '#1f4f86', fg: '#eaf4ff', acc: '#ffd34d', enter: 'draw',    font: '800' }, // linhas se desenhando
+  pergaminho:{ bg: '#efd9a7', fg: '#4a2e14', acc: '#b8860b', enter: 'unroll',  font: '800' }, // pergaminho desenrolando
+};
+let THEME = THEMES.maritimo, HLS = [];
+const spring = x => 1 - Math.cos(x * Math.PI * 2.5) * Math.exp(-6 * x);
+function hlEnter(age, dur, x, y, drawFn) {
+  const th = THEME, pin = clamp(age / 0.6, 0, 1), pout = clamp((dur - age) / 0.25, 0, 1);
+  ctx.save(); ctx.translate(x, y);
+  let s = 1, r = 0, clipW = 1;
+  if (th.enter === 'spring') { s = spring(pin); r = (1 - spring(pin)) * -0.15; }
+  else if (th.enter === 'stamp') { const k = clamp(age / 0.18, 0, 1); s = lerp(2.4, 1, ease(k)); r = -0.07;
+    if (k >= 1) { const q = clamp((age - 0.18) / 0.4, 0, 1); ctx.globalAlpha = (1 - q) * 0.6; ctx.strokeStyle = th.acc; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(0, 0, 260 + q * 120, 90 + q * 60, 0, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1; } }
+  else if (th.enter === 'draw' || th.enter === 'unroll') clipW = ease(pin);
+  s *= lerp(0.85, 1, pout); ctx.globalAlpha = pout;
+  ctx.rotate(r); ctx.scale(s, s);
+  if (clipW < 1) { ctx.beginPath(); ctx.rect(-700 * clipW, -400, 1400 * clipW, 800); ctx.clip(); }
+  // flutuação sutil enquanto está na tela (sem tremor)
+  ctx.translate(0, Math.sin(age * 2) * 4);
+  drawFn(age); ctx.restore();
+}
+function card(w, h, title, sub) {
+  const th = THEME;
+  ctx.font = `${th.font} ${sub ? 64 : 76}px "Inter Display", Inter, sans-serif`;
+  w = Math.max(w, ctx.measureText(title).width + 90);
+  shape(th.acc, () => rr(-w / 2 + 10, -h / 2 + 12, w, h, 18), 0);          // sombra deslocada
+  shape(th.bg, () => rr(-w / 2, -h / 2, w, h, 18));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = th.fg;
+  ctx.font = `${th.font} ${sub ? 64 : 76}px "Inter Display", Inter, sans-serif`;
+  ctx.fillText(title, 0, sub ? -18 : 4);
+  if (sub) { ctx.font = `700 34px "Inter Display", Inter, sans-serif`; ctx.fillStyle = th.acc; ctx.fillText(sub, 0, 40); }
+}
+const HL_TYPES = {
+  // data/local: cartão no topo
+  date: (h, age) => hlEnter(age, h.dur, 960, 150, () => card(760, 150, h.text, h.sub)),
+  // cronômetro: relógio que se preenche + texto
+  timer: (h, age) => hlEnter(age, h.dur, 1500, 230, (a) => {
+    const k = clamp(a / (h.dur - 0.3), 0, 1);
+    shape(THEME.bg, () => circ(0, 0, 110));
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 92, -Math.PI / 2, -Math.PI / 2 + k * Math.PI * 2); ctx.closePath(); ctx.fillStyle = THEME.acc; ctx.fill();
+    ctx.strokeStyle = OL; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(0, 0); const ang = -Math.PI / 2 + k * Math.PI * 2; ctx.lineTo(Math.cos(ang) * 80, Math.sin(ang) * 80); ctx.stroke();
+    shape(OL, () => circ(0, 0, 9), 0);
+    ctx.translate(0, 175); card(400, 90, h.text);
+  }),
+  // nome: etiqueta com linha apontando para o personagem (tx,ty em tela)
+  name: (h, age) => {
+    const k = ease(clamp(age / 0.5, 0, 1)), out = clamp((h.dur - age) / 0.25, 0, 1);
+    ctx.globalAlpha = out; ctx.strokeStyle = '#fff'; ctx.lineWidth = 6; ctx.setLineDash([14, 12]);
+    ctx.beginPath(); ctx.moveTo(h.tx, h.ty); ctx.lineTo(lerp(h.tx, h.x - 260, k), lerp(h.ty, h.y + 40, k)); ctx.stroke(); ctx.setLineDash([]);
+    shape('#fff', () => circ(h.tx, h.ty, 10 * k), 5); ctx.globalAlpha = 1;
+    if (age > 0.3) hlEnter(age - 0.3, h.dur - 0.3, h.x, h.y, () => card(520, 150, h.text, h.sub));
+  },
+  // contador grande que rola até o número
+  counter: (h, age) => hlEnter(age, h.dur, 960, 330, () => {
+    const k = 1 - Math.pow(1 - clamp(age / 1.6, 0, 1), 3), n = Math.round(k * h.value);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `900 230px "Inter Display", Inter, sans-serif`;
+    ctx.lineJoin = 'round'; ctx.lineWidth = 24; ctx.strokeStyle = OL; ctx.strokeText(n, 0, 0);
+    ctx.fillStyle = THEME.bg; ctx.fillText(n, 0, 0);
+    ctx.translate(0, 150); card(420, 80, h.text);
+  }),
+};
+function highlights(T) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  for (const h of HLS) if (T >= h.start && T < h.start + h.dur) HL_TYPES[h.type](h, T - h.start);
+}
 
 // ---------- legendas (estilo referência: CAIXA ALTA, branco, contorno escuro, pop-in) ----------
 let CAPS = []; // [{start,end,text}]
@@ -349,7 +434,7 @@ function caption(T) {
 }
 
 let TIMES = []; // [{start,dur}]
-window.setup = (times, caps) => { TIMES = times; CAPS = caps; };
+window.setup = (times, caps, hls, theme) => { TIMES = times; CAPS = caps; HLS = hls || []; THEME = THEMES[theme] || THEMES.maritimo; };
 window.render = (T) => {
   const cv = document.getElementById('c'); ctx = cv.getContext('2d');
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
@@ -360,6 +445,7 @@ window.render = (T) => {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05);
   g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.35)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  highlights(T);
   caption(T);
   ctx.setTransform(1, 0, 0, 1, 0, 0);
 };

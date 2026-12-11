@@ -44,6 +44,13 @@ for i in range(40):
 # sinal "ding" quando o anzol fica pronto
 t0=ST[5]+J['times'][5]['dur']*0.78; m=(t>=t0)&(t<t0+1.5); d=t[m]-t0
 sfx[m]+=np.sin(2*np.pi*1760*d)*np.exp(-d*5)*0.15
+# whoosh + toque na entrada de cada destaque
+for h in J.get('hls',[]):
+    t0=h['start']-0.25; m=(t>=t0)&(t<t0+0.6); d=t[m]-t0
+    nz=rng.standard_normal(m.sum()); e=np.sin(np.pi*np.clip(d/0.45,0,1))**2
+    sfx[m]+=lp(nz,2500)*e*0.5
+    m2=(t>=t0+0.25)&(t<t0+1.2); d2=t[m2]-t0-0.25
+    sfx[m2]+=(np.sin(2*np.pi*660*d2)+0.5*np.sin(2*np.pi*990*d2))*np.exp(-d2*9)*0.12
 out=mus*1.0+waves+sfx
 out/=np.abs(out).max()*1.05
 s=(np.stack([out,out],1)*32767).astype(np.int16)
