@@ -1,13 +1,14 @@
 # Narração pela AI33.pro (ElevenLabs) + tempo de cada palavra alinhado ao TEXTO ORIGINAL -> a{i}.mp3, words.json
 import json, time, requests, difflib, unicodedata, re, concurrent.futures as cf
 VOICE = 'elevenlabs_B5xRoCa6SWVg1zvHSzbF'  # Eduardo - Professional, Firm, Reliable (BR)
+SPEED = '1.1'  # velocidade da fala (0.5 a 1.5)
 API, H = 'https://api.ai33.pro', {'xi-api-key': 'proxy-injected'}  # chave injetada pelo proxy do ambiente
 S = json.load(open('segs.json'))
 norm = lambda x: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', x.lower()))
 
 def tts(i):
     r = requests.post(f'{API}/v3/text-to-speech', headers=H, files={k: (None, v) for k, v in
-        {'text': S[i][0], 'voice_id': VOICE, 'with_transcript': 'true'}.items()}).json()
+        {'text': S[i][0], 'voice_id': VOICE, 'with_transcript': 'true', 'speed': SPEED}.items()}).json()
     tid = r['task_id']
     while True:
         time.sleep(2); d = requests.get(f'{API}/v3/task/{tid}', headers=H).json()['data']
