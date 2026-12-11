@@ -91,4 +91,4 @@ YouTube thumbnail, 16:9, flat 2D vector cartoon illustration, thick dark outline
 YouTube thumbnail, 16:9, flat 2D vector cartoon, thick dark outlines, split composition. On the left, a cargo steamship exploding at night with orange blasts. On the right, the same young Asian sailor, now thin, wearing a skirt made from a burlap sack, standing on a tiny raft under a blazing sun and holding a fish hook made from a bent nail. A yellow arrow points from left to right. Big text "DIA 1 → DIA 133". Simple round-headed characters with dot eyes, saturated flat colors, educational history cartoon style.
 ```
 
-Dica: deixe o rosto do personagem grande (pelo menos 1/4 da altura da imagem) e use no máximo 3 palavras na thumb. Também posso gerar a miniatura direto no mesmo código do vídeo, com o mesmo personagem.
+Dica: deixe o rosto do personagem grande (pelo menos 1/4 da altura da imagem) e use no máximo 3 palavras na thumb. As 3 miniaturas já estão prontas em thumb_A.png, thumb_B.png e thumb_C.png (1280×720), geradas pelo mesmo código do vídeo.

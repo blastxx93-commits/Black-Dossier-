@@ -42,7 +42,8 @@ for sh in J['shots']:
     env[k][a:b] = 1
 for k, e in env.items():
     if KIND[k] is None: continue
-    e = np.convolve(e, np.ones(SR) / SR, 'same').astype(np.float32)   # transição de 1 s entre ambientes
+    c = np.concatenate([[0], np.cumsum(e, dtype=np.float64)]); h = SR // 2   # transição de 1 s entre ambientes (média móvel)
+    idx = np.arange(N); e = ((c[np.minimum(idx + h, N)] - c[np.maximum(idx - h, 0)]) / SR).astype(np.float32)
     amb += KIND[k] * e
 # ---------- efeitos ----------
 sfx = np.zeros(N, np.float32)

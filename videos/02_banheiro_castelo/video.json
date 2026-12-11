@@ -1,0 +1,12 @@
+{
+  "theme": "pergaminho",
+  "music": [
+    ["HOOK", "Lightless Dawn"], ["MITO 1", "Echoes of Time"], ["CTA 1", "Echoes of Time"], ["MITO 2", "Long Note Two"],
+    ["MITO 3", "Dark Times"], ["MITO 4", "Ossuary 6 - Air"], ["MITO 5", "Long Note Four"], ["MITO 6", "Despair and Triumph"],
+    ["MITO 7", "Echoes of Time"], ["CONCLUSÃO", "Sad Trio"], ["CTA FINAL", "Sad Trio"]
+  ],
+  "ambience": {"default": "land", "0": "city", "4": "sea", "5": "sea", "13": "rain", "15": "city", "16": "under", "18": "sea", "20": "city", "23": "city", "24": "city", "35": "land",
+               "1": "none", "7": "none", "9": "none", "11": "none", "14": "under", "17": "none", "21": "none", "22": "none", "25": "none", "26": "none", "28": "none", "29": "none",
+               "30": "none", "31": "none", "32": "none", "33": "none", "37": "none", "38": "none", "40": "none", "41": "none"},
+  "sfx": [{"scene": 0, "type": "splash", "at": 5}, {"scene": 36, "type": "thunder"}]
+}
