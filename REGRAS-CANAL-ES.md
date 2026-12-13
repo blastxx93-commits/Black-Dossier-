@@ -133,3 +133,6 @@ Começar só depois de entregar o es20.
 - es23: Los autos SOVIÉTICOS de Latinoamérica (Cuba: Lada, Moskvitch, Polski Fiat; outros países)
 - es24: El auto MÁS vendido de tu país, década por década (España, México, Argentina, Colombia, Chile)
 - es26: El DeLorean: el auto de Volver al Futuro que fue un FRACASO (aprovado o tema em 29/11)
+
+## Entrega (13/12/2026)
+- Cada vídeo pronto vai junto com o pacote de publicação **e 2 prompts para gerar a thumb** (o dono gera a thumb com IA). Prompts em inglês, prontos para colar, descrevendo o carro real do vídeo, composição 16:9, texto curto da thumb, fundo e iluminação.
