@@ -26,7 +26,8 @@ COUNT = {"img": 0, "vid": 0}
 CLIP_TARGET = 0.40
 MAX_HOLD, KEEP = 7.5, 5.0
 CARDS = None
-MOTION = None  # "cine" | "pulse" | None (default race moves)  # "noir" = minimalist black cards (owner 29/11/2026)
+MOTION = None
+CARD_BG = None  # "prev": cards use the photo before them (same subject)  # "cine" | "pulse" | None (default race moves)  # "noir" = minimalist black cards (owner 29/11/2026)
 THEME = None  # es* builds pick a look from engine/themes.py (e.g. "retro60"); None keeps the original look
 SPLIT_BY_SUBJECT = False  # es* builds set True: long holds continue on the same car, not the chapter's car
 STRICT_POOLS = False  # True: never borrow a photo from an unrelated car when a pool runs dry
@@ -271,6 +272,7 @@ def finish(chapters, output, ctx, subtitles=None, music_gain=-29):  # -29 dB: be
     if CARDS:
         ep["cards"] = CARDS
     ep["motion"] = MOTION
+    if CARD_BG: ep["card_bg"] = CARD_BG
     if subtitles:
         ep["subtitles"] = subtitles
     misses = [m for c in chapters for m in c.misses]

@@ -530,6 +530,8 @@ def build(wd, ep, proj, t_from=0.0, t_to=None):
             prev = [p for m, p in pics[:n] if p]
             nxt = [p for m, p in pics[n + 1:] if p]
             sh["_bg"] = (nxt[0] if nxt else (prev[-1] if prev else None))
+            if ep.get("card_bg") == "prev" and prev: sh["_bg"] = prev[-1]
+            if sh.get("nobg"): sh["_bg"] = None
     t, k, total = 0.0, 0, 0.0
     for ch in ep["chapters"]:
         for s in ch["shots"]:

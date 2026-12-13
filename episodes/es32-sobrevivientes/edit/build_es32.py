@@ -15,15 +15,16 @@ FALLBACK = {k: [] for k in PHOTOS}
 FALLBACK.update({"mix": ["xkss", "cgs", "z102", "slr", "bat", "uhl"], "uhl": ["slr"], "z103": ["z102"]})
 RES = ["m_xkss/1", "m_mopetta/1", "m_cgs/3", "m_futura2/1", "m_aurora2/1", "m_z103/5", "m_uhlenhaut/13", "m_bat/7"]
 A.setup(sys.argv[1], os.path.join(HERE, "skip.json"), PHOTOS, CLIPS, GENERIC, FALLBACK, [], reserved=RES)
-A.THEME = "race"; A.CARDS = "noir"; A.MOTION = "pulse"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 20.0, 14.0
+A.THEME = "race"; A.CARDS = "noir"; A.CARD_BG = "prev"
+A.MOTION = "pulse"; A.CLIP_TARGET = 0.0; A.MAX_HOLD, A.KEEP = 20.0, 14.0
 A.ARCHIVE_OK = True; A.STRICT_POOLS = True; A.SPLIT_BY_SUBJECT = True
 chapters = []
 
 c = ch("ch00_hook", 0.6)
 c.at(0, P("uhl"))
-c.at("Uno se vendió por ciento treinta", stat("135 M€", "el auto más caro de la historia", "según las fuentes", count=False))
+c.at("Uno se vendió por ciento treinta", stat("135 M€", "el auto más caro de la historia", "según las fuentes", count=False)|{"nobg": True})
 c.at("De este otro, se fabricaron tres", P("bat"))
-c.at("Y de este, no queda ninguno", say("En el fondo del Atlántico", "Atlántico", 110))
+c.at("Y de este, no queda ninguno", say("En el fondo del Atlántico", "Atlántico", 110)|{"nobg": True})
 c.at("Hoy vas a conocer diez", title("Solo quedaron 3", "los autos más raros que sobrevivieron", "1953 – 1963", "bat"))
 c.at("Autos que escaparon", P("xkss"))
 c.at("Empezamos con el número diez", P("bat"))
@@ -59,18 +60,18 @@ c.at("Llegamos al número seis", rank("6", "Aurora", "m_aurora2", 1, tag="1 en e
 c.at("Este es el auto más extraño", P("aur"))
 c.at("Tenía un parabrisas curvo", P("aur"))
 c.at("Durante años, el único Aurora", P("aur"))
-c.at("Y llegamos al número cinco", say("Nº 5 · Oldsmobile F-88", "F-88", 120))
-c.at("En los años cincuenta, General Motors", say("GM Motorama: los autos del futuro", "Motorama", 100))
-c.at("El Oldsmobile F ochenta y ocho, presentado", stat("1", "único F-88 superviviente", "según las fuentes", count=False))
-c.at("En dos mil cinco, se vendió", stat("+3 M US$", "subasta de 2005", "según las fuentes", count=False))
+c.at("Y llegamos al número cinco", say("Nº 5 · Oldsmobile F-88", "F-88", 120)|{"nobg": True})
+c.at("En los años cincuenta, General Motors", say("GM Motorama: los autos del futuro", "Motorama", 100)|{"nobg": True})
+c.at("El Oldsmobile F ochenta y ocho, presentado", stat("1", "único F-88 superviviente", "según las fuentes", count=False)|{"nobg": True})
+c.at("En dos mil cinco, se vendió", stat("+3 M US$", "subasta de 2005", "según las fuentes", count=False)|{"nobg": True})
 chapters.append(c)
 
 c = ch("ch03")
 c.at(0, rank("4", "Pegaso Z-103", "m_z103", 5, tag="≈3 originales"))
 c.at("Volvemos a España", P("z102"))
 c.at("Pero la empresa decidió", P("z103"))
-c.at("Número tres", say("Nº 3 · Chrysler Norseman", "Norseman", 120))
-c.at("Y aquí está el auto que no sobrevivió", say("0 sobrevivientes", "0", 140))
+c.at("Número tres", say("Nº 3 · Chrysler Norseman", "Norseman", 120)|{"nobg": True})
+c.at("Y aquí está el auto que no sobrevivió", say("0 sobrevivientes", "0", 140)|{"nobg": True})
 c.at("Cuando estuvo terminado", P("ship"))
 c.at("Según las fuentes, el Norseman sigue allí", say("≈80 metros bajo el mar", "80 metros", 110))
 chapters.append(c)
