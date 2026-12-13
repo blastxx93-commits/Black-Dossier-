@@ -1,0 +1,35 @@
+{
+  "title": "Teste 25 s — Dos gallinas",
+  "duration": 25.0,
+  "fps": 24,
+  "audio": "voz.mp3",
+  "audio_offset": 0,
+  "words": "words.json",
+  "keywords": ["gallinas", "isla", "océano", "zorros", "gatos", "serpientes", "huevos", "catorce",
+               "ochenta", "siete", "mil", "doscientas", "problema", "semillas", "acaban"],
+  "species": [{ "id": "gallina", "icon": "🐔", "label": "GALLINAS" }],
+  "counts": {
+    "gallina": [[0, 2], [11.3, 2], [14.2, 14], [15.3, 14], [17.1, 87], [17.8, 87], [19.8, 1200], [25, 1200]]
+  },
+  "year": [[0, "AÑO 1"], [15.3, "AÑO 3"], [17.9, "AÑO 10"]],
+  "badge": [{ "from": 0, "to": 4.3, "text": "¿QUÉ PASA?" }],
+  "panels": [
+    { "from": 15.4, "to": 17.8, "title": "EN EL AÑO 3", "rows": [
+      { "icon": "🥚", "v": [[15.4, 0], [17.1, 79]], "max": 1300, "label": "NACIERON" },
+      { "icon": "💀", "v": [[15.4, 0], [17.1, 6]], "max": 1300, "label": "MURIERON", "red": true } ] },
+    { "from": 18.0, "to": 20.5, "title": "EN EL AÑO 10", "rows": [
+      { "icon": "🥚", "v": [[18.0, 0], [19.8, 1254]], "max": 1300, "label": "NACIERON" },
+      { "icon": "💀", "v": [[18.0, 0], [19.8, 141]], "max": 1300, "label": "MURIERON", "red": true } ] }
+  ],
+  "nope": [{ "from": 7.4, "to": 10.85, "icons": [{ "e": "🦊", "at": 7.6 }, { "e": "🐈", "at": 8.5 }, { "e": "🐍", "at": 9.45 }] }],
+  "dryness": [[0, 0], [21.2, 0], [24.6, 0.85]],
+  "shots": [
+    { "from": 0.0,  "to": 1.75, "type": "close2" },
+    { "from": 1.75, "to": 4.35, "type": "aerial" },
+    { "from": 4.35, "to": 7.4,  "type": "track" },
+    { "from": 7.4,  "to": 10.85, "type": "forest" },
+    { "from": 10.85, "to": 15.3, "type": "nest" },
+    { "from": 15.3, "to": 20.55, "type": "wide" },
+    { "from": 20.55, "to": 25.0, "type": "dry" }
+  ]
+}
