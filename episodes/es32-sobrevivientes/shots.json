@@ -1,0 +1,111 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_xkss",
+   "query": "Jaguar XKSS",
+   "alt": [
+    "Jaguar XK-SS",
+    "Jaguar XKSS 1957"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_mopetta",
+   "query": "Brütsch Mopetta",
+   "alt": [
+    "Brutsch Mopetta"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_cgs",
+   "query": "Corvette Grand Sport 1963",
+   "alt": [
+    "Chevrolet Corvette Grand Sport",
+    "Corvette Grand Sport race car"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_futura",
+   "query": "Lincoln Futura",
+   "alt": [
+    "Lincoln Futura 1955 concept",
+    "Futura concept Ghia"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_aurora",
+   "query": "Aurora safety car 1957",
+   "alt": [
+    "Aurora 1957 Juliano",
+    "Aurora safety car"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_f88",
+   "query": "Oldsmobile F-88",
+   "alt": [
+    "Oldsmobile F88 concept 1954"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_z103",
+   "query": "Pegaso Z-103",
+   "alt": [
+    "Pegaso Z103",
+    "Pegaso Z-102 Cupula",
+    "Pegaso Thrill"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_norseman",
+   "query": "Chrysler Norseman",
+   "alt": [
+    "Andrea Doria ship",
+    "SS Andrea Doria"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_uhlenhaut",
+   "query": "Mercedes 300 SLR Uhlenhaut Coupe",
+   "alt": [
+    "Mercedes-Benz 300 SLR coupe",
+    "Uhlenhaut Coupe"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_slr",
+   "query": "Mercedes-Benz 300 SLR",
+   "alt": [
+    "Mercedes W196S",
+    "300 SLR 1955"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_bat",
+   "query": "Alfa Romeo BAT 7",
+   "alt": [
+    "Alfa Romeo BAT 5",
+    "Alfa Romeo BAT 9",
+    "Alfa Romeo B.A.T."
+   ],
+   "n": 16
+  }
+ ]
+}

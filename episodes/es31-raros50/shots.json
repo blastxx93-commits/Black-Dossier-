@@ -1,0 +1,233 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_biscuter",
+   "query": "Biscúter Voisin",
+   "alt": [
+    "Biscuter 200",
+    "Voisin Biscooter"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_fulda",
+   "query": "Fuldamobil",
+   "alt": [
+    "Fuldamobil microcar",
+    "Fulda Mobil"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_kr200",
+   "query": "Messerschmitt KR200",
+   "alt": [
+    "Messerschmitt Kabinenroller",
+    "Messerschmitt bubble car"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_heinkel",
+   "query": "Heinkel Kabine",
+   "alt": [
+    "Heinkel bubble car",
+    "Trojan 200"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_velorex",
+   "query": "Velorex 16/350",
+   "alt": [
+    "Velorex",
+    "Velorex Oskar"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_inter",
+   "query": "Inter 175 Berline",
+   "alt": [
+    "Inter 175A"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_scootacar",
+   "query": "Scootacar",
+   "alt": [
+    "Scootacar microcar"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_jolly",
+   "query": "Fiat 600 Jolly",
+   "alt": [
+    "Fiat Jolly Ghia",
+    "Ghia Jolly"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_metro",
+   "query": "Nash Metropolitan",
+   "alt": [
+    "Austin Metropolitan",
+    "Nash Metropolitan 1954"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_darrin",
+   "query": "Kaiser Darrin",
+   "alt": [
+    "Kaiser Darrin 161",
+    "Kaiser Darrin sliding door"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_bullet",
+   "query": "Studebaker bullet nose 1950",
+   "alt": [
+    "Studebaker Champion 1950",
+    "Studebaker Commander 1951"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_italia",
+   "query": "Hudson Italia",
+   "alt": [
+    "Hudson Italia Touring"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_sahara",
+   "query": "Citroën 2CV Sahara",
+   "alt": [
+    "2CV Sahara 4x4",
+    "Citroen 2CV 4x4 Sahara"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_tatra603",
+   "query": "Tatra 603",
+   "alt": [
+    "Tatra 603 three headlights",
+    "Tatra T603"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_ds",
+   "query": "Citroën DS 19",
+   "alt": [
+    "Citroen DS",
+    "Citroen DS 1956"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_z102",
+   "query": "Pegaso Z-102",
+   "alt": [
+    "Pegaso Z102",
+    "Pegaso Z-102 Touring"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_justi",
+   "query": "Justicialista Sport",
+   "alt": [
+    "IAME Justicialista Sport",
+    "Justicialista Gran Sport"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_jet1",
+   "query": "Rover JET1",
+   "alt": [
+    "Rover Jet 1 gas turbine",
+    "Rover gas turbine car 1950"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_turbina",
+   "query": "Fiat Turbina",
+   "alt": [
+    "Fiat Turbina 1954"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_bisiluro",
+   "query": "Nardi Bisiluro",
+   "alt": [
+    "Damolnar Bisiluro",
+    "Bisiluro Mollino"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_lesabre",
+   "query": "Buick Le Sabre 1951 concept",
+   "alt": [
+    "Buick LeSabre XP-8",
+    "GM Le Sabre concept"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_gilda",
+   "query": "Ghia Gilda",
+   "alt": [
+    "Chrysler Ghia Gilda",
+    "Streamline X Gilda"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_fxatmos",
+   "query": "Ford FX-Atmos",
+   "alt": [
+    "Ford FX Atmos concept 1954"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_cyclone",
+   "query": "Cadillac Cyclone 1959",
+   "alt": [
+    "Cadillac Cyclone XP-74"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_firebird",
+   "query": "GM Firebird I XP-21",
+   "alt": [
+    "General Motors Firebird I",
+    "Firebird II GM",
+    "Firebird III GM",
+    "GM Firebird concept"
+   ],
+   "n": 16
+  }
+ ]
+}
