@@ -506,6 +506,22 @@ def build(wd, ep, proj, t_from=0.0, t_to=None):
         shutil.copy(os.path.join(HERE, "fonts", f), os.path.join(proj, "assets", f))
     noir = ep.get("cards") == "noir"
     c = (NoirComp if noir else Comp)(proj, wd, credits_map(wd))
+    # per-episode motion style (owner 13/12/2026: each video with different motion)
+    mo = ep.get("motion")
+    if mo == "cine":      # slow, documentary: soft vertical tilts and gentle pushes, long dissolves
+        c.MOVES = [({"scale": 1.04, "x": 0, "y": 60, "rotation": 0}, {"scale": 1.14, "x": 0, "y": -60, "rotation": 0}),
+                   ({"scale": 1.06, "x": 70, "y": 0, "rotation": 0}, {"scale": 1.13, "x": -40, "y": 0, "rotation": 0}),
+                   ({"scale": 1.16, "x": 0, "y": 0, "rotation": 0}, {"scale": 1.05, "x": 0, "y": 0, "rotation": 0}),
+                   ({"scale": 1.05, "x": -60, "y": 30, "rotation": 0}, {"scale": 1.15, "x": 50, "y": -30, "rotation": 0})]
+        c.TRANS = ["fade", "zoom", "fade", "fade", "zoom", "wipe"]
+        c.OV = 0.8
+    elif mo == "pulse":   # punchy: stronger pushes with a slight tilt, quick whips and wipes
+        c.MOVES = [({"scale": 1.12, "x": 160, "y": 0, "rotation": -1.2}, {"scale": 1.30, "x": -160, "y": 0, "rotation": 0}),
+                   ({"scale": 1.30, "x": 0, "y": 0, "rotation": 0}, {"scale": 1.08, "x": 0, "y": 0, "rotation": 0}),
+                   ({"scale": 1.10, "x": -120, "y": 60, "rotation": 1.0}, {"scale": 1.28, "x": 120, "y": -60, "rotation": 0}),
+                   ({"scale": 1.08, "x": 0, "y": -80, "rotation": 0}, {"scale": 1.26, "x": 0, "y": 80, "rotation": 0})]
+        c.TRANS = ["whip", "wipe", "zoom", "whip", "wipe", "fade"]
+        c.OV = 0.32
     c.hud = []
     flat = [sh for ch in ep["chapters"] for sh in ch["shots"]]
     pics = [(n, sh.get("src") if sh["type"] == "image" else sh.get("photo") if sh["type"] == "rank" else None) for n, sh in enumerate(flat)]
