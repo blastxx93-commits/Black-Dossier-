@@ -18,7 +18,7 @@ Rodízio fixo de durações-alvo (repete a cada 7 vídeos). Nunca dois vídeos s
 | 3 | 9:50 | ~1.525 |
 | 4 | 8:40 | ~1.345 |
 | 5 | 10:00 | ~1.550 |
-| 6 | 8:25 | ~1.305 |
+| 6 | 8:50 | ~1.370 |
 | 7 | 9:30 | ~1.475 |
 
 A velocidade de 155 palavras/min deve ser medida de novo na primeira narração e a tabela corrigida.
