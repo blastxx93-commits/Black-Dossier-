@@ -3,8 +3,7 @@
   "n": 12,
   "sources": [
    "commons",
-   "openverse",
-   "loc"
+   "openverse"
   ]
  },
  "shots": [
@@ -12,8 +11,10 @@
    "id": "m_biscuter",
    "query": "Biscúter Voisin",
    "alt": [
-    "Biscuter 200",
-    "Voisin Biscooter"
+    "Biscuter",
+    "Biscúter Autonacional",
+    "Voisin Biscooter",
+    "Biscuter 200"
    ],
    "n": 12
   },
@@ -39,8 +40,10 @@
    "id": "m_heinkel",
    "query": "Heinkel Kabine",
    "alt": [
+    "Heinkel Kabine 1956",
     "Heinkel bubble car",
-    "Trojan 200"
+    "Trojan 200 bubble car",
+    "Heinkel microcar"
    ],
    "n": 12
   },
@@ -57,7 +60,9 @@
    "id": "m_inter",
    "query": "Inter 175 Berline",
    "alt": [
-    "Inter 175A"
+    "Inter 175 A",
+    "Inter Autoscooter",
+    "Inter microcar"
    ],
    "n": 8
   },
@@ -179,17 +184,19 @@
    "id": "m_bisiluro",
    "query": "Nardi Bisiluro",
    "alt": [
-    "Damolnar Bisiluro",
-    "Bisiluro Mollino"
+    "Bisiluro",
+    "Nardi Bisiluro Le Mans",
+    "Bisiluro Damolnar 1955"
    ],
    "n": 10
   },
   {
    "id": "m_lesabre",
-   "query": "Buick Le Sabre 1951 concept",
+   "query": "Buick LeSabre concept",
    "alt": [
-    "Buick LeSabre XP-8",
-    "GM Le Sabre concept"
+    "GM Le Sabre XP-8",
+    "Le Sabre 1951 Harley Earl",
+    "Buick Le Sabre 1951 dream car"
    ],
    "n": 10
   },
@@ -214,7 +221,9 @@
    "id": "m_cyclone",
    "query": "Cadillac Cyclone 1959",
    "alt": [
-    "Cadillac Cyclone XP-74"
+    "Cadillac Cyclone XP-74",
+    "Cadillac Cyclone concept 1959",
+    "Cyclone concept car"
    ],
    "n": 10
   },
