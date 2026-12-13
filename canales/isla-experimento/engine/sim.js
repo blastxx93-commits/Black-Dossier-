@@ -362,10 +362,12 @@ const crowd = [WHITE, BROWN, GOLD].map((g) => {
   const m = new THREE.InstancedMesh(g.whole, chickMat, CROWD_MAX);
   m.castShadow = true; m.count = 0; m.frustumCulled = false; scene.add(m); return m;
 });
-function setCrowd(n, t, skip = 0) {
+function setCrowd(n, t, skip = 0, avoid = null) {
   const counts = [0, 0, 0], mat = new THREE.Matrix4(), q = new THREE.Quaternion();
   for (let i = skip; i < Math.min(CROWD_MAX, n + skip); i++) {
-    const p = crowdSpots[i], k = counts[p.v]++;
+    const p = crowdSpots[i];
+    if (avoid && Math.hypot(p.x - avoid.x, p.z - avoid.z) < avoid.r) continue;
+    const k = counts[p.v]++;
     const y = heightAt(p.x, p.z) + 0.01 * Math.max(0, Math.sin(t * 7 + p.ph * 40));
     mat.compose(new THREE.Vector3(p.x, y, p.z), q.setFromEuler(new THREE.Euler(0, p.yaw + 0.25 * Math.sin(t * 0.8 + p.ph * 20), 0)),
       new THREE.Vector3(p.s, p.s, p.s));
@@ -448,7 +450,7 @@ const SHOTS = {
   // close no chão: tudo seca, muitas galinhas ciscando
   dry(u, t, ctx) {
     const P = MEADOW.clone().add(V(4, 0, 6));
-    setCrowd(ctx.count, t, 0);
+    setCrowd(ctx.count, t, 0, { x: P.x, z: P.z - 0.5, r: 3.2 });
     const hens = [heroA, heroB, ...extras];
     hens.forEach((h, i) => {
       const p = P.clone().add(V(-1.9 + i * 0.75, 0, -1.3 - (i % 3) * 0.7));
