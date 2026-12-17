@@ -6,13 +6,13 @@ sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "engine"))
 import aus_kit as A
 from aus_kit import P, photo, stat, say, cta, title, ch
 
-K = ["s88", "smil", "s2500", "s109", "sligero", "ffc", "anibal", "ps10", "spark", "massif", "linares", "lr2", "campo"]
+K = ["badge", "esp", "s88", "smil", "s2500", "s109", "sligero", "ffc", "anibal", "ps10", "spark", "massif", "linares", "lr2", "campo"]
 PHOTOS = {k: ["m_" + k] for k in K}
 CLIPS = json.load(open(os.path.join(HERE, "clips.json")))
 GENERIC = CLIPS.pop("_generic", [])
 FALLBACK = {k: [] for k in PHOTOS}
 FALLBACK.update({"s88": ["s109", "s2500"], "s109": ["s88", "s2500"], "s2500": ["s88", "s109"], "smil": ["sligero", "s88"],
-                 "sligero": ["smil", "s88"], "ffc": ["s109", "s88"], "ps10": ["anibal"], "anibal": ["ps10", "massif"],
+                 "sligero": ["smil", "s88"], "ffc": ["s109", "s88"], "esp": ["s88"], "badge": ["s88"], "ps10": ["anibal"], "anibal": ["ps10", "massif"],
                  "massif": ["anibal"], "spark": ["linares", "campo"], "linares": ["campo"], "campo": ["linares"],
                  "lr2": []})
 A.setup(sys.argv[1], os.path.join(HERE, "skip.json"), PHOTOS, CLIPS, GENERIC, FALLBACK, [], reserved=[])
@@ -40,6 +40,7 @@ c.at("Se llamaba Metalúrgica de Santa Ana", say("Metalúrgica de Santa Ana", "S
 c.at("Pero sus dueños tenían", P("campo"))
 c.at("Y en aquel momento, el mejor vehículo", P("lr2"))
 c.at("Así que, según las fuentes", P("lr2"))
+c.at("Y consiguió algo increíble", P("badge"))
 c.at("No era la única", P("lr2"))
 c.at("Al principio, el trabajo era sencillo", P("lr2"))
 c.at("Poco a poco, la fábrica", P("s88"))
@@ -57,7 +58,7 @@ c.at("Según las fuentes, gracias a eso", P("s109"))
 c.at("Y había otro detalle", P("lr2"))
 c.at("Así que Santana empezó", P("s88"))
 c.at("Desde mil novecientos sesenta y ocho", P("s88"))
-c.at("En los años setenta llegó", P("s109"))
+c.at("En los años setenta llegó", P("esp"))
 c.at("Y luego llegaron las mejoras", say("Antes que Land Rover", "Antes", 110))
 c.at("Las ballestas parabólicas", P("s88"))
 c.at("Imagina la escena", P("s109"))
