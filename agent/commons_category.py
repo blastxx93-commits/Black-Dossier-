@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Download files from Wikimedia Commons categories into <out>/<shot>/ with a credits.csv row each.
-usage: commons_category.py OUT_DIR SHOT "Category:Name" [max]"""
+usage: commons_category.py OUT_DIR SHOT "Category:Name"|"search:terms" [max]"""
 import csv, json, os, re, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "BlackDossierBot/1.0 (research; contact via repo)"}
 API = "https://commons.wikimedia.org/w/api.php?"
@@ -13,7 +13,9 @@ def get(params):
             time.sleep(5 * (i + 1))
     return {}
 def main(out, shot, cat, mx=14):
-    d = get({"action": "query", "generator": "categorymembers", "gcmtitle": cat, "gcmtype": "file", "gcmlimit": 50,
+    gen = ({"generator": "search", "gsrsearch": cat[7:], "gsrnamespace": 6, "gsrlimit": 50} if cat.startswith("search:")
+           else {"generator": "categorymembers", "gcmtitle": cat, "gcmtype": "file", "gcmlimit": 50})
+    d = get({"action": "query", **gen,
              "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1920, "format": "json"})
     pages = list((d.get("query") or {}).get("pages", {}).values())
     os.makedirs(os.path.join(out, shot), exist_ok=True)
