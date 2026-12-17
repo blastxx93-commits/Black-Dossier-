@@ -1,0 +1,165 @@
+{
+ "defaults": {
+  "n": 12,
+  "sources": [
+   "commons",
+   "openverse",
+   "loc"
+  ]
+ },
+ "shots": [
+  {
+   "id": "m_s88",
+   "query": "Land Rover Santana 88",
+   "alt": [
+    "Santana 88 Series II",
+    "Land Rover Santana Serie II",
+    "Santana 88 pickup"
+   ],
+   "n": 16
+  },
+  {
+   "id": "m_s109",
+   "query": "Land Rover Santana 109",
+   "alt": [
+    "Santana 109",
+    "Land Rover Santana 109 Especial"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_sesp",
+   "query": "Land Rover Santana Especial",
+   "alt": [
+    "Santana 88 Especial",
+    "Santana Serie III"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_sturbo",
+   "query": "Santana Super",
+   "alt": [
+    "Land Rover Santana Super",
+    "Santana 88 Turbo",
+    "Santana Serie III turbo"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_s2500",
+   "query": "Santana 2500",
+   "alt": [
+    "Santana Serie IV 2500",
+    "Santana 2500 DC"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_sligero",
+   "query": "Santana Ligero",
+   "alt": [
+    "Land Rover Santana Ligero",
+    "Land Rover Lightweight"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_scaz",
+   "query": "Santana Cazorla",
+   "alt": [
+    "Land Rover Santana Cazorla",
+    "Santana 1300"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_lr2",
+   "query": "Land Rover Series II",
+   "alt": [
+    "Land Rover Series IIA",
+    "Land Rover Series 1958"
+   ],
+   "n": 14
+  },
+  {
+   "id": "m_solihull",
+   "query": "Land Rover Solihull factory",
+   "alt": [
+    "Solihull Land Rover plant"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_linares",
+   "query": "Linares Jaén",
+   "alt": [
+    "Linares Spain",
+    "Linares Jaen ciudad"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_sfab",
+   "query": "Santana Motor Linares fábrica",
+   "alt": [
+    "Santana Motor factory",
+    "Santana Motor plant Linares"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_samurai",
+   "query": "Santana Samurai",
+   "alt": [
+    "Suzuki Samurai Santana",
+    "Santana SJ413",
+    "Santana Vitara"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_anibal",
+   "query": "Santana Aníbal",
+   "alt": [
+    "Santana PS-10",
+    "Santana Anibal military"
+   ],
+   "n": 12
+  },
+  {
+   "id": "m_massif",
+   "query": "Iveco Massif",
+   "alt": [
+    "Iveco Massif Santana"
+   ],
+   "n": 10
+  },
+  {
+   "id": "m_s400",
+   "query": "Santana 400",
+   "alt": [
+    "Santana 400 2025"
+   ],
+   "n": 6
+  },
+  {
+   "id": "m_ffc",
+   "query": "Land Rover Santana forward control",
+   "alt": [
+    "Santana 2000 forward control",
+    "Land Rover 101 forward control"
+   ],
+   "n": 8
+  },
+  {
+   "id": "m_campo",
+   "query": "Land Rover Santana campo",
+   "alt": [
+    "Land Rover Santana Spain countryside",
+    "Land Rover Santana Guardia Civil"
+   ],
+   "n": 10
+  }
+ ]
+}
