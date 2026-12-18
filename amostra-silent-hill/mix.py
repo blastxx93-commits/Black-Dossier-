@@ -37,10 +37,14 @@ ph = 2 * np.pi * np.cumsum(f) / SR
 siren = (np.sin(ph) + .4 * np.sin(2 * ph) + .2 * np.sin(3 * ph)) * seg(s6 + .3, TOTAL - .2)
 fade = np.clip((t - (s6 + .3)) / 3, 0, 1)
 out += .09 * siren * fade
-# narração
+# efeitos mais baixos + abaixam (ducking) enquanto há narração
+voz = np.zeros(N)
 for i in range(6):
     w = wave.open(f"audio/s{i+1}.wav"); x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
-    a = int((STARTS[i] + .35) * SR); out[a:a + len(x)] += x[:N - a] * 1.0
+    a = int((STARTS[i] + .35) * SR); voz[a:a + len(x)] += x[:N - a] * 1.0
+fala = lp((np.abs(voz) > .02).astype(float), 8000) > .05
+duck = lp(np.where(fala, .35, 1.0), 6000)
+out = out * .55 * duck + voz
 out[-int(SR):] *= np.linspace(1, 0, int(SR))
 out = np.tanh(out * 1.1) * .9
 w = wave.open("trilha.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
