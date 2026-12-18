@@ -1,0 +1,287 @@
+# EPISÓDIO 1 — SOBREVIVI 30 DIAS EM SILENT HILL
+# Formato: tipo chave=valor ... | narração
+# Tipos: titulo, anda, corre, close, objeto, monstro, esconde, regra, mapa, dialogo, sirene, paisagem, lanterna
+
+## GANCHO
+lanterna env=hospital_outro m=enfermeira | Dia dezessete. Você está no corredor de um hospital, de lanterna apagada, no meio de seis criaturas que não têm rosto.
+close emo=medo env=hospital_outro | Uma delas para a um palmo do seu nariz. Você não respira. Você não pisca.
+monstro m=enfermeira env=hospital_outro modo=revela | Se ela perceber que você está aqui, acabou. Mas para entender como você chegou nesse corredor, a gente precisa voltar. Para o primeiro dia.
+
+## DIA 1
+titulo dia=1 hora=07h12 | Dia um. Sete e doze da manhã.
+paisagem env=rua | Você acorda dentro de um carro capotado, na beira de uma estrada que não aparece em nenhum mapa.
+close emo=confuso env=rua | Sua cabeça lateja. Você não lembra da batida. Não lembra nem para onde estava indo.
+anda env=rua placa=1 | Você sai pela janela quebrada e caminha até uma placa enferrujada. Bem-vindo a Silent Hill.
+paisagem env=rua cinza=2 | A neblina é tão grossa que você mal enxerga os próprios pés. E do céu cai alguma coisa. Parece neve. Não é. É cinza.
+objeto obj=radio | No banco do carona, um rádio de bolso. Quebrado, você acha. Você guarda no casaco mesmo assim.
+anda env=rua | Você começa a andar pela rua principal. Lojas fechadas. Carros parados no meio da pista, de portas abertas, como se todo mundo tivesse saído correndo ao mesmo tempo.
+close emo=alerta env=rua | Nenhum som. Nenhum pássaro. Nenhum cachorro. Só os seus passos.
+objeto obj=radio chiado=1 | E então o rádio começa a chiar.
+anda env=rua chiado=1 olha=1 | Baixinho no começo. Depois mais forte. Você gira no lugar, tentando entender de onde vem.
+monstro m=rastejante env=rua modo=revela chiado=2 | Da neblina sai uma coisa. Um corpo sem braços, embrulhado na própria pele, como se estivesse preso dentro de uma camisa de força feita de carne.
+close emo=medo env=rua chiado=2 | Ele não tem rosto. Mas ele vira na sua direção.
+corre env=rua m=rastejante chiado=2 | Você corre. Ele vem atrás, se contorcendo, rápido demais para uma coisa que anda daquele jeito.
+esconde env=rua m=rastejante obj=carro chiado=2 | Você se joga atrás de um carro e prende a respiração. Os passos molhados passam a dois metros de você.
+esconde env=rua m=rastejante obj=carro chiado=1 sai=1 | O chiado diminui. Diminui. E some. Ele foi embora.
+regra n=1 icone=radio texto="O rádio chia quando alguma coisa se aproxima" | Regra número um, que você aprendeu do jeito difícil. O rádio chia quando alguma coisa se aproxima. Quanto mais forte o chiado, mais perto ela está.
+objeto obj=radio chiado=0 voz=1 | Você está tremendo quando o rádio faz um barulho diferente. Uma voz de mulher, cortada pela estática.
+objeto obj=radio chiado=1 voz=1 | Trinta dias. Aguente trinta dias. Na ponte. Depois disso, o chiado engole tudo.
+close emo=determinado env=rua | Trinta dias. Você não sabe quem é ela. Mas é a única coisa que você tem.
+anda env=rua | Você volta até o carro capotado. Procura documentos, um celular, qualquer coisa. O porta-luvas está vazio. Nem a placa do carro existe mais.
+close emo=confuso env=rua | Você tenta lembrar do próprio sobrenome. Ele está na ponta da língua. E não vem.
+paisagem env=lanchonete_fora | No fim da rua, uma lanchonete. Bela Vista. A porta está aberta e as luzes, apagadas.
+anda env=lanchonete | Lá dentro, café frio nas xícaras. Pratos pela metade. Um jornal no balcão com a data de hoje.
+objeto obj=mapa | Atrás do caixa, um mapa turístico da cidade. Escola, hospital, o lago, o hotel. E lá no norte, a ponte que liga Silent Hill ao resto do mundo.
+mapa foco=ponte | Pelo mapa, a ponte fica a seis quilômetros. Parece perto. Não é.
+sirene | E aí, às seis da tarde, uma sirene começa a tocar. Uma sirene de alerta antiga, vinda de todos os lados ao mesmo tempo.
+paisagem env=rua_outro | A luz do dia some como se alguém apagasse o céu. As paredes descascam e viram ferrugem. O chão da rua vira grade de metal, e lá embaixo não tem fundo.
+esconde env=lanchonete_outro obj=balcao chiado=2 | Você se tranca atrás do balcão. Do lado de fora, coisas arranham as paredes a noite inteira.
+close emo=olhos_fechados env=lanchonete_outro | Você não dorme. Você conta. Conta os arranhões, conta as respirações, conta até o sol voltar.
+regra n=2 icone=sirene texto="Quando a sirene tocar, fique entre quatro paredes" | Regra número dois. Quando a sirene tocar, você tem poucos minutos para estar entre quatro paredes. Quem fica na rua não volta.
+
+## DIA 2
+titulo dia=2 hora=08h05 | Dia dois. Oito e cinco da manhã. A sirene para, e a cidade volta a ser só neblina.
+objeto obj=caderno texto="DIA 2/Regra 1: rádio chia = perigo/Regra 2: sirene = esconder/Faltam 28 dias" | Você encontra um caderno de pedidos na lanchonete e começa um diário. Se você enlouquecer aqui dentro, pelo menos vai saber por quê.
+anda env=rua mochila=1 | Você junta o que dá. Água, biscoito, uma lanterna, um cano de ferro. E sai para explorar.
+paisagem env=rua orelhao=1 | Numa esquina, um telefone público começa a tocar. Numa cidade sem ninguém.
+close emo=alerta env=rua | Você atende. Do outro lado, uma voz que você conhece. É a sua mãe. Ela chama o seu nome. Ela diz para você ir até o lago.
+close emo=medo env=rua | Só que a sua mãe morreu faz seis anos.
+objeto obj=radio chiado=2 | E o rádio, no seu bolso, está chiando mais alto do que nunca.
+regra n=3 icone=telefone texto="Nunca responda quando a cidade chamar seu nome" | Regra número três. Nunca responda quando a cidade chamar o seu nome. Ela sabe a voz de quem você ama.
+
+## DIA 3
+titulo dia=3 hora=10h40 | Dia três. Dez e quarenta.
+anda env=rua | Você está atravessando o estacionamento do mercado quando ouve um choro. Baixinho. De criança.
+close emo=alerta env=rua | Pode ser a cidade de novo. Pode ser uma armadilha. O rádio está quieto.
+paisagem env=rua carro_lia=1 | Dentro de um carro, encolhida no banco de trás, uma menina de capa de chuva amarela. Uns dez anos.
+dialogo env=rua com=lia fala=lia | Ela se chama Lia. Disse que a mãe trabalha no hospital Santa Clara e saiu para o plantão na noite em que a neblina chegou. Nunca mais voltou.
+dialogo env=rua com=lia fala=heroi | Você diz que vai ajudar a encontrar a mãe dela. Você não sabe se é verdade. Mas ela para de chorar.
+objeto obj=desenho | No bolso da capa, ela guarda desenhos. Num deles, três pessoas atravessam uma ponte.
+close emo=triste env=lanchonete | Agora vocês são dois. E a comida, que já era pouca, vai ter que dar para dois.
+
+## DIA 4
+titulo dia=4 hora=09h15 | Dia quatro.
+anda env=rua com=lia | Vocês voltam ao mercado por comida. As prateleiras estão quase vazias, mas no depósito ainda tem enlatados.
+objeto obj=radio chiado=1 | O rádio dá um estalo. Depois outro. Rápido. Algo vem rápido.
+monstro m=cao env=rua modo=revela chiado=2 | Cachorros. Ou o que sobrou deles. Sem pele, só músculo vermelho e dentes, correndo em bando.
+corre env=rua m=cao com=lia chiado=2 | Você pega a Lia pela mão e corre. Três quarteirões. Os pulmões queimando. Eles ganhando terreno a cada passo.
+esconde env=lanchonete obj=porta m=cao chiado=2 | Vocês entram na lanchonete e você bate a porta. Um deles se joga contra o vidro. O vidro racha. Mas aguenta.
+close emo=alivio env=lanchonete | Vocês ficam sentados no chão, ofegantes. A Lia ri de nervoso. Você ri também. É a primeira vez que alguém ri nessa cidade em muito tempo.
+objeto obj=caderno texto="DIA 4/Lia: 10 anos, mãe enfermeira/Cães: rápidos, em bando/Faltam 26 dias" | Naquela noite, você mostra o caderno para a Lia. Ela lê as regras em voz alta, uma por uma, como quem decora a tabuada.
+dialogo env=lanchonete com=lia fala=lia | Ela pergunta se pode inventar uma regra também. Você diz que sim. Regra da Lia: ninguém fica para trás.
+
+## DIA 5
+titulo dia=5 hora=07h50 | Dia cinco.
+objeto obj=caderno texto="DIA 5/Cães = andam em bando/Lia dorme pouco/Enlatados: 11/Faltam 25 dias" | Você anota tudo. Os cães caçam em bando e só de manhã. A Lia dorme pouco e acorda gritando o nome da mãe.
+close emo=triste env=lanchonete com=lia | Você conta histórias para ela dormir. Histórias inventadas, de lugares sem neblina.
+anda env=rua com=lia | De tarde, vocês testam o rádio. Andam um quarteirão para cada lado, anotando onde ele chia mais. O centro da cidade chia o tempo todo.
+mapa foco=centro | Você marca no mapa. Um círculo vermelho em volta do centro. Zona proibida.
+objeto obj=radio chiado=0 | E o rádio, quando ninguém está perto, faz um som baixinho. Quase uma música. Você não sabe se é a sua cabeça.
+
+## DIA 6
+titulo dia=6 hora=11h30 | Dia seis. Onze e meia.
+anda env=rua com=lia | Na frente da delegacia, um homem fardado está sentado na calçada, fumando o último cigarro do maço.
+dialogo env=rua com=teo fala=teo | Teodoro. Policial da cidade há vinte anos. Ele tem um revólver e seis balas. E ele não gosta de você.
+dialogo env=rua com=teo fala=teo | Ninguém sai daqui, ele diz. A ponte caiu na primeira noite. Eu vi.
+close emo=alerta env=rua | Você conta da voz no rádio. Trinta dias, na ponte. Ele ri. Uma risada sem graça nenhuma.
+dialogo env=rua com=teo fala=heroi | Mas quando vocês vão embora, ele vem junto. Diz que é só porque a lanchonete tem café.
+
+## DIA 7
+titulo dia=7 hora=18h00 | Dia sete. Seis da tarde em ponto.
+sirene | A sirene de novo. Dessa vez vocês estão prontos.
+paisagem env=lanchonete_outro | Teodoro tranca a porta com corrente. Você cobre as janelas com mesas viradas. A Lia fica no meio, entre vocês dois.
+lanterna env=lanchonete_outro | No escuro do Outro Lado, a lanchonete muda. As paredes respiram. O balcão vira uma mesa de metal cheia de manchas.
+close emo=medo env=lanchonete_outro com=teo | Teodoro não fala nada a noite inteira. Mas você vê a mão dele tremendo no gatilho.
+objeto obj=caderno texto="DIA 7/Teodoro: 6 balas/Sirene = a cada 3 ou 4 dias/Faltam 23 dias" | De manhã, você anota. A sirene toca a cada três ou quatro dias. Sempre ao entardecer.
+
+## DIA 8
+titulo dia=8 hora=09h00 | Dia oito.
+dialogo env=lanchonete com=lia fala=lia | A Lia pede para ir até a escola. Diz que a mãe deixava bilhetes no armário dela.
+mapa foco=escola | A escola Midwich fica a meio caminho do hospital. Teodoro diz que é loucura. Vocês vão mesmo assim.
+paisagem env=escola | A escola está intacta. Desenhos nas paredes. Mochilas penduradas. Um relógio parado às onze e cinquenta e nove.
+anda env=escola com=lia | O armário da Lia está no segundo andar. Os corredores são compridos demais. Mais compridos do que deveriam ser.
+objeto obj=bilhete texto="Filha, se você ler isso,/me espera no hospital./Ala C. Não confie na sirene./Mamãe" | Dentro do armário, um bilhete. Filha, se você ler isso, me espera no hospital. Ala C. Não confie na sirene.
+close emo=determinado env=escola com=lia | A Lia aperta o papel contra o peito. Agora ela não vai parar até chegar no hospital.
+
+## DIA 9
+titulo dia=9 hora=10h10 | Dia nove.
+paisagem env=escola_telhado | Vocês ainda estão na escola quando ouvem um grito agudo vindo do céu.
+monstro m=voador env=escola_telhado modo=revela chiado=2 | Uma coisa voando em círculos sobre o pátio. Asas de couro, um corpo magro, e um bico que parece uma faca.
+corre env=escola com=lia m=voador chiado=2 | Ele mergulha. Vocês correm para dentro. As garras dele arrancam um pedaço da janela atrás de vocês.
+esconde env=escola obj=armario m=voador chiado=1 | Vocês ficam escondidos numa sala de aula até escurecer. O voador fica pousado no telhado, esperando.
+close emo=determinado env=escola | Você entende uma coisa. Ele enxerga movimento. Quem fica parado, sobrevive.
+regra n=4 icone=olho texto="Os voadores só enxergam o que se move" | Regra número quatro. Os voadores só enxergam o que se move.
+
+## DIA 10
+titulo dia=10 hora=06h20 | Dia dez. Seis e vinte da manhã.
+anda env=rua com=lia devagar=1 | Vocês saem da escola andando devagar. Muito devagar. Um passo a cada vez que o voador olha para o outro lado.
+paisagem env=rua | Levam três horas para atravessar dois quarteirões. Mas chegam inteiros na lanchonete.
+dialogo env=lanchonete com=teo fala=teo | Teodoro está furioso. Depois aliviado. Depois furioso de novo. Ele achou que vocês tinham morrido.
+
+## DIA 11
+titulo dia=11 hora=15h00 | Dia onze.
+anda env=rua com=teo | Você e Teodoro saem para buscar remédio na farmácia. O rádio fica mudo o caminho inteiro. Silêncio demais.
+monstro m=cao env=rua modo=ataca chiado=2 | Os cães estavam esperando. Sem chiado. Sem aviso. Teodoro atira duas vezes. Um deles crava os dentes na perna dele.
+corre env=rua m=cao com=teo chiado=2 | Você arrasta Teodoro até a farmácia. Ele sangra muito. Você amarra a perna dele com o próprio cinto.
+objeto obj=caderno texto="DIA 11/O rádio NÃO avisou/Teodoro ferido/Balas: 4/Faltam 19 dias" | O rádio não avisou. Pela primeira vez, ele não avisou. Você escreve isso três vezes no caderno, sublinhado.
+
+## DIA 12
+titulo dia=12 hora=08h40 | Dia doze.
+close emo=triste env=lanchonete com=teo | A perna do Teodoro incha. Ele diz que está bem. Não está.
+close emo=triste env=lanchonete com=lia | A Lia troca o curativo dele com cuidado. Diz que viu a mãe fazendo isso mil vezes.
+dialogo env=lanchonete com=teo fala=teo | Pela primeira vez, Teodoro conta alguma coisa. Ele tinha uma filha. Ela foi embora da cidade anos atrás. Ele nunca foi visitar.
+close emo=triste env=lanchonete com=teo | Ele diz que, se sair daqui, a primeira coisa que vai fazer é bater na porta dela. Você finge que não viu ele limpar os olhos.
+anda env=rua | De noite, você sai sozinho até a farmácia da esquina, atrás de qualquer coisa para a febre dele. Volta com aspirina vencida e duas barras de cereal.
+
+## DIA 13
+titulo dia=13 hora=17h30 | Dia treze. Cinco e meia da tarde.
+paisagem env=rua | Vocês estão voltando da caixa d'água quando escutam. Um som de metal sendo arrastado no asfalto. Lento. Pesado.
+objeto obj=radio chiado=3 | O rádio não chia. Ele grita.
+monstro m=carrasco env=rua modo=revela chiado=3 | Ele aparece na neblina. Mais de dois metros de altura. A cabeça presa dentro de uma gaiola de ferro enferrujada. Arrastando uma lâmina do tamanho de uma porta.
+esconde env=rua obj=carro m=carrasco chiado=3 | Vocês se jogam atrás de um carro. Do outro lado da rua, um sobrevivente que vocês nunca tinham visto começa a correr.
+paisagem env=rua_sombra | Ele não chega na esquina. Você ouve o som do metal. E depois, mais nada.
+close emo=medo env=rua | Você tapa os olhos da Lia. Os seus, você deixa abertos. Você precisa saber o que ele faz.
+regra n=5 icone=lamina texto="Se ouvir metal arrastando, saia do caminho. Não corra." | Regra número cinco. Quando ouvir metal arrastando no chão, saia do caminho dele. Não corra. Quem corre, ele persegue.
+
+## DIA 14
+titulo dia=14 hora=09h00 | Dia catorze. Metade do caminho.
+objeto obj=caderno texto="DIA 14/Carrasco: anda devagar, persegue quem corre/Enlatados: 4/Faltam 16 dias" | Restam quatro latas de comida. Dezesseis dias. A conta não fecha.
+dialogo env=lanchonete com=teo fala=teo | Teodoro diz que no hospital tem a cantina e a farmácia grande. E que, se a mãe da Lia estiver viva, ela está lá.
+mapa foco=hospital | Hospital Santa Clara. Dois quilômetros. Pelo meio da cidade.
+
+## DIA 15
+titulo dia=15 hora=13h20 | Dia quinze.
+close emo=triste env=lanchonete | A fome começa a pesar. Você divide a sua parte com a Lia e diz que já comeu.
+objeto obj=radio voz=1 chiado=1 | De noite, o rádio fala de novo. A mesma voz de mulher. Ela diz o nome da Lia.
+close emo=alerta env=lanchonete com=lia | A Lia acorda. Diz que é a mãe. Você segura a mão dela até o rádio ficar quieto. Regra número três. Nunca responda.
+close emo=triste env=lanchonete | Você passa o resto da noite acordado, olhando para o rádio. E se for mesmo a mãe dela? E se a regra estiver errada?
+objeto obj=caderno texto="DIA 15/Rádio chamou a Lia/Não respondemos/Comida: 2 latas/Faltam 15 dias" | Você escreve: não respondemos. E embaixo, menor: ainda.
+
+## DIA 16
+titulo dia=16 hora=07h00 | Dia dezesseis.
+anda env=rua com=lia mochila=1 | Vocês partem para o hospital. Teodoro vai mancando, apoiado num cabo de vassoura. Ninguém fala nada.
+paisagem env=hospital_fora | O Hospital Santa Clara aparece na neblina como um navio encalhado. Cinco andares de janelas escuras.
+anda env=hospital com=lia | Lá dentro, macas pelos corredores. Papéis no chão. E um cheiro doce, enjoativo, que gruda na garganta.
+objeto obj=placa texto="ALA C ->" | Uma placa na parede aponta para a Ala C. A mesma do bilhete.
+
+## DIA 17
+titulo dia=17 hora=18h00 | Dia dezessete. Seis da tarde.
+sirene | E então a sirene toca. Com vocês dentro do hospital.
+paisagem env=hospital_outro | O hospital apodrece em segundos. As paredes ficam marrons. Os corredores se enchem de grades. As luzes piscam vermelhas.
+monstro m=enfermeira env=hospital_outro modo=revela chiado=2 | E das portas dos quartos, elas saem. Enfermeiras. Uniformes sujos de sangue, o rosto enrolado em ataduras, segurando canos de ferro.
+lanterna env=hospital_outro m=enfermeira chiado=2 | Elas viram na direção da lanterna na sua mão. Todas ao mesmo tempo.
+close emo=alerta env=hospital_outro | Você apaga a lanterna. E elas param. Ficam perdidas, balançando a cabeça de um lado para o outro.
+regra n=6 icone=lanterna texto="As enfermeiras não veem. Elas sentem a luz." | Regra número seis. As enfermeiras não veem. Elas sentem a luz.
+lanterna env=hospital_outro m=enfermeira apagada=1 chiado=2 | Então vocês fazem a coisa mais difícil da vida. Atravessam o corredor no escuro, entre elas, de mãos dadas.
+close emo=medo env=hospital_outro | Uma delas para a um palmo do seu nariz. Você sente o cheiro das ataduras. Ela inclina a cabeça. E segue em frente.
+paisagem env=hospital_outro | Vocês chegam na Ala C. A porta tem uma placa: Arquivo. Teodoro tranca a porta por dentro.
+
+## DIA 18
+titulo dia=18 hora=05h40 | Dia dezoito. A sirene para de madrugada.
+objeto obj=ficha texto="PACIENTE: LIA M./Internação: 12 anos atrás/Óbito: ..." | No arquivo, a Lia acha uma ficha com o nome dela. Paciente. Internada doze anos atrás.
+close emo=confuso env=hospital | Mas a Lia tem dez anos. Você olha de novo. O campo de óbito está riscado. Como se alguém tivesse apagado com raiva.
+close emo=triste env=hospital com=lia | Ela não entende. Você também não. Você dobra a ficha e guarda no caderno. Não diz nada.
+anda env=hospital com=teo | Na farmácia, vocês acham antibiótico para o Teodoro e comida de verdade. Pela primeira vez em dias, vocês comem até ficar com sono.
+
+## DIA 19
+titulo dia=19 hora=10h00 | Dia dezenove.
+anda env=rua com=lia mochila=1 | A volta para a lanchonete é tranquila demais. A neblina está mais fina. O rádio, quieto.
+close emo=alerta env=rua | Fácil demais. Em Silent Hill, quando está fácil demais, é porque a cidade está guardando alguma coisa.
+paisagem env=rua | No caminho, vocês passam pela igreja. As portas estão abertas, e lá dentro, velas acesas. Velas novas.
+close emo=alerta env=rua | Alguém acendeu aquelas velas hoje. Você não entra. A Lia quer entrar. Você puxa ela pela mão e segue em frente.
+
+## DIA 20
+titulo dia=20 hora=21h00 | Dia vinte.
+close emo=triste env=lanchonete com=teo | A febre do Teodoro volta. A mordida ficou preta nas bordas. O antibiótico não está funcionando.
+dialogo env=lanchonete com=teo fala=teo | Ele chama você num canto. Se eu virar uma daquelas coisas, você sabe o que fazer. Duas balas. Uma é sua.
+
+## DIA 21
+titulo dia=21 hora=18h00 | Dia vinte e um. Seis da tarde.
+sirene | A sirene. Mas dessa vez tem outro som junto. Metal arrastando. E ele está vindo para a lanchonete.
+paisagem env=lanchonete_outro | O Carrasco para na frente da porta. A gaiola de ferro na cabeça encosta no vidro.
+monstro m=carrasco env=lanchonete_outro modo=ataca chiado=3 | A lâmina atravessa a porta como se fosse papel.
+dialogo env=lanchonete_outro com=teo fala=teo | Teodoro levanta, mancando. Pela porta dos fundos. Leva a menina. Agora.
+corre env=rua_outro com=lia chiado=3 | Você não discute. Pega a Lia e corre pelos fundos. Atrás de vocês, um tiro. Dois tiros. Três.
+paisagem env=rua_outro | Seis balas, ele tinha. Você conta todas. Depois do sexto tiro, só o metal arrastando. Cada vez mais longe.
+close emo=triste env=rua_outro com=lia | Vocês passam a noite dentro de uma caixa d'água abandonada. A Lia chora em silêncio. Você também.
+
+## DIA 22
+titulo dia=22 hora=07h30 | Dia vinte e dois.
+paisagem env=lanchonete_fora | De manhã, vocês voltam. A lanchonete está destruída. O Teodoro não está lá. Só o quepe dele, no chão, perto da porta.
+objeto obj=quepe | Você pega o quepe. E coloca na cabeça da Lia. Ficou grande demais. Ela não tira.
+objeto obj=caderno texto="DIA 22/Teodoro.../Somos dois de novo/Faltam 8 dias" | Faltam oito dias. Você escreve o nome dele no caderno. E não consegue escrever mais nada.
+
+## DIA 23
+titulo dia=23 hora=12h00 | Dia vinte e três.
+mapa foco=lago | Sem a lanchonete, vocês precisam de um abrigo novo. O mapa mostra o Hotel Lakeview, na beira do lago. No caminho da ponte.
+anda env=rua com=lia mochila=1 | Vocês atravessam a cidade em silêncio, de lado, desviando de cada som. Vocês já são parte da neblina.
+monstro m=rastejante env=rua modo=anda chiado=1 | Num cruzamento, três rastejantes. Parados. Balançando de um lado para o outro, como se estivessem dormindo em pé.
+esconde env=rua obj=carro m=rastejante chiado=2 | Vocês contornam pelo estacionamento, de carro em carro. Leva uma hora para andar cem metros. Mas ninguém acorda.
+paisagem env=rua | No fim da tarde, vocês dormem dentro de um ônibus escolar abandonado. A Lia escolhe o último banco. Diz que era o lugar dela.
+
+## DIA 24
+titulo dia=24 hora=09h20 | Dia vinte e quatro.
+paisagem env=lago | O lago aparece de manhã. Parado como um espelho. Nenhum vento. Nenhuma onda.
+objeto obj=desenho | A Lia mostra um desenho novo. Um homem de chapéu de polícia, sorrindo, do outro lado do lago.
+close emo=confuso env=lago com=lia | Você pergunta quando ela desenhou aquilo. Ela diz que foi no dia em que vocês se conheceram.
+
+## DIA 25
+titulo dia=25 hora=16h10 | Dia vinte e cinco.
+anda env=lago com=lia | Vocês acham um barco a remo no píer. Atravessar o lago corta dois dias de caminhada até a ponte.
+monstro m=voador env=lago modo=revela chiado=2 | No meio do lago, os gritos. Dois voadores. Talvez três.
+close emo=alerta env=lago | Regra número quatro. Você para de remar. Vocês deitam no fundo do barco. Imóveis.
+paisagem env=lago voadores=1 | O barco fica à deriva por uma hora inteira. Os voadores passam tão baixo que você sente o vento das asas.
+close emo=alivio env=lago com=lia | Quando eles vão embora, a correnteza já levou vocês para a outra margem. O lago ajudou. Ou a cidade quis assim.
+
+## DIA 26
+titulo dia=26 hora=08h00 | Dia vinte e seis.
+paisagem env=hotel | O Hotel Lakeview está vazio. Quarto três dois zero. A chave está na porta, como se alguém estivesse esperando vocês.
+close emo=alerta env=hotel | Você não gosta disso. Mas a cama é macia e a porta tem tranca. Vocês dormem catorze horas seguidas.
+objeto obj=caderno texto="DIA 26/Hotel Lakeview, quarto 320/Chave na porta??/Faltam 4 dias" | Quando acorda, você folheia o caderno. Vinte e seis dias de letra cada vez mais tremida.
+anda env=hotel | Você desce até o saguão do hotel. No livro de hóspedes, a última assinatura é de doze anos atrás. Quarto três dois zero. Uma mulher e uma menina.
+close emo=confuso env=hotel | O sobrenome é o mesmo da ficha do hospital. Você arranca a página. E não conta nada para a Lia.
+
+## DIA 27
+titulo dia=27 hora=19h00 | Dia vinte e sete.
+objeto obj=radio voz=1 chiado=1 | O rádio chama a Lia de novo. Filha. Eu estou na ponte. Vem me encontrar.
+close emo=triste env=hotel com=lia | A Lia olha para você com os olhos cheios de água. É a minha mãe. Eu sei que é.
+dialogo env=hotel com=lia fala=heroi | Você segura as mãos dela. Faltam três dias. Se for ela, ela vai estar lá daqui a três dias. Ela vai esperar.
+
+## DIA 28
+titulo dia=28 hora=03h00 | Dia vinte e oito. Três da manhã.
+close emo=medo env=hotel | Você acorda e a cama dela está vazia. A porta do quarto, aberta.
+corre env=rua com=lia_longe | Você corre pela rua. Lá na frente, a capa amarela entrando na neblina. Ela está seguindo a voz.
+monstro m=rastejante env=rua modo=anda chiado=2 | Entre você e ela, um rastejante. Depois outro. A cidade está fechando o caminho.
+close emo=determinado env=rua | Você não pensa. Você grita o nome dela. Regra número três, quebrada. Mas é o seu grito que ela ouve. Não o da cidade.
+dialogo env=rua com=lia fala=lia | Ela para. Vira. E corre de volta para você. Vocês voltam ao hotel com o dia nascendo.
+
+## DIA 29
+titulo dia=29 hora=14h00 | Dia vinte e nove.
+mapa foco=ponte | A ponte fica a dois quilômetros do hotel. Vocês decidem ir hoje e passar a última noite perto dela.
+anda env=rua com=lia mochila=1 | A neblina está grossa como nunca. O rádio chia sem parar. Baixo. Constante. Como uma respiração.
+paisagem env=rua | Faltando quinhentos metros, você escuta. Metal arrastando.
+monstro m=carrasco env=rua modo=revela chiado=3 | O Carrasco está parado no meio da estrada. Entre vocês e a ponte. Como se soubesse.
+esconde env=rua obj=carro m=carrasco chiado=3 | Regra número cinco. Não corra. Vocês andam de lado, devagar, até uma cabine de pedágio abandonada.
+close emo=medo env=rua com=lia | Ele não vai embora. Ele fica ali a noite inteira, de frente para a cabine. Esperando.
+close emo=triste env=rua com=lia | No escuro, a Lia pergunta se você vai lembrar dela quando sair daqui. Você diz que ela vai sair junto. Ela não responde.
+objeto obj=caderno texto="DIA 29/Carrasco na estrada/Cabine do pedágio/Amanhã: ponte/Falta 1 dia" | Você escreve a última página do caderno com a lanterna na boca. Falta um dia.
+
+## DIA 30
+titulo dia=30 hora=05h55 | Dia trinta. Cinco e cinquenta e cinco da manhã.
+sirene | A sirene toca. Pela última vez.
+paisagem env=rua_outro | O mundo vira ferrugem. O Carrasco levanta a lâmina e começa a andar até a cabine.
+close emo=determinado env=rua_outro | Você tem uma escolha. Se esconder e esperar. Ou correr para a ponte. Correr. Que é exatamente o que a regra cinco proíbe.
+corre env=rua_outro com=lia m=carrasco chiado=3 | Vocês correm. A lâmina arranca a porta da cabine atrás de vocês. Quatrocentos metros. Trezentos. Duzentos.
+paisagem env=ponte | A ponte aparece na neblina. Inteira. Teodoro estava errado. Ou a cidade mostrou a ele uma ponte caída.
+corre env=ponte com=lia m=carrasco chiado=3 | Cem metros. O metal arrastando cada vez mais perto. Cinquenta.
+sirene fim=1 | E então a sirene para. O sol nasce. E a neblina começa a abrir, pela primeira vez em trinta dias.
+paisagem env=ponte_sol | Você olha para trás. O Carrasco parou no começo da ponte. Ele não pisa nela. Ele só fica olhando. E desaparece na névoa.
+close emo=alivio env=ponte_sol | Você chegou. Trinta dias. Você está vivo.
+dialogo env=ponte_sol com=lia fala=lia | Mas a Lia soltou a sua mão. Ela está parada no começo da ponte, com o quepe do Teodoro na cabeça. Eu não posso atravessar, ela diz. Eu sou daqui.
+close emo=triste env=ponte_sol | Você lembra da ficha do hospital. Doze anos atrás. O campo de óbito riscado.
+objeto obj=desenho final=1 | Ela te entrega o último desenho. Três pessoas atravessando uma ponte. Só que agora, olhando bem, uma delas está de capa amarela. Indo para o outro lado.
+paisagem env=ponte_sol lia_some=1 | Ela acena. E some na neblina, junto com a cidade.
+close emo=triste env=ponte_sol | Você atravessa a ponte sozinho. Do outro lado, uma estrada comum. Um céu comum.
+objeto obj=radio chiado=1 | E então, no seu bolso, o rádio começa a chiar.
+objeto obj=radio voz=1 chiado=2 | Uma voz nova. Não é a mulher. É uma voz de criança. Ela diz: Dia um.
+titulo dia=1 hora=07h12 fim=1 | Sobreviver a Silent Hill não é sair dela. É ela deixar você ir. E ela ainda não deixou. Se você quer saber o que acontece depois da ponte, se inscreve e ativa o sininho. Até o próximo dia um.
