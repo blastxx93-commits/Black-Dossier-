@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'out'); TTS = os.path.join(OUT, 'tts'); SEG = os.path.join(OUT, 'seg')
 VOICE, SPEED = 'elevenlabs_JtsJ92GEgdp3a2T7HYWT', '1.1'
 FPS, SR = 30, 44100
-LEAD, TAIL, TITLE_EXTRA = .25, .45, .5
+LEAD, TAIL, TITLE_EXTRA = .25, .6, .5
 for d in (OUT, TTS, SEG): os.makedirs(d, exist_ok=True)
 
 # ---------------------------------------------------------------- roteiro
@@ -35,7 +35,7 @@ def parse():
 
 def tts_path(b):
     h = hashlib.md5(f"{VOICE}|{SPEED}|{b['text']}".encode()).hexdigest()[:12]
-    return os.path.join(TTS, f"{b['idx']:03d}_{h}.wav")
+    return os.path.join(TTS, f"{h}.wav")
 
 # ---------------------------------------------------------------- narração
 def tts_one(b):
@@ -99,13 +99,16 @@ def overlay(c, b, t, f):
             col = (.86, .24, .18, 1) if (on and i >= 3) else ((.9, .82, .6, 1) if on else (.3, .28, .26, 1))
             rect(c, x + 60 + i * 28, y + 44 - i * 5, 20, 8 + i * 5, col)
 
+def seg_path(b):
+    src = b''.join(open(os.path.join(ROOT, 'eng', f), 'rb').read() for f in ('shots.py', 'scenes.py', 'chars.py', 'monsters.py'))
+    src += open(os.path.abspath(__file__), 'rb').read().split('# ---------------------------------------------------------------- áudio'.encode())[0]
+    sig = hashlib.md5(json.dumps({k: v for k, v in b.items() if k not in ('start',)}, sort_keys=True).encode() + src).hexdigest()[:16]
+    return os.path.join(SEG, f"{b['idx']:03d}_{sig}.mp4")
+
 def render_beat(args):
     b, total_prev, force = args
-    out = os.path.join(SEG, f"{b['idx']:03d}.mp4")
-    sig = hashlib.md5(json.dumps({k: v for k, v in b.items() if k not in ('start',)}, sort_keys=True).encode() + open(os.path.join(ROOT, 'eng', 'shots.py'), 'rb').read()
-                      + open(os.path.join(ROOT, 'eng', 'scenes.py'), 'rb').read() + open(os.path.join(ROOT, 'eng', 'chars.py'), 'rb').read()
-                      + open(os.path.join(ROOT, 'eng', 'monsters.py'), 'rb').read()).hexdigest()
-    if not force and os.path.exists(out) and os.path.exists(out + '.sig') and open(out + '.sig').read() == sig: return out
+    out = seg_path(b)
+    if not force and os.path.exists(out + '.ok'): return out
     import cairo
     from shots import SHOTS
     from scenes import W, H, ease
@@ -127,7 +130,7 @@ def render_beat(args):
         if b.get('last') and t > b['dur'] - 1.2: c.set_source_rgba(0, 0, 0, ease((t - (b['dur'] - 1.2)) / 1.0)); c.paint()
         surf.flush(); p.stdin.write(bytes(surf.get_data()))
     p.stdin.close(); p.wait()
-    open(out + '.sig', 'w').write(sig)
+    open(out + '.ok', 'w').write('ok')
     return out
 
 def preview(beats, idxs, frac=(.15, .5, .85)):
@@ -258,7 +261,7 @@ if __name__ == '__main__':
         build_audio(beats, total); print('audio ok')
     if cmd in ('final', 'all'):
         lst = os.path.join(OUT, 'lista.txt')
-        open(lst, 'w').write(''.join(f"file 'seg/{b['idx']:03d}.mp4'\n" for b in beats))
+        open(lst, 'w').write(''.join(f"file '{seg_path(b)}'\n" for b in beats))
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(OUT, 'video.mp4')], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(OUT, 'video.mp4'), '-i', os.path.join(OUT, 'trilha.wav'),
                         '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest',

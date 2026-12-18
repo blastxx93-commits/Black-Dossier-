@@ -148,7 +148,8 @@ def monstro(c, t, d, p, ctx):
         zoom(c, lerp(1.0, 1.22, ease(k)), 1150, GY - 260)
         env_draw(c, env, t, camx, 1)
         red_back_glow(c, 1150, GY - 260, 520, .35 * ease(k * 1.5))
-        a = ease(t / (d * .45))
+        a = ease(t / (d * .3))
+        s = s * 1.25
         if m == 'carrasco':
             mx = lerp(1350, 1150, ease(k))
             draw_monster(c, m, mx, GY + 10, s, t, mode='walk', alpha=a, facing=-1)
@@ -162,7 +163,7 @@ def monstro(c, t, d, p, ctx):
                 draw_monster(c, m, xx, GY + 10 - (1 - sc) * 80, s * sc, t + i * .7, mode='idle', alpha=a * (1 if i == 0 else .7), facing=-1)
         else:
             draw_monster(c, m, lerp(1300, 1150, ease(k)), GY + 10, s, t, mode='walk', alpha=a, facing=-1)
-        env_front(c, env, t, camx, 1, amount=.8)
+        env_front(c, env, t, camx, 1, amount=.35)
     elif modo == 'anda':
         zoom(c, lerp(1.0, 1.06, ease(k)), W / 2, GY - 200)
         env_draw(c, env, t, camx, 1)
