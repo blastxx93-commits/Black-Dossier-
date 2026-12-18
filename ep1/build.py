@@ -84,7 +84,7 @@ def overlay(c, b, t, f):
     c.set_source_rgba(1, 1, 1, .025)
     for _ in range(500): c.rectangle(r.uniform(0, W), r.uniform(0, H), 2, 2)
     c.fill()
-    if b['shot'] not in ('titulo', 'regra'):
+    if b['shot'] not in ('titulo', 'regra') and b['idx'] >= HOOK_N:
         s = f"DIA {b['day']:02d}  ·  {b['hour']}"
         rr(c, 56, H - 116, 360, 60, 6, (0, 0, 0, .5)); rect(c, 56, H - 116, 7, 60, (.86, .24, .18, 1))
         text(c, s, 84, H - 75, 28, (.93, .9, .85, 1), font="JetBrains Mono", bold=False)
@@ -100,10 +100,65 @@ def overlay(c, b, t, f):
             rect(c, x + 60 + i * 28, y + 44 - i * 5, 20, 8 + i * 5, col)
 
 def seg_path(b):
-    src = b''.join(open(os.path.join(ROOT, 'eng', f), 'rb').read() for f in ('shots.py', 'scenes.py', 'chars.py', 'monsters.py'))
+    src = b''.join(open(os.path.join(ROOT, 'eng', f), 'rb').read() for f in ('shots.py', 'scenes.py', 'chars.py', 'monsters.py', 'detail.py'))
     src += open(os.path.abspath(__file__), 'rb').read().split('# ---------------------------------------------------------------- áudio'.encode())[0]
     sig = hashlib.md5(json.dumps({k: v for k, v in b.items() if k not in ('start',)}, sort_keys=True).encode() + src).hexdigest()[:16]
     return os.path.join(SEG, f"{b['idx']:03d}_{sig}.mp4")
+
+HOOK_N = 10  # cenas do gancho: cortes mais rápidos
+SPLIT = ('anda', 'corre', 'close', 'dialogo', 'monstro', 'esconde', 'paisagem', 'lanterna')
+
+def cuts(b):
+    """Instantes de corte interno (troca de enquadramento) dentro de uma cena."""
+    d = b['dur']
+    if b['shot'] not in SPLIT: return []
+    if b['idx'] < HOOK_N: n = max(1, round(d / 2.2))
+    elif d < 5.0: return []
+    else: n = min(3, round(d / 3.8))
+    return [d * k / n for k in range(1, n)]
+
+def focus(b, t, sub):
+    """Zoom e ponto de interesse do enquadramento 'sub' (0 = plano original)."""
+    from scenes import GY, ease, lerp
+    sh, d = b['shot'], b['dur']
+    if sub == 0: return None
+    alt = sub == 2
+    if sh in ('anda', 'corre'):
+        run = sh == 'corre'
+        sx = lerp(900, 1180, ease(t / d)) if run else lerp(560, 760, ease(t / d))
+        if alt and run and b.get('m'): return (1.5, lerp(-260, 330, min(1, t / d * 1.2)) + 60, GY - 280)
+        if alt: return (1.35, sx + 200, GY - 200)
+        return (1.6, sx, GY - 300)
+    if sh == 'close':
+        return (1.5, 760 if b.get('com') else 960, 420) if not alt else (1.45, 1300, 520)
+    if sh == 'dialogo':
+        spk = 700 if b.get('fala') == 'heroi' else 1240
+        lis = 1240 if spk == 700 else 700
+        return (1.55, lis if alt else spk, 470)
+    if sh == 'monstro':
+        m = b.get('m')
+        if m == 'voador': return (1.4, 960, 380)
+        if m == 'cao': return (1.6, 1150, GY - 170)
+        return (1.75 if not alt else 1.4, 1150, GY - 440 if not alt else GY - 260)
+    if sh == 'esconde':
+        return (1.75, 730, GY - 220) if not alt else (1.5, 1500, GY - 260)
+    if sh == 'paisagem': return (1.5, 1250 if not alt else 700, GY - 300)
+    if sh == 'lanterna': return (1.5, 1300 if not alt else 500, GY - 300)
+    return None
+
+def draw_frame(c, b, t, ctx, SHOTS):
+    from shots import zoom
+    cl = cuts(b); sub = sum(1 for x in cl if t >= x)
+    if sub == 0: SHOTS[b['shot']](c, t, b['dur'], b, ctx); return
+    variant = 1 if sub % 2 == 1 else 2
+    if b['shot'] == 'close' and variant == 1 and b['idx'] % 2 == 1 and b['idx'] >= HOOK_N:
+        # contraplano: o que o personagem está vendo
+        SHOTS['paisagem'](c, t, b['dur'], dict(b, shot='paisagem'), ctx); return
+    fz = focus(b, t, variant)
+    c.save()
+    if fz: zoom(c, fz[0], fz[1], fz[2])
+    SHOTS[b['shot']](c, t, b['dur'], b, ctx)
+    c.restore()
 
 def render_beat(args):
     b, total_prev, force = args
@@ -121,7 +176,7 @@ def render_beat(args):
         t = f / FPS
         surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
         c.set_source_rgb(0, 0, 0); c.paint()
-        shot(c, t, b['dur'], b, ctx)
+        draw_frame(c, b, t, ctx, SHOTS)
         overlay(c, b, t, b['idx'] * 1000 + f)
         if b['shot'] == 'titulo':
             a = max(1 - ease(t / .3), ease((t - (b['dur'] - .3)) / .3))
@@ -143,7 +198,7 @@ def preview(beats, idxs, frac=(.15, .5, .85)):
         for fr in frac:
             t = b['dur'] * fr
             s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s)
-            SHOTS[b['shot']](c, t, b['dur'], b, ctx); overlay(c, b, t, 0); s.flush()
+            draw_frame(c, b, t, ctx, SHOTS); overlay(c, b, t, 0); s.flush()
             im = Image.frombuffer('RGBA', (1920, 1080), bytes(s.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB').resize((480, 270))
             tiles.append(im)
     cols = len(frac) * 2
@@ -230,6 +285,9 @@ def build_audio(beats, total):
             L = int(1.2 * SR); tt = np.arange(L) / SR
             hit = np.sin(2 * np.pi * 65 * tt) * np.exp(-tt * 4) + lp(rng.standard_normal(L), 8) * np.exp(-tt * 12) * .3
             put(sfx, s0 + .05, hit, .35)
+        for ct in cuts(b):  # sopro curto em cada corte interno
+            L = int(.35 * SR); tt = np.arange(L) / SR
+            put(sfx, s0 + ct - .12, lp(rng.standard_normal(L), 18) * np.sin(np.pi * tt / .35) ** 2, .06)
         # narração
         w = wave.open(tts_path(b)); x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
         put(voz, s0 + LEAD, x)

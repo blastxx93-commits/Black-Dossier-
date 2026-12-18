@@ -3,21 +3,28 @@
 # Tipos: titulo, anda, corre, close, objeto, monstro, esconde, regra, mapa, dialogo, sirene, paisagem, lanterna
 
 ## GANCHO
-lanterna env=hospital_outro m=enfermeira | Dia dezessete. Você está no corredor de um hospital, de lanterna apagada, no meio de seis criaturas que não têm rosto.
-close emo=medo env=hospital_outro | Uma delas para a um palmo do seu nariz. Você não respira. Você não pisca.
-monstro m=enfermeira env=hospital_outro modo=revela | Se ela perceber que você está aqui, acabou. Mas para entender como você chegou nesse corredor, a gente precisa voltar. Para o primeiro dia.
+monstro m=carrasco env=rua_outro modo=ataca chiado=3 | Essa coisa tem mais de dois metros, uma gaiola de ferro no lugar da cabeça... e ela está vindo direto na sua direção.
+corre env=rua_outro m=carrasco chiado=3 | Você tem duas opções. Correr. Ou morrer.
+monstro m=cao env=rua modo=revela chiado=2 | Aqui, os cachorros não têm pele. E caçam em bando.
+lanterna env=hospital_outro m=enfermeira chiado=2 | As enfermeiras não têm rosto. Mas sentem a luz da sua lanterna no escuro.
+monstro m=voador env=escola_telhado chiado=2 | Tem coisas no céu que só enxergam o que se mexe.
+sirene | E quando essa sirene toca, a cidade inteira vira um pesadelo de ferrugem e sangue.
+objeto obj=radio chiado=3 voz=1 | Tudo o que você tem é um rádio que chia quando a morte chega perto. E uma voz que repete: aguente trinta dias.
+close emo=medo env=rua_outro | Trinta dias em Silent Hill. Sem saber como você chegou. Sem lembrar nem do próprio nome.
+close emo=determinado env=rua x=carros | Seis regras vão manter você vivo. Quebre uma delas, e você vira parte da neblina.
+paisagem env=rua x=carro_capotado | Isso é tudo o que aconteceu. Do primeiro ao último dia.
 
 ## DIA 1
 titulo dia=1 hora=07h12 | Dia um. Sete e doze da manhã.
-paisagem env=rua | Você acorda dentro de um carro capotado, na beira de uma estrada que não aparece em nenhum mapa.
-close emo=confuso env=rua | Sua cabeça lateja. Você não lembra da batida. Não lembra nem para onde estava indo.
-anda env=rua placa=1 | Você sai pela janela quebrada e caminha até uma placa enferrujada. Bem-vindo a Silent Hill.
+acorda env=rua | Você acorda dentro de um carro capotado, na beira de uma estrada que não aparece em nenhum mapa.
+close emo=confuso env=rua x=carro_capotado@1500 | Sua cabeça lateja. Você não lembra da batida. Não lembra nem para onde estava indo.
+anda env=rua placa=1 x=carro_capotado@250 | Você sai pela janela quebrada e caminha até uma placa enferrujada. Bem-vindo a Silent Hill.
 paisagem env=rua cinza=2 | A neblina é tão grossa que você mal enxerga os próprios pés. E do céu cai alguma coisa. Parece neve. Não é. É cinza.
 objeto obj=radio | No banco do carona, um rádio de bolso. Quebrado, você acha. Você guarda no casaco mesmo assim.
-anda env=rua | Você começa a andar pela rua principal. Lojas fechadas. Carros parados no meio da pista, de portas abertas, como se todo mundo tivesse saído correndo ao mesmo tempo.
-paisagem env=rua | Numa vitrine, um cartaz de papel amarelado. Festival do Lago, sábado. A data é de doze anos atrás.
-close emo=confuso env=rua | Você grita. Alguém? Tem alguém aí? A neblina engole a sua voz como se ela nunca tivesse existido.
-close emo=alerta env=rua | Nenhum som. Nenhum pássaro. Nenhum cachorro. Só os seus passos.
+anda env=rua x=carros | Você começa a andar pela rua principal. Lojas fechadas. Carros parados no meio da pista, de portas abertas, como se todo mundo tivesse saído correndo ao mesmo tempo.
+paisagem env=rua x=cartaz | Numa vitrine, um cartaz de papel amarelado. Festival do Lago, sábado. A data é de doze anos atrás.
+close emo=confuso env=rua x=carros | Você grita. Alguém? Tem alguém aí? A neblina engole a sua voz como se ela nunca tivesse existido.
+close emo=alerta env=rua x=carros | Nenhum som. Nenhum pássaro. Nenhum cachorro. Só os seus passos.
 objeto obj=radio chiado=1 | E então o rádio começa a chiar.
 anda env=rua chiado=1 olha=1 | Baixinho no começo. Depois mais forte. Você gira no lugar, tentando entender de onde vem.
 monstro m=rastejante env=rua modo=revela chiado=2 | Da neblina sai uma coisa. Um corpo sem braços, embrulhado na própria pele, como se estivesse preso dentro de uma camisa de força feita de carne.
@@ -30,7 +37,7 @@ regra n=1 icone=radio texto="O rádio chia quando alguma coisa se aproxima" | Re
 objeto obj=radio chiado=0 voz=1 | Você está tremendo quando o rádio faz um barulho diferente. Uma voz de mulher, cortada pela estática.
 objeto obj=radio chiado=1 voz=1 | Trinta dias. Aguente trinta dias. Na ponte. Depois disso, o chiado engole tudo.
 close emo=determinado env=rua | Trinta dias. Você não sabe quem é ela. Mas é a única coisa que você tem.
-anda env=rua | Você volta até o carro capotado. Procura documentos, um celular, qualquer coisa. O porta-luvas está vazio. Nem a placa do carro existe mais.
+anda env=rua x=carro_capotado@1500 | Você volta até o carro capotado. Procura documentos, um celular, qualquer coisa. O porta-luvas está vazio. Nem a placa do carro existe mais.
 close emo=confuso env=rua | Você tenta lembrar do próprio sobrenome. Ele está na ponta da língua. E não vem.
 paisagem env=lanchonete_fora | No fim da rua, uma lanchonete. Bela Vista. A porta está aberta e as luzes, apagadas.
 anda env=lanchonete | Lá dentro, café frio nas xícaras. Pratos pela metade. Um jornal no balcão com a data de hoje.
@@ -59,9 +66,9 @@ regra n=3 icone=telefone texto="Nunca responda quando a cidade chamar seu nome" 
 
 ## DIA 3
 titulo dia=3 hora=10h40 | Dia três. Dez e quarenta.
-anda env=rua | Você está atravessando o estacionamento do mercado quando ouve um choro. Baixinho. De criança.
+anda env=rua x=mercado | Você está atravessando o estacionamento do mercado quando ouve um choro. Baixinho. De criança.
 close emo=alerta env=rua | Pode ser a cidade de novo. Pode ser uma armadilha. O rádio está quieto.
-paisagem env=rua carro_lia=1 | Dentro de um carro, encolhida no banco de trás, uma menina de capa de chuva amarela. Uns dez anos.
+paisagem env=rua carro_lia=1 x=mercado@700 | Dentro de um carro, encolhida no banco de trás, uma menina de capa de chuva amarela. Uns dez anos.
 dialogo env=rua com=lia fala=lia | Ela se chama Lia. Disse que a mãe trabalha no hospital Santa Clara e saiu para o plantão na noite em que a neblina chegou. Nunca mais voltou.
 dialogo env=rua com=lia fala=heroi | Você diz que vai ajudar a encontrar a mãe dela. Você não sabe se é verdade. Mas ela para de chorar.
 dialogo env=rua com=lia fala=lia | Ela pergunta o seu nome. E você percebe, com um frio na barriga, que não lembra. Você diz qualquer coisa. Ela aceita.
@@ -71,7 +78,7 @@ close emo=triste env=lanchonete | Agora vocês são dois. E a comida, que já er
 
 ## DIA 4
 titulo dia=4 hora=09h15 | Dia quatro.
-anda env=rua com=lia | Vocês voltam ao mercado por comida. As prateleiras estão quase vazias, mas no depósito ainda tem enlatados.
+anda env=rua com=lia x=mercado | Vocês voltam ao mercado por comida. As prateleiras estão quase vazias, mas no depósito ainda tem enlatados.
 objeto obj=radio chiado=1 | O rádio dá um estalo. Depois outro. Rápido. Algo vem rápido.
 monstro m=cao env=rua modo=revela chiado=2 | Cachorros. Ou o que sobrou deles. Sem pele, só músculo vermelho e dentes, correndo em bando.
 corre env=rua m=cao com=lia chiado=2 | Você pega a Lia pela mão e corre. Três quarteirões. Os pulmões queimando. Eles ganhando terreno a cada passo.
@@ -91,8 +98,8 @@ objeto obj=radio chiado=0 | E o rádio, quando ninguém está perto, faz um som 
 
 ## DIA 6
 titulo dia=6 hora=11h30 | Dia seis. Onze e meia.
-anda env=rua com=lia | Na frente da delegacia, um homem fardado está sentado na calçada, fumando o último cigarro do maço.
-dialogo env=rua com=teo fala=teo | Teodoro. Policial da cidade há vinte anos. Ele tem um revólver e seis balas. E ele não gosta de você.
+anda env=rua com=lia x=delegacia | Na frente da delegacia, um homem fardado está sentado na calçada, fumando o último cigarro do maço.
+dialogo env=rua com=teo fala=teo x=delegacia | Teodoro. Policial da cidade há vinte anos. Ele tem um revólver e seis balas. E ele não gosta de você.
 dialogo env=rua com=teo fala=teo | Ninguém sai daqui, ele diz. A ponte caiu na primeira noite. Eu vi.
 dialogo env=rua com=teo fala=teo | Ele conta que tentou atravessar de carro. A ponte simplesmente não estava mais lá. Só a neblina, e um barulho de metal lá embaixo.
 close emo=alerta env=rua com=teo | Ele mostra o rádio da viatura. Mudo. Desde a primeira noite. Mas, quando você aproxima o seu rádio de bolso, os dois começam a chiar juntos.
@@ -137,10 +144,10 @@ objeto obj=caderno texto="DIA 10/Voadores: ficar PARADO/Bilhete: hospital, Ala C
 
 ## DIA 11
 titulo dia=11 hora=15h00 | Dia onze.
-anda env=rua com=teo | Você e Teodoro saem para buscar remédio na farmácia. O rádio fica mudo o caminho inteiro. Silêncio demais.
+anda env=rua com=teo x=farmacia | Você e Teodoro saem para buscar remédio na farmácia. O rádio fica mudo o caminho inteiro. Silêncio demais.
 monstro m=cao env=rua modo=ataca chiado=2 | Os cães estavam esperando. Sem chiado. Sem aviso. Teodoro atira duas vezes. Um deles crava os dentes na perna dele.
 close emo=medo env=rua com=teo | Você bate com o cano de ferro na cabeça do bicho até ele soltar. Uma vez. Duas. Três. Você nunca tinha batido em nada na vida.
-corre env=rua m=cao com=teo chiado=2 | Você arrasta Teodoro até a farmácia. Ele sangra muito. Você amarra a perna dele com o próprio cinto.
+corre env=rua m=cao com=teo chiado=2 x=farmacia@1700 | Você arrasta Teodoro até a farmácia. Ele sangra muito. Você amarra a perna dele com o próprio cinto.
 objeto obj=caderno texto="DIA 11/O rádio NÃO avisou/Teodoro ferido/Balas: 4/Faltam 19 dias" | O rádio não avisou. Pela primeira vez, ele não avisou. Você escreve isso três vezes no caderno, sublinhado.
 
 ## DIA 12
@@ -149,11 +156,11 @@ close emo=triste env=lanchonete com=teo | A perna do Teodoro incha. Ele diz que 
 close emo=triste env=lanchonete com=lia | A Lia troca o curativo dele com cuidado. Diz que viu a mãe fazendo isso mil vezes.
 dialogo env=lanchonete com=teo fala=teo | Pela primeira vez, Teodoro conta alguma coisa. Ele tinha uma filha. Ela foi embora da cidade anos atrás. Ele nunca foi visitar.
 close emo=triste env=lanchonete com=teo | Ele diz que, se sair daqui, a primeira coisa que vai fazer é bater na porta dela. Você finge que não viu ele limpar os olhos.
-anda env=rua | De noite, você sai sozinho até a farmácia da esquina, atrás de qualquer coisa para a febre dele. Volta com aspirina vencida e duas barras de cereal.
+anda env=rua_sombra x=farmacia | De noite, você sai sozinho até a farmácia da esquina, atrás de qualquer coisa para a febre dele. Volta com aspirina vencida e duas barras de cereal.
 
 ## DIA 13
 titulo dia=13 hora=17h30 | Dia treze. Cinco e meia da tarde.
-paisagem env=rua | Vocês estão voltando da caixa d'água quando escutam. Um som de metal sendo arrastado no asfalto. Lento. Pesado.
+paisagem env=rua x=caixa_agua | Vocês estão voltando da caixa d'água quando escutam. Um som de metal sendo arrastado no asfalto. Lento. Pesado.
 objeto obj=radio chiado=3 | O rádio não chia. Ele grita.
 monstro m=carrasco env=rua modo=revela chiado=3 | Ele aparece na neblina. Mais de dois metros de altura. A cabeça presa dentro de uma gaiola de ferro enferrujada. Arrastando uma lâmina do tamanho de uma porta.
 esconde env=rua obj=carro m=carrasco chiado=3 | Vocês se jogam atrás de um carro. Do outro lado da rua, um sobrevivente que vocês nunca tinham visto começa a correr.
@@ -212,8 +219,8 @@ objeto obj=caderno texto="DIA 18/Ficha: LIA M., 12 anos atrás/Óbito riscado/N�
 titulo dia=19 hora=10h00 | Dia dezenove.
 anda env=rua com=lia mochila=1 | A volta para a lanchonete é tranquila demais. A neblina está mais fina. O rádio, quieto.
 close emo=alerta env=rua | Fácil demais. Em Silent Hill, quando está fácil demais, é porque a cidade está guardando alguma coisa.
-paisagem env=rua | No caminho, vocês passam pela igreja. As portas estão abertas, e lá dentro, velas acesas. Velas novas.
-close emo=alerta env=rua | Alguém acendeu aquelas velas hoje. Você não entra. A Lia quer entrar. Você puxa ela pela mão e segue em frente.
+paisagem env=rua x=igreja | No caminho, vocês passam pela igreja. As portas estão abertas, e lá dentro, velas acesas. Velas novas.
+close emo=alerta env=rua x=igreja@1300 | Alguém acendeu aquelas velas hoje. Você não entra. A Lia quer entrar. Você puxa ela pela mão e segue em frente.
 
 ## DIA 20
 titulo dia=20 hora=21h00 | Dia vinte.
@@ -244,7 +251,7 @@ mapa foco=lago | Sem a lanchonete, vocês precisam de um abrigo novo. O mapa mos
 anda env=rua com=lia mochila=1 | Vocês atravessam a cidade em silêncio, de lado, desviando de cada som. Vocês já são parte da neblina.
 monstro m=rastejante env=rua modo=anda chiado=1 | Num cruzamento, três rastejantes. Parados. Balançando de um lado para o outro, como se estivessem dormindo em pé.
 esconde env=rua obj=carro m=rastejante chiado=2 | Vocês contornam pelo estacionamento, de carro em carro. Leva uma hora para andar cem metros. Mas ninguém acorda.
-paisagem env=rua | No fim da tarde, vocês dormem dentro de um ônibus escolar abandonado. A Lia escolhe o último banco. Diz que era o lugar dela.
+paisagem env=rua x=onibus | No fim da tarde, vocês dormem dentro de um ônibus escolar abandonado. A Lia escolhe o último banco. Diz que era o lugar dela.
 close emo=confuso env=rua com=lia | Você pergunta qual escola. Ela diz Midwich. Você lembra do relógio parado. Do quadro negro. Ela não deveria lembrar de um ônibus que não passa há doze anos.
 
 ## DIA 24
@@ -256,10 +263,10 @@ close emo=alerta env=lago | Você olha para o outro lado do lago. A neblina se a
 
 ## DIA 25
 titulo dia=25 hora=16h10 | Dia vinte e cinco.
-anda env=lago com=lia | Vocês acham um barco a remo no píer. Atravessar o lago corta dois dias de caminhada até a ponte.
+anda env=lago com=lia x=barco@1300 | Vocês acham um barco a remo no píer. Atravessar o lago corta dois dias de caminhada até a ponte.
 monstro m=voador env=lago modo=revela chiado=2 | No meio do lago, os gritos. Dois voadores. Talvez três.
-close emo=alerta env=lago | Regra número quatro. Você para de remar. Vocês deitam no fundo do barco. Imóveis.
-paisagem env=lago voadores=1 | O barco fica à deriva por uma hora inteira. Os voadores passam tão baixo que você sente o vento das asas.
+close emo=alerta env=lago x=barco@900 | Regra número quatro. Você para de remar. Vocês deitam no fundo do barco. Imóveis.
+paisagem env=lago voadores=1 x=barco | O barco fica à deriva por uma hora inteira. Os voadores passam tão baixo que você sente o vento das asas.
 close emo=medo env=lago com=lia | A Lia aperta os olhos. Uma lágrima escorre. Ela não se mexe. Você nunca viu ninguém tão corajoso.
 close emo=alivio env=lago com=lia | Quando eles vão embora, a correnteza já levou vocês para a outra margem. O lago ajudou. Ou a cidade quis assim.
 
@@ -293,7 +300,7 @@ mapa foco=ponte | A ponte fica a dois quilômetros do hotel. Vocês decidem ir h
 anda env=rua com=lia mochila=1 | A neblina está grossa como nunca. O rádio chia sem parar. Baixo. Constante. Como uma respiração.
 paisagem env=rua | Faltando quinhentos metros, você escuta. Metal arrastando.
 monstro m=carrasco env=rua modo=revela chiado=3 | O Carrasco está parado no meio da estrada. Entre vocês e a ponte. Como se soubesse.
-esconde env=rua obj=carro m=carrasco chiado=3 | Regra número cinco. Não corra. Vocês andam de lado, devagar, até uma cabine de pedágio abandonada.
+esconde env=rua obj=carro m=carrasco chiado=3 x=cabine@1500 | Regra número cinco. Não corra. Vocês andam de lado, devagar, até uma cabine de pedágio abandonada.
 monstro m=carrasco env=rua modo=anda chiado=3 | Ele vira a gaiola de ferro na direção de vocês. Devagar. E dá um passo. Depois outro. E para.
 close emo=medo env=rua com=lia | Ele não vai embora. Ele fica ali a noite inteira, de frente para a cabine. Esperando.
 close emo=triste env=rua com=lia | No escuro, a Lia pergunta se você vai lembrar dela quando sair daqui. Você diz que ela vai sair junto. Ela não responde.
@@ -304,7 +311,7 @@ titulo dia=30 hora=05h55 | Dia trinta. Cinco e cinquenta e cinco da manhã.
 sirene | A sirene toca. Pela última vez.
 paisagem env=rua_outro | O mundo vira ferrugem. O Carrasco levanta a lâmina e começa a andar até a cabine.
 close emo=determinado env=rua_outro | Você tem uma escolha. Se esconder e esperar. Ou correr para a ponte. Correr. Que é exatamente o que a regra cinco proíbe.
-corre env=rua_outro com=lia m=carrasco chiado=3 | Vocês correm. A lâmina arranca a porta da cabine atrás de vocês. Quatrocentos metros. Trezentos. Duzentos.
+corre env=rua_outro com=lia m=carrasco chiado=3 x=cabine@200 | Vocês correm. A lâmina arranca a porta da cabine atrás de vocês. Quatrocentos metros. Trezentos. Duzentos.
 paisagem env=ponte | A ponte aparece na neblina. Inteira. Teodoro estava errado. Ou a cidade mostrou a ele uma ponte caída.
 corre env=ponte com=lia m=carrasco chiado=3 | Cem metros. O metal arrastando cada vez mais perto. Cinquenta.
 close emo=determinado env=ponte com=lia | A Lia tropeça. Você não pensa. Pega ela no colo e continua correndo. Regra da Lia. Ninguém fica para trás.

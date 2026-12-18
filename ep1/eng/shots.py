@@ -29,6 +29,7 @@ def paisagem(c, t, d, p, ctx):
     camx = ctx['camx0'] + 40 * t
     c.save(); zoom(c, lerp(1.0, 1.07, ease(k)), W * .5, H * .55)
     env_draw(c, env, t, camx, 1)
+    extras(c, p, t, camx - ctx['camx0'], is_outro(env))
     if p.get('placa'): sign_welcome(c, 1250 - 40 * t, GY - 10)
     if p.get('orelhao'): phone_booth(c, 1180 - 40 * t, GY - 20, ring=1.0, t=t)
     if p.get('carro_lia'):
@@ -63,6 +64,7 @@ def anda(c, t, d, p, ctx, run=False):
     camx = ctx['camx0'] + v * walk_t - (sx - x0)
     c.save(); zoom(c, lerp(1.0, 1.05, ease(k)), sx, GY - 250)
     env_draw(c, env, t, camx, 1)
+    extras(c, p, t, camx - ctx['camx0'], is_outro(env))
     if p.get('placa'): sign_welcome(c, 1700 - (camx - ctx['camx0']), GY - 10)
     com = p.get('com')
     hero_mode = 'idle' if (olha and t > t_stop) else mode
@@ -97,7 +99,7 @@ def close(c, t, d, p, ctx):
     env = p.get('env', 'rua'); k = t / d; com = p.get('com')
     camx = ctx['camx0'] + 15 * t
     c.save(); zoom(c, lerp(1.0, 1.08, ease(k)), W / 2, H * .45)
-    c.save(); zoom(c, 1.25, W / 2, H / 2); env_draw(c, env, t, camx, 1); c.restore()
+    c.save(); zoom(c, 1.25, W / 2, H / 2); env_draw(c, env, t, camx, 1); extras(c, p, t, camx - ctx['camx0'], is_outro(env)); c.restore()
     c.set_source_rgba(*ENV_FOG.get(env, (.8, .8, .8)), .38 if not is_outro(env) else .2); c.paint()
     c.set_source_rgba(0, 0, 0, .18); c.paint()
     emo = p.get('emo', 'normal')
@@ -119,7 +121,7 @@ def dialogo(c, t, d, p, ctx):
     camx = ctx['camx0'] + 10 * t
     focus = 700 if fala == 'heroi' else 1220
     c.save(); zoom(c, lerp(1.0, 1.1, ease(k)), lerp(W / 2, focus, ease(k)), H * .5)
-    c.save(); zoom(c, 1.15, W / 2, H / 2); env_draw(c, env, t, camx, 1); c.restore()
+    c.save(); zoom(c, 1.15, W / 2, H / 2); env_draw(c, env, t, camx, 1); extras(c, p, t, camx - ctx['camx0'], is_outro(env)); c.restore()
     c.set_source_rgba(*ENV_FOG.get(env, (.8, .8, .8)), .25 if not is_outro(env) else .12); c.paint()
     oy = H - 40 + (-20 if com == 'lia' else 0)
     C.draw(c, com, 1240, oy, 2.2 if com != 'lia' else 2.5, t + .4, facing=-1, emo='fala' if fala != 'heroi' else ('triste' if com == 'lia' else 'determinado'),
@@ -190,6 +192,7 @@ def esconde(c, t, d, p, ctx):
     camx = ctx['camx0']
     c.save(); zoom(c, lerp(1.0, 1.1, ease(k)), 700, GY - 220)
     env_draw(c, env, t, camx, 1)
+    extras(c, p, t, 0, is_outro(env))
     # monstro passando ao fundo (mais longe = menor e mais apagado)
     if m and obj != 'porta':
         if sai: mx = lerp(1250, 2300, ease(k))
@@ -536,3 +539,44 @@ def objeto(c, t, d, p, ctx):
 
 SHOTS = dict(paisagem=paisagem, anda=anda, corre=corre, close=close, dialogo=dialogo, monstro=monstro, esconde=esconde,
              lanterna=lanterna, sirene=sirene, titulo=titulo, regra=regra, mapa=mapa, objeto=objeto)
+
+# ------------------------------------------------------------------ OBJETOS CITADOS NA NARRAÇÃO
+import detail as D
+
+def extras(c, p, t, scroll, outro=False):
+    """p['x'] = 'item[@x],item...'. scroll = quanto o chão andou desde o início do plano."""
+    if not p.get('x'): return
+    for it in p['x'].split(','):
+        name, _, pos = it.partition('@')
+        x0 = float(pos) if pos else {'carro_capotado': 1150, 'cartaz': 1150, 'onibus': 1250, 'cabine': 1300, 'barco': 1000}.get(name, 1250)
+        if name == 'carro_capotado': D.flipped_car_scene(c, x0 - scroll, GY + 60, t, 1.5)
+        elif name == 'carros': D.abandoned_cars(c, scroll, t, outro=outro)
+        elif name == 'cartaz': D.poster_window(c, x0 - scroll * .6, GY - 36, 1.0)
+        elif name == 'barco':
+            bx = x0 - scroll; by = 770 + math.sin(t * 1.3) * 6
+            c.set_source_rgb(*hr('#6a4a32')); c.move_to(bx - 230, by - 40); c.line_to(bx + 230, by - 40); c.line_to(bx + 170, by + 30); c.line_to(bx - 180, by + 30); c.close_path(); c.fill()
+            rect(c, bx - 230, by - 48, 460, 12, hx('#8a6a48')); c.set_source_rgb(.3, .22, .15); c.set_line_width(8); c.move_to(bx - 60, by - 40); c.line_to(bx - 200, by + 60); c.stroke()
+        elif name in ('onibus', 'cabine', 'orelhao', 'placa'): D.landmark(c, name, x0 - scroll, t, outro)
+        else: D.landmark(c, name, x0 - scroll * .6, t, outro)
+
+# ------------------------------------------------------------------ ACORDA (carro capotado)
+def acorda(c, t, d, p, ctx):
+    env = p.get('env', 'rua'); k = t / d; camx = ctx['camx0']
+    c.save(); zoom(c, lerp(1.12, 1.0, ease(k)), 820, GY - 180)
+    env_draw(c, env, t, camx, 1)
+    out = ease((t - d * .25) / (d * .35))      # rasteja para fora
+    up = ease((t - d * .6) / (d * .2))         # levanta
+    hxp = lerp(760, 470, out)
+    C.draw(c, 'heroi', hxp, GY + 70, 1.4, t, crouch=1 - up * .9, emo='confuso' if up < 1 else 'alerta',
+           look=-.4 + up * .3 + (math.sin(t * 1.3) * .4 if up >= 1 else 0), facing=-1)
+    D.flipped_car_scene(c, 920, GY + 70, t, 1.55)
+    env_front(c, env, t, camx, 1, amount=.6)
+    c.restore()
+    # olhos abrindo (pálpebras) no começo
+    o = ease((t - .15) / .5) if t < .9 else ease((t - 1.1) / .4)
+    if t < 1.5:
+        lid = (1 - o) * H / 2 if not (.65 < t < 1.1) else H / 2 * (1 - ease((1.1 - t) / .45))
+        rect(c, 0, 0, W, lid, (0, 0, 0, 1)); rect(c, 0, H - lid, W, lid, (0, 0, 0, 1))
+    vignette(c, .6)
+
+SHOTS['acorda'] = acorda

@@ -203,7 +203,17 @@ def ground_street(c, camx, outro, dark=1.0):
 def env_draw(c, env, t, camx=0.0, seed=1):
     """Fundo completo do cenário. camx = deslocamento da câmera (px)."""
     o = is_outro(env)
+    import detail as D
     if env in ('rua', 'rua_sombra', 'rua_outro', 'lanchonete_fora', 'hospital_fora'):
+        D.street(c, 'rua' if env in ('lanchonete_fora', 'hospital_fora') else env, t, camx, seed)
+        if env == 'lanchonete_fora': D.landmark(c, 'lanchonete', 980 - (camx - 2000) * .0, t)
+        if env == 'hospital_fora': D.landmark(c, 'hospital', 960, t)
+        return
+    if env in ('lanchonete', 'lanchonete_outro'):
+        D.diner(c, t, camx, o); return
+    if env in ('escola', 'hospital', 'hospital_outro', 'hotel'):
+        D.corridor(c, env, t, camx); return
+    if False:
         if o: sky(c, '#1a0a08', '#3b1510')
         elif env == 'rua_sombra': sky(c, '#4d4e55', '#76737a')
         else: sky(c, '#8b8d93', '#c6c3bf')
@@ -358,6 +368,8 @@ def env_front(c, env, t, camx=0.0, seed=1, amount=1.0):
     o = is_outro(env)
     fc = ENV_FOG.get(env, (.84, .84, .85))
     inside = env in ('lanchonete', 'escola', 'hospital', 'hotel')
+    if env in ('rua', 'rua_sombra', 'rua_outro') and amount >= .9:
+        import detail as D; D.street_foreground(c, env, t, camx, seed)
     if not inside:
         fog(c, t, GY + 40, (.45 if not o else .35) * amount, 22, seed + 2, col=fc, n=6, scale=1.2, camx=camx, par=1.1)
     if env in ('rua', 'rua_sombra', 'lanchonete_fora', 'hospital_fora', 'escola_telhado', 'ponte', 'lago'):
