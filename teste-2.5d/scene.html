@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+#ui{position:absolute;left:60px;bottom:56px;height:64px;width:390px;background:rgba(0,0,0,.45);border-left:8px solid #d94d40;
+font:32px "DejaVu Sans Mono",monospace;color:#ede6d9;line-height:64px;padding-left:20px;box-sizing:border-box}
+#dot{position:absolute;right:18px;top:25px;width:14px;height:14px;border-radius:7px;background:#d94d40}
+#fx{position:absolute;inset:0;pointer-events:none}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<canvas id="fx" width="960" height="540"></canvas>
+<div id="ui"><span id="uitxt"></span><div id="dot"></div></div>
+<script type="module">
+import * as THREE from 'three';
+const W = 1920, H = 1080, DUR = window.DUR || 14;
+const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+document.body.prepend(renderer.domElement);
+const FOG = 0x9a999b;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(FOG);
+scene.fog = new THREE.FogExp2(FOG, 0.055);
+const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 200);
+
+// seeded random
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const flat = c => new THREE.MeshLambertMaterial({color: c, flatShading: true});
+
+scene.add(new THREE.HemisphereLight(0xc9c6c2, 0x3a3532, 1.4));
+const sun = new THREE.DirectionalLight(0xe8e2da, 0.9); sun.position.set(-8, 20, 6); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, {left: -25, right: 25, top: 25, bottom: -25, far: 80});
+scene.add(sun);
+
+// rua e calçadas (rua ao longo do eixo -z)
+const road = new THREE.Mesh(new THREE.PlaneGeometry(9, 220), flat(0x3b3836)); road.rotation.x = -Math.PI / 2; road.position.z = -90; road.receiveShadow = true; scene.add(road);
+for (const s of [-1, 1]) {
+  const sw = new THREE.Mesh(new THREE.BoxGeometry(4, .25, 220), flat(0x6d6863)); sw.position.set(s * 6.5, .12, -90); sw.receiveShadow = true; scene.add(sw);
+}
+for (let z = 5; z > -200; z -= 6) { // faixa central tracejada
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(.18, 2.4), flat(0xb8a56a)); m.rotation.x = -Math.PI / 2; m.position.set(0, .01, z); scene.add(m);
+}
+// prédios low-poly
+const bcols = [0x7b6f66, 0x6e6a6b, 0x85786a, 0x5f5a58, 0x8a7f78, 0x6b6157];
+for (const s of [-1, 1]) {
+  for (let z = 10; z > -200;) {
+    const w = 5 + rnd() * 5, d = 6 + rnd() * 6, h = 4 + rnd() * 12;
+    const g = new THREE.Group();
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), flat(bcols[Math.floor(rnd() * bcols.length)]));
+    b.position.y = h / 2; b.castShadow = b.receiveShadow = true; g.add(b);
+    // janelas na face da rua
+    const wm = flat(0x2c2a2b);
+    for (let y = 2; y < h - 1; y += 2.6) for (let k = -d / 2 + 1.2; k < d / 2 - .8; k += 1.8) {
+      if (rnd() < .15) continue;
+      const win = new THREE.Mesh(new THREE.PlaneGeometry(.9, 1.3), wm);
+      win.position.set(-s * (w / 2 + .01), y, k); win.rotation.y = -s * Math.PI / 2; g.add(win);
+    }
+    if (rnd() < .4) { // telhado / caixa d'água
+      const r = new THREE.Mesh(new THREE.CylinderGeometry(.8, .8, 1.6, 7), flat(0x4f4a47)); r.position.set(0, h + .8, 0); g.add(r);
+    }
+    g.position.set(s * (8.5 + w / 2), 0, z - d / 2); scene.add(g);
+    z -= d + rnd() * 1.5;
+  }
+}
+// postes
+for (let z = 0; z > -200; z -= 16) for (const s of [-1, 1]) {
+  const p = new THREE.Mesh(new THREE.CylinderGeometry(.08, .1, 5, 6), flat(0x2e2c2b)); p.position.set(s * 4.9, 2.5, z + (s > 0 ? 8 : 0)); p.castShadow = true; scene.add(p);
+  const a = new THREE.Mesh(new THREE.BoxGeometry(1.2, .12, .12), flat(0x2e2c2b)); a.position.set(s * 4.4, 5, p.position.z); scene.add(a);
+}
+// carro abandonado
+const car = new THREE.Group();
+const body = new THREE.Mesh(new THREE.BoxGeometry(1.9, .7, 4.2), flat(0x5d6b74)); body.position.y = .65; car.add(body);
+const cab = new THREE.Mesh(new THREE.BoxGeometry(1.7, .6, 2.2), flat(0x4b5860)); cab.position.set(0, 1.3, -.2); car.add(cab);
+for (const [x, z] of [[-.95, 1.3], [.95, 1.3], [-.95, -1.3], [.95, -1.3]]) {
+  const wh = new THREE.Mesh(new THREE.CylinderGeometry(.38, .38, .3, 10), flat(0x151515)); wh.rotation.z = Math.PI / 2; wh.position.set(x, .38, z); car.add(wh);
+}
+car.traverse(o => o.castShadow = true); car.position.set(3, 0, -16); car.rotation.y = .35; scene.add(car);
+// placa enferrujada
+const signC = document.createElement('canvas'); signC.width = 512; signC.height = 160; const sg = signC.getContext('2d');
+sg.fillStyle = '#6e3d24'; sg.fillRect(0, 0, 512, 160); sg.fillStyle = '#8a5a3a'; sg.fillRect(12, 12, 488, 136);
+sg.fillStyle = 'rgba(70,30,15,.6)'; for (let i = 0; i < 14; i++) { sg.beginPath(); sg.arc(rnd() * 512, rnd() * 160, 4 + rnd() * 12, 0, 7); sg.fill(); }
+sg.fillStyle = '#f2e6d0'; sg.textAlign = 'center'; sg.font = 'bold 34px Inter'; sg.fillText('BEM-VINDO A', 256, 62); sg.font = 'bold 58px Inter'; sg.fillText('SILENT HILL', 256, 124);
+const sign = new THREE.Group();
+const board = new THREE.Mesh(new THREE.BoxGeometry(3.2, 1, .08), [flat(0x5a3220), flat(0x5a3220), flat(0x5a3220), flat(0x5a3220), new THREE.MeshLambertMaterial({map: new THREE.CanvasTexture(signC)}), flat(0x5a3220)]);
+board.position.y = 2.4; sign.add(board);
+for (const x of [-1.3, 1.3]) { const p = new THREE.Mesh(new THREE.BoxGeometry(.1, 2.4, .1), flat(0x3a332e)); p.position.set(x, 1.2, 0); sign.add(p); }
+sign.traverse(o => o.castShadow = true); sign.position.set(-5.6, .25, -6); sign.rotation.y = .5; scene.add(sign);
+
+// cinzas
+const N = 2500, ash = new Float32Array(N * 3), base = [];
+for (let i = 0; i < N; i++) base.push([(rnd() - .5) * 30, rnd() * 14, -rnd() * 60 + 8, rnd() * 6, .4 + rnd() * .6]);
+const ashG = new THREE.BufferGeometry(); ashG.setAttribute('position', new THREE.BufferAttribute(ash, 3));
+scene.add(new THREE.Points(ashG, new THREE.PointsMaterial({color: 0xd8d4cf, size: .045, transparent: true, opacity: .85})));
+
+// ---- personagens 2D (billboard com canvas redesenhado a cada quadro) ----
+function makeSprite(wpx, hpx, worldH) {
+  const c = document.createElement('canvas'); c.width = wpx; c.height = hpx;
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(worldH * wpx / hpx, worldH), new THREE.MeshBasicMaterial({map: tex, transparent: true, alphaTest: .05, fog: true}));
+  m.geometry.translate(0, worldH / 2, 0);
+  // sombra própria (disco) no chão
+  const sh = new THREE.Mesh(new THREE.CircleGeometry(.35, 16), new THREE.MeshBasicMaterial({color: 0, transparent: true, opacity: .35}));
+  sh.rotation.x = -Math.PI / 2; sh.position.y = .02;
+  const g = new THREE.Group(); g.add(m); g.add(sh); scene.add(g);
+  return {g, m, c, ctx: c.getContext('2d'), tex};
+}
+const hero = makeSprite(256, 512, 1.8);
+function drawHero(s, t, walk, facing, back = 0) {
+  const c = s.ctx; c.clearRect(0, 0, 256, 512); c.save(); c.translate(128, 500);
+  if (facing < 0) c.scale(-1, 1);
+  c.scale(1.45, 1.45); c.lineCap = c.lineJoin = 'round';
+  const ph = t * 7.5, bob = Math.abs(Math.sin(ph)) * 6 * walk, hip = -150;
+  for (const [sg, sh] of [[1, .8], [-1, 1]]) {
+    const a = Math.sin(ph) * .55 * walk * sg + .12 * sg * (1 - walk);
+    const kx = Math.sin(a) * 70, ky = hip - bob + Math.cos(a) * 70, fx = kx + Math.sin(a - .3 * walk) * 75, fy = Math.min(0, ky + 75);
+    c.strokeStyle = `rgb(${46 * sh},${48 * sh},${59 * sh})`; c.lineWidth = 26; c.beginPath(); c.moveTo(0, hip - bob); c.lineTo(kx, ky); c.lineTo(fx, fy); c.stroke();
+    c.fillStyle = '#1a1412'; c.beginPath(); c.arc(fx + 8, fy - 4, 11, 0, 7); c.fill();
+  }
+  const top = hip - 120 - bob;
+  c.fillStyle = '#b8863b'; c.beginPath(); c.moveTo(-32, hip - bob); c.lineTo(-36, top + 10); c.bezierCurveTo(-36, top - 8, 36, top - 8, 36, top + 10); c.lineTo(32, hip - bob); c.fill();
+  for (const [sg, sh] of [[1, .82], [-1, 1]]) {
+    const a = -Math.sin(ph) * .5 * walk * sg; const ex = Math.sin(a) * 55, ey = top + 20 + Math.cos(a) * 55, hx = ex + Math.sin(a * 1.2) * 50, hy = ey + Math.cos(a * 1.2) * 50;
+    c.strokeStyle = `rgb(${138 * sh},${98 * sh},${38 * sh})`; c.lineWidth = 20; c.beginPath(); c.moveTo(0, top + 18); c.lineTo(ex, ey); c.lineTo(hx, hy); c.stroke();
+    c.fillStyle = '#1a1a1f'; c.beginPath(); c.arc(hx, hy, 10, 0, 7); c.fill();
+  }
+  c.fillStyle = '#9e2b25'; c.fillRect(-30, top - 6, 60, 16); const tl = Math.sin(t * 3) * 6;
+  c.beginPath(); c.moveTo(18, top + 6); c.lineTo(30 + tl, top + 52); c.lineTo(14 + tl, top + 54); c.lineTo(6, top + 8); c.fill();
+  c.save(); c.translate(0, top - 50); c.rotate(Math.sin(t * 1.4) * .05);
+  c.fillStyle = '#1c1c21'; c.beginPath(); c.arc(0, 0, 50, 0, 7); c.fill();
+  c.strokeStyle = 'rgba(190,77,64,.8)'; c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 50, Math.PI * .9, Math.PI * 1.5); c.stroke();
+  if (back) { c.restore(); c.restore(); s.tex.needsUpdate = true; return; }
+  const bl = (t % 3.3) > .12 ? 1 : .1; c.fillStyle = '#f5f2eb';
+  for (const dx of [-14, 14]) { c.beginPath(); c.ellipse(10 + dx, -6, 7, 9 * bl, 0, 0, 7); c.fill(); }
+  c.strokeStyle = '#f5f2eb'; c.lineWidth = 4; c.beginPath(); c.moveTo(1, 20); c.lineTo(19, 19); c.stroke();
+  c.restore(); c.restore(); s.tex.needsUpdate = true;
+}
+const beast = makeSprite(256, 512, 2.4);
+function drawBeast(s, t) {
+  const c = s.ctx; c.clearRect(0, 0, 256, 512); c.save(); c.translate(128, 505); c.scale(1.05, 1.05); c.lineCap = 'round';
+  c.fillStyle = c.strokeStyle = '#29242a'; c.rotate(.18 + Math.sin(t * 1.9) * .05);
+  const ph = t * 3.2;
+  for (const sg of [1, -1]) { const a = Math.sin(ph) * .35 * sg; c.lineWidth = 14; c.beginPath(); c.moveTo(0, -170); c.lineTo(Math.sin(a) * 85, -85); c.lineTo(Math.sin(a) * 85 + 10 * sg, 0); c.stroke(); }
+  c.lineWidth = 42; c.beginPath(); c.moveTo(0, -170); c.bezierCurveTo(10, -240, -20, -290, 5, -340); c.stroke();
+  c.lineWidth = 11; c.beginPath(); c.moveTo(-5, -320); c.bezierCurveTo(-60, -280, -70, -200, -55, -120); c.stroke();
+  c.beginPath(); c.moveTo(10, -320); c.bezierCurveTo(40, -260, 60, -230, 85, -200 + Math.sin(t * 2) * 15); c.stroke();
+  const jerk = (t % 1.7) < .25 ? Math.sin(t * 23) : 0;
+  c.save(); c.translate(10, -370); c.rotate(-.9 + jerk * .35); c.scale(1, 1.35); c.beginPath(); c.arc(0, 0, 30, 0, 7); c.fill(); c.restore();
+  c.restore(); s.tex.needsUpdate = true;
+}
+
+// ---- grão + vinheta (2D por cima) ----
+const fx = document.getElementById('fx').getContext('2d');
+const grains = []; for (let k = 0; k < 6; k++) { const im = fx.createImageData(960, 540); for (let i = 0; i < im.data.length; i += 4) { const v = rnd() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 18; } grains.push(im); }
+document.getElementById('fx').style.width = '1920px'; document.getElementById('fx').style.height = '1080px';
+const ease = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const nz = (t, s = 0) => Math.sin(t * 1.3 + s) * .5 + Math.sin(t * 2.7 + s * 2) * .3 + Math.sin(t * 5.1 + s * 3) * .2;
+
+window.renderAt = (t, f) => {
+  // herói caminha pela rua (-z)
+  const hz = -2 - t * 1.25, hx = -1.2;
+  hero.g.position.set(hx, 0, hz);
+  // criatura aparece ao fundo no final
+  const bt = ease((t - (DUR - 5)) / 3);
+  beast.g.position.set(1.4 + Math.sin(t * .7) * .3, 0, hz - 17 + bt * 3); beast.g.visible = t > DUR - 5.5;
+  // câmera: começa lateral baixa, gira para trás do personagem, sobe e o segue (trajeto de grua)
+  const k = ease(t / (DUR - 1));
+  const ang = lerp(Math.PI * .52, Math.PI * .06, k);          // ângulo ao redor do herói
+  const dist = lerp(5.2, 6.5, k), hgt = lerp(1.0, 2.6, k);
+  const cx = hx + Math.sin(ang) * dist + nz(t * .6) * .06, cz = hz + Math.cos(ang) * dist, cy = hgt + nz(t * .5, 4) * .05;
+  camera.position.set(cx, cy, cz);
+  camera.lookAt(hx + lerp(0, .3, k), lerp(1.1, 1.4, k), hz - lerp(0, 4, k));
+  camera.rotation.z += nz(t * .4, 9) * .006;
+  // sprites sempre de frente para a câmera (somente no eixo Y)
+  for (const s of [hero, beast]) s.m.rotation.y = Math.atan2(camera.position.x - s.g.position.x, camera.position.z - s.g.position.z);
+  // lado da caminhada visto pela câmera -> espelha o boneco
+  const side = Math.sin(ang) > .25 ? -1 : 1;
+  drawHero(hero, t, 1, side, Math.sin(ang) < .3 ? 1 : 0); drawBeast(beast, t);
+  // cinzas
+  for (let i = 0; i < N; i++) {
+    const b = base[i]; ash[i * 3] = b[0] + Math.sin(t * .8 + b[3]) * .4; ash[i * 3 + 1] = ((b[1] - t * b[4]) % 14 + 14) % 14; ash[i * 3 + 2] = b[2] + hz + 2;
+  }
+  ashG.attributes.position.needsUpdate = true;
+  renderer.render(scene, camera);
+  // overlay
+  fx.clearRect(0, 0, 960, 540); fx.putImageData(grains[f % 6], 0, 0);
+  const g = fx.createRadialGradient(480, 270, 190, 480, 270, 720); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.65)');
+  fx.fillStyle = g; fx.fillRect(0, 0, 960, 540);
+  const fade = Math.max(1 - ease(t / 1.2), ease((t - (DUR - 1)) / .9));
+  if (fade > 0) { fx.fillStyle = `rgba(0,0,0,${fade})`; fx.fillRect(0, 0, 960, 540); }
+  const s = 'DIA 01  ·  07h18'; document.getElementById('uitxt').textContent = s.slice(0, Math.min(s.length, Math.floor(t * 22) + 1));
+  document.getElementById('dot').style.opacity = (Math.floor(f / 15) % 2) ? 0 : 1;
+};
+window.ready = true;
+</script></body></html>
