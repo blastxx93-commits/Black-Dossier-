@@ -354,5 +354,5 @@ if __name__ == '__main__':
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(OUT, 'video.mp4')], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(OUT, 'video.mp4'), '-i', os.path.join(OUT, 'trilha.wav'),
                         '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest',
-                        os.path.join(OUT, 'episodio1_silent_hill.mp4')], check=True)
+                        os.path.join(OUT, 'episodio2_the_last_of_us.mp4')], check=True)
         print('final ok')
