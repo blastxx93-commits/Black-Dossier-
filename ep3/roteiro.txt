@@ -1,0 +1,296 @@
+# EPISÓDIO 3 — SOBREVIVI 30 DIAS NO ROUND 6
+# Formato: tipo chave=valor ... | narração
+# Cenários: rua_sp, dormitorio, dormitorio_noite, arena, escadas, refeitorio, cabo, vila, cadeiras, labirinto, ponte_vidro, sala_vip, quadra
+# Monstros: guarda, boneca, lider   |   Companheiros: zeze, kaua
+
+## GANCHO
+monstro m=boneca env=arena modo=revela | Batatinha frita, um, dois, três. Quando essa boneca virar a cabeça, se você mexer um dedo, você está fora do jogo. Para sempre.
+corre env=arena m=guarda | Trezentos jogadores. Seis jogos. Trinta dias. E só um sai daqui.
+objeto obj=placar valor=30 | O prêmio? Trinta milhões de reais, caindo numa esfera de vidro em cima da sua cama. A cada eliminado, mais dinheiro.
+monstro m=guarda env=escadas modo=anda | Guardas de máscara, que não falam, não sentem e não erram.
+lanterna env=dormitorio_noite m=guarda | E o jogo mais perigoso nem está na lista. Ele começa à noite, quando as luzes do dormitório se apagam.
+close emo=medo env=dormitorio | Trinta dias jogando brincadeira de criança. Valendo a vida.
+close emo=determinado env=arena | Você acha que sobreviveria? Então presta atenção em cada regra. Porque eu só vou explicar uma vez.
+
+## DIA 1
+titulo dia=1 hora=19h40 | Dia um. Sete e quarenta da noite.
+paisagem env=rua_sp | São Paulo. Estação de metrô lotada. Você está devendo três meses de aluguel e acabou de perder o emprego.
+close emo=triste env=rua_sp | No celular, três mensagens. O dono do apartamento. O banco. E a sua mãe, perguntando se você está comendo direito. Você responde só a dela. Mentindo.
+anda env=rua_sp | Um homem de terno cinza para do seu lado na plataforma. Sorriso calmo. Uma maleta.
+dialogo env=rua_sp com=recrutador fala=recrutador | Ele pergunta se você quer jogar par ou ímpar. Se você ganhar, ganha cem reais. Se perder, leva um tapa.
+close emo=confuso env=rua_sp | Você acha que é piada. Mas cem reais pagam a sua semana. Você joga.
+objeto obj=cartao | Você perde quatro vezes. Ganha na quinta. Ele te entrega a nota de cem e um cartão. De um lado, um círculo, um triângulo e um quadrado. Do outro, um telefone.
+close emo=determinado env=rua_sp | Naquela noite, olhando para a conta de luz vencida, você liga.
+paisagem env=rua_sp x=van | Uma van preta te busca numa esquina vazia. Lá dentro, um gás doce. E depois, nada.
+close emo=medo env=rua_sp | Antes de apagar, você vê um guarda de máscara rosa no banco da frente. E escuta uma voz calma dizendo: jogador duzentos e dezoito confirmado.
+
+## DIA 2
+titulo dia=2 hora=07h00 | Dia dois. Sete da manhã.
+paisagem env=dormitorio | Você acorda num galpão gigante. Camas de ferro empilhadas até o teto, como uma prateleira de gente. Trezentas pessoas de agasalho verde, todas com um número no peito.
+objeto obj=numero valor=218 | O seu número é duzentos e dezoito.
+close emo=confuso env=dormitorio | Ninguém sabe como chegou. Todo mundo deve alguma coisa. Para o banco, para agiota, para a família.
+close emo=alerta env=dormitorio | Você procura o celular. Não está. A carteira, também não. Até o seu relógio sumiu. Só sobrou o que você tem no corpo. E o número no peito.
+monstro m=guarda env=dormitorio modo=anda | Uma porta se abre. Entram guardas de macacão rosa e máscara preta. Nas máscaras, os mesmos símbolos do cartão. Círculo. Triângulo. Quadrado.
+dialogo env=dormitorio com=guarda fala=guarda | Uma voz pelo alto-falante explica. Vocês vão participar de seis jogos. Quem vencer os seis leva o prêmio. Quem não vencer, é eliminado.
+dialogo env=dormitorio com=zeze fala=zeze | Ao seu lado, uma senhora de cabelo branco, tricotando com dois lápis. Dona Zezé, número quarenta e quatro. Ela diz: eliminado é uma palavra bonita, né, meu filho?
+dialogo env=dormitorio com=kaua fala=kaua | E do outro lado, um motoboy de vinte anos, falando sem parar. Kauá, número cento e três. Ele já calculou que, dividido por trezentos, dá cem mil pra cada. Ele ainda não entendeu.
+anda env=escadas | Os guardas levam todo mundo em fila por escadas coloridas que sobem e descem sem fazer sentido. Rosa, amarelo, azul. Como um desenho de criança.
+close emo=alerta env=escadas com=kaua | O Kauá tenta puxar conversa com um guarda. Pergunta onde fica o banheiro, se tem wi-fi, se o almoço tá incluso. O guarda não vira a cabeça. Nem um milímetro.
+paisagem env=arena | E então uma porta enorme se abre. Um campo de areia. Um céu pintado na parede. E lá no fundo, de costas, uma boneca de cinco metros de altura.
+objeto obj=regra_jogo texto="BATATINHA FRITA 1, 2, 3" | Primeiro jogo. Batatinha frita, um, dois, três. Você conhece. Todo mundo conhece.
+close emo=alerta env=arena com=zeze | A Dona Zezé guarda os lápis de tricô no bolso do agasalho e sussurra: devagar se vai ao longe, meu filho. Você ainda não sabe o quanto ela está certa.
+close emo=alivio env=arena com=kaua | O Kauá ri. Diz que era campeão disso na escola. Muita gente ri junto.
+monstro m=boneca env=arena modo=revela | A boneca canta. Batatinha frita, um, dois, três. E vira a cabeça. Os olhos dela acendem, varrendo o campo de um lado para o outro.
+close emo=medo env=arena | Um homem na frente tropeça. Mexe o pé. A boneca para os olhos nele.
+paisagem env=arena x=tiro | Você ouve um estalo seco. E o homem cai. Não levanta mais.
+close emo=confuso env=arena com=zeze | A Dona Zezé ajeita os óculos e diz bem baixinho, sem mexer a boca: não olha pra trás, meu filho. Olha só pra frente.
+close emo=medo env=arena com=kaua | Por um segundo, ninguém entende. E aí todo mundo entende ao mesmo tempo.
+corre env=arena m=guarda | Metade do campo sai correndo para a porta. A boneca vira. Estalos. Dezenas de estalos.
+close emo=determinado env=arena | Você não corre. Você fica parado como uma estátua, com o coração batendo na garganta. A boneca vira para a parede de novo.
+close emo=medo env=arena | Do seu lado, um homem tenta se esconder atrás de outro jogador. A boneca vira. Os dois caem juntos. Você sente o vento do estalo passar perto do seu rosto.
+regra n=1 icone=boneca texto="Quando ela olhar, não exista." | Regra número um. Quando ela olhar, você não existe. Não pisca. Não respira. Não treme.
+anda env=arena devagar=1 com=zeze | Batatinha frita, um, dois, três. Passo. Estátua. Passo. Estátua. A Dona Zezé anda do seu lado, devagar, firme, sem tremer nem um pouco.
+close emo=medo env=arena | Faltando dez segundos, você ainda está a vinte metros da linha. A boneca canta mais rápido agora.
+corre env=arena m=boneca com=kaua | Você corre os últimos metros. Na última virada, você se joga na linha. Os olhos da boneca passam por cima de você.
+close emo=alivio env=arena com=kaua | Você cruza a linha. O Kauá cruza. A Dona Zezé cruza, ajeitando os óculos. Atrás de vocês, o tempo acaba.
+objeto obj=placar valor=13 | De volta ao dormitório, a esfera de vidro no teto se enche de dinheiro. Treze milhões. Cento e trinta e um eliminados.
+close emo=medo env=dormitorio | Naquela noite, ninguém dorme. Alguém chora no andar de cima da pilha de camas. Alguém reza. E alguém, lá no fundo, ri. Olhando para a esfera.
+
+## DIA 3
+titulo dia=3 hora=09h00 | Dia três.
+paisagem env=dormitorio | O dormitório está em silêncio. Camas vazias por todo lado. Ninguém tem coragem de olhar para elas.
+regra n=2 icone=urna texto="Se a maioria votar, o jogo para." | Regra número dois, impressa no contrato que todo mundo assinou sem ler. Se a maioria votar para sair, o jogo acaba. E todo mundo volta pra casa.
+objeto obj=urna | Os guardas trazem uma urna. Luzes azuis e vermelhas. Um botão para ficar. Outro para sair.
+close emo=alerta env=dormitorio | Cada voto acende uma luz. Ficar. Sair. Sair. Ficar. O placar empata. Cento e quatorze a cento e quatorze.
+dialogo env=dormitorio com=zeze fala=zeze | O último voto é da Dona Zezé. Ela levanta devagar. Olha para a esfera cheia de dinheiro. E aperta: sair.
+close emo=alivio env=dormitorio com=kaua | O dormitório explode em gritos. Alguns de alegria. Outros de raiva. Um homem chuta a urna. Os guardas abrem a porta. E todo mundo sai, em fila, de olhos vendados.
+paisagem env=rua_sp | E vocês voltam para casa. Para a mesma dívida. O mesmo aluguel. A mesma vida.
+
+## DIA 4
+titulo dia=4 hora=21h00 | Dia quatro.
+close emo=triste env=rua_sp | Você passa dois dias em casa. O telefone toca de agiota de cinco em cinco minutos. Você não atende.
+paisagem env=rua_sp | Você vai até a casa da sua mãe. Ela faz café, pergunta do emprego. Você diz que está tudo bem. No banheiro, você vê a conta do remédio dela, vencida, presa na geladeira com um ímã.
+objeto obj=cartao | No terceiro dia, você olha o cartão de novo. O círculo. O triângulo. O quadrado.
+close emo=determinado env=rua_sp | E você liga de novo. Igual a outros cento e oitenta e sete.
+paisagem env=dormitorio | Na manhã seguinte, o dormitório está quase cheio de novo. A Dona Zezé está lá, tricotando. O Kauá também. Ninguém pergunta por que ninguém voltou para casa.
+dialogo env=dormitorio com=kaua fala=kaua | O Kauá vê você e abre um sorriso enorme. Diz que sabia que você voltava. Que ninguém volta pra vida lá fora depois de ver aquela esfera.
+
+## DIA 5
+titulo dia=5 hora=12h00 | Dia cinco.
+paisagem env=refeitorio | Almoço: um ovo cozido e uma garrafa de refrigerante. Por pessoa. Para trezentos.
+close emo=alerta env=refeitorio | Você percebe que alguns jogadores estão guardando a comida. E outros estão olhando para quem guarda.
+monstro m=guarda env=refeitorio modo=anda | Um jogador grandalhão arranca o ovo da mão de um velho. Os guardas olham. E não fazem nada. As regras do jogo não falam de ovo.
+dialogo env=refeitorio com=kaua fala=kaua | O Kauá chega perto e sussurra. O próximo jogo é em equipe, ele ouviu um guarda falando. A gente precisa de gente forte.
+dialogo env=refeitorio com=zeze fala=zeze | A Dona Zezé sorri. Diz que força não é tudo. Que no tempo dela, cabo de guerra se ganhava com a cabeça.
+close emo=determinado env=refeitorio | Vocês juntam um time de dez. Três mulheres, um senhor de setenta anos, um estudante magrelo. Os outros times riem de vocês.
+close emo=alerta env=dormitorio | Naquela noite, a Dona Zezé ensina o time inteiro a deitar o corpo para trás e travar os pés. Vocês treinam com um lençol enrolado no lugar da corda. Os outros times riem ainda mais.
+
+## DIA 6
+titulo dia=6 hora=10h30 | Dia seis.
+paisagem env=cabo | O segundo jogo é numa plataforma suspensa, a vinte metros do chão. Duas equipes. Uma corda. E um vão no meio.
+objeto obj=regra_jogo texto="CABO DE GUERRA" | Cabo de guerra. O time que perder vai para o vão. A corda, junto.
+close emo=medo env=cabo com=kaua | O Kauá olha para baixo e fica branco. Diz que tem medo de altura. A Dona Zezé ri e diz que então ele vai ser o último da corda. Quem está no fim não vê o chão.
+monstro m=guarda env=cabo modo=anda | Os guardas sorteiam. Vocês contra o time mais forte do dormitório. Dez homens enormes.
+dialogo env=cabo com=zeze fala=zeze | A Dona Zezé dá as instruções em voz baixa. Pés pra frente. Corpo deitado pra trás. Ninguém puxa nos primeiros dez segundos. Só segura.
+paisagem env=cabo x=corda | O apito toca. O outro time puxa com tudo. Vocês escorregam um metro. Dois. O vão chegando perto.
+close emo=medo env=cabo com=kaua | Vocês não soltam. Deitados, quase no chão, travando os pés. Dez segundos. Vinte. O outro time começa a cansar.
+close emo=determinado env=cabo com=zeze | A Dona Zezé grita: agora, um passo pra trás, todos juntos! Vocês dão um passo. O outro time tropeça.
+corre env=cabo | Um passo. Outro. E o time adversário inteiro perde o equilíbrio de uma vez.
+close emo=triste env=cabo | Você não olha para o vão. Você nunca vai olhar.
+close emo=alivio env=cabo com=zeze | O estudante magrelo começa a chorar. O senhor de setenta anos abraça a Dona Zezé. Ninguém comemora alto. Comemorar ali parece errado.
+regra n=3 icone=corda texto="Força não ganha jogo. Cabeça ganha." | Regra número três, que a Dona Zezé ensinou. Força não ganha jogo. Cabeça ganha.
+close emo=triste env=dormitorio com=zeze | De volta ao dormitório, a Dona Zezé não comemora. Ela só tricota. Mais rápido que antes. Como se estivesse correndo contra alguma coisa.
+
+## DIA 7
+titulo dia=7 hora=23h30 | Dia sete. Onze e meia da noite.
+lanterna env=dormitorio_noite | Naquela noite, as luzes do dormitório apagam de repente. E não voltam.
+close emo=medo env=dormitorio_noite | No escuro, você ouve passos. Gritos. Alguém derrubando uma cama de ferro.
+regra n=4 icone=lua texto="À noite, ninguém dorme sozinho." | Regra número quatro. À noite, ninguém dorme sozinho. Os jogadores perceberam que quanto menos gente, mais dinheiro. E não esperaram o próximo jogo.
+esconde env=dormitorio_noite obj=cama com=zeze | Você, o Kauá e a Dona Zezé sobem na cama mais alta da pilha e se revezam vigiando a escada. Quem tentar subir, desce.
+lanterna env=dormitorio_noite m=guarda | De madrugada, as luzes voltam. Os guardas entram, contam as camas vazias e anotam numa prancheta. Como se fosse normal.
+objeto obj=placar valor=19 | Dezenove milhões na esfera. Sem jogo nenhum.
+
+## DIA 8
+titulo dia=8 hora=08h00 | Dia oito.
+close emo=triste env=dormitorio com=zeze | De manhã, a Dona Zezé está quieta. Ela mostra o tricô: um cachecol vermelho, pela metade. Era para o neto. Ele tem leucemia. O tratamento custa o que ela nunca vai ter.
+dialogo env=dormitorio com=kaua fala=kaua | O Kauá conta que deve para um agiota porque a moto foi roubada. Sem moto, sem entrega. Sem entrega, sem nada.
+close emo=triste env=dormitorio | E você conta da sua mãe. Do aluguel. Da vergonha de ligar pedindo dinheiro. Pela primeira vez, você fala em voz alta.
+dialogo env=dormitorio com=zeze fala=zeze | A Dona Zezé segura a sua mão. Diz que vergonha é coisa de quem tem tempo. E que, aqui dentro, ninguém tem.
+objeto obj=parede texto="IIIIIII" | Na parede ao lado da cama, você risca um tracinho com a ponta de uma colher. Oito dias. Faltam vinte e dois.
+
+## DIA 9
+titulo dia=9 hora=15h00 | Dia nove.
+anda env=escadas | Você tenta decorar as escadas. Rosa leva ao refeitório. Amarelo, aos banheiros. Azul, a uma porta trancada que nenhum jogador nunca abriu.
+close emo=alerta env=escadas | Um guarda passa por você na escada azul. Ele tropeça. A máscara escorrega um pouco. Por baixo, um rosto jovem, assustado. Igual ao seu.
+dialogo env=escadas com=guarda fala=guarda | Ele arruma a máscara rápido. Sussurra: não confia em ninguém de quadrado. E vai embora.
+close emo=confuso env=dormitorio | Quadrado. Os guardas de quadrado são os que dão as ordens. Os que contam as camas vazias. Os que olham para você mais tempo do que deveriam.
+
+## DIA 10
+titulo dia=10 hora=11h00 | Dia dez.
+monstro m=lider env=sala_vip modo=revela | Pela primeira vez, vocês veem o Líder. Ele aparece num telão. Máscara preta, lisa, sem símbolo nenhum. Voz modificada.
+dialogo env=sala_vip com=lider fala=lider | Ele diz que o jogo é justo. Que todo mundo aqui tem a mesma chance. Que lá fora, vocês nunca tiveram isso.
+dialogo env=sala_vip com=lider fala=lider | Ele lembra que todo mundo ali escolheu voltar. Que ninguém foi obrigado. E desliga o telão antes que alguém possa responder.
+close emo=alerta env=dormitorio | E o pior é que muita gente no dormitório concorda com ele.
+
+## DIA 11
+titulo dia=11 hora=10h00 | Dia onze.
+paisagem env=vila | O terceiro jogo é numa rua de mentira. Casinhas de vila, varal, céu de fim de tarde pintado no teto. Parece o bairro onde você cresceu.
+objeto obj=regra_jogo texto="BOLINHA DE GUDE" | Bolinha de gude. Cada um recebe dez bolinhas. Em dupla. Quem terminar com todas as vinte, passa.
+close emo=medo env=vila com=zeze | Em dupla. Vocês achavam que era para jogar junto. É para jogar contra.
+dialogo env=vila com=zeze fala=zeze | A Dona Zezé escolhe você. Antes que você diga qualquer coisa, ela segura a sua mão e diz: eu já vivi bastante, meu filho.
+paisagem env=vila x=bolinhas | Vocês jogam. Par ou ímpar com as bolinhas na mão fechada. Você ganha uma. Ela ganha duas. Você ganha três.
+close emo=alivio env=vila com=zeze | A Dona Zezé conta que jogava bolinha de gude com o marido, no quintal, quando eram namorados. Ele roubava. Ela deixava. Ela ri contando. Você ri junto. Por um minuto, vocês esquecem onde estão.
+close emo=triste env=vila com=zeze | Faltando dois minutos, você percebe. Ela está errando de propósito. Toda vez.
+dialogo env=vila com=zeze fala=zeze | Ela fecha a sua mão em volta das últimas bolinhas. E te dá o cachecol vermelho pela metade. Leva para o meu neto, ela diz. Termina você.
+close emo=triste env=vila | Você sai da vila sozinho. Lá atrás, um estalo seco. Você não olha. Você segura o cachecol com tanta força que as unhas cortam a mão.
+objeto obj=cachecol | Um cachecol vermelho, pela metade. Duas agulhas de tricô feitas de lápis.
+paisagem env=dormitorio | Naquela noite, a cama da Dona Zezé fica vazia. Os lápis de tricô estão em cima do travesseiro, cruzados, do jeitinho que ela deixava.
+
+## DIA 12
+titulo dia=12 hora=07h30 | Dia doze.
+close emo=triste env=dormitorio com=kaua | Você não come. Não fala. O Kauá senta do seu lado e não diz nada também. Às vezes, é o melhor que alguém pode fazer.
+objeto obj=parede texto="IIIIIIIIIIII" | Doze tracinhos na parede. E, do lado, você desenha uma bolinha.
+close emo=determinado env=dormitorio | Você começa a tricotar. Você não sabe tricotar. Você aprende sozinho, ponto por ponto, desmanchando e refazendo. A Dona Zezé ia rir de você.
+dialogo env=dormitorio com=kaua fala=kaua | O Kauá olha você tricotar e pergunta se pode ajudar. Ele é pior que você. Vocês passam a noite desmanchando os pontos um do outro e rindo baixinho.
+
+## DIA 13
+titulo dia=13 hora=22h00 | Dia treze.
+anda env=escadas devagar=1 | De noite, você segue o guarda que tropeçou pelas escadas azuis. Até a porta trancada.
+esconde env=sala_vip obj=balcao m=guarda | Por uma fresta, você vê. Uma sala de luxo, sofás de couro, telões. Homens de máscara dourada assistindo aos jogos e apostando em jogadores. Como se fosse cavalo.
+close emo=medo env=sala_vip | Num dos telões, o seu rosto. E do lado, um número. A sua cotação. Dez pra um.
+close emo=alerta env=sala_vip | Um dos homens de máscara dourada aponta para a tela e ri. Diz que o duzentos e dezoito não passa do próximo jogo. E aposta mais.
+regra n=5 icone=olho texto="Alguém sempre está assistindo." | Regra número cinco. Alguém sempre está assistindo. E alguém sempre está apostando contra você.
+close emo=determinado env=escadas | Você volta pela escada azul antes que alguém perceba. Mas agora você sabe. Isso aqui não é um jogo. É um show. E vocês são o elenco.
+
+## DIA 14
+titulo dia=14 hora=09h00 | Dia catorze. Metade do caminho.
+objeto obj=placar valor=24 | Vinte e quatro milhões na esfera. Sessenta e oito jogadores vivos.
+dialogo env=refeitorio com=kaua fala=heroi | Você conta para o Kauá o que viu na sala VIP. Ele fica pálido. Depois fica com raiva. Depois diz: então a gente vai ganhar isso. Nem que seja pra cuspir na cara deles.
+
+## DIA 15
+titulo dia=15 hora=23h00 | Dia quinze.
+lanterna env=dormitorio_noite m=guarda | Na segunda noite sem luz, o grupo do jogador número um vem direto para a sua cama. Eles sabem que você viu alguma coisa.
+corre env=dormitorio_noite com=kaua | Você e o Kauá derrubam a pilha de camas na frente deles e fogem pelo corredor. No escuro, alguém agarra o seu tornozelo.
+close emo=determinado env=dormitorio_noite com=kaua | O Kauá volta. Ele não precisava voltar. Ele puxa você pelo braço e vocês se trancam no banheiro até as luzes voltarem.
+dialogo env=dormitorio_noite com=kaua fala=kaua | Encostado na porta do banheiro, ofegante, ele diz: regra quatro, né? Ninguém dorme sozinho. Você ri. Pela primeira vez desde a vila.
+
+## DIA 16
+titulo dia=16 hora=14h00 | Dia dezesseis.
+paisagem env=cadeiras | O quarto jogo é num salão de baile. Luz de festa, globo espelhado, música de quermesse. E no meio, um círculo de cadeiras douradas.
+objeto obj=regra_jogo texto="DANÇA DAS CADEIRAS" | Dança das cadeiras. Sessenta e oito jogadores. Quarenta cadeiras. Quando a música para, quem ficar de pé, sai.
+anda env=cadeiras com=kaua | A música começa. Todo mundo anda em volta do círculo, devagar, sem tirar os olhos das cadeiras.
+close emo=medo env=cadeiras com=kaua | A música para. Empurrão, cotovelada, gente caindo. Você senta. O Kauá senta do seu lado. Vinte e oito ficam de pé.
+regra n=6 icone=cadeira texto="Fique perto da porta. Sempre." | Regra número seis, que você aprende na segunda rodada. Fique perto da porta, sempre. Quando a música para, os guardas fecham a porta. E quem estiver longe da cadeira, longe da porta, não volta.
+close emo=determinado env=cadeiras | Na terceira rodada, você percebe: a música sempre para quando o globo de espelho para de girar. Você conta os giros. Doze. Sempre doze.
+close emo=alivio env=cadeiras com=kaua | Você sussurra para o Kauá. Conta os giros. E vocês sentam primeiro. Toda rodada. Até o fim.
+close emo=triste env=cadeiras | Na quarta rodada, um jogador percebe o que vocês estão fazendo e tenta copiar. Mas ele senta na cadeira errada, longe da porta. Regra número seis.
+objeto obj=placar valor=27 | Vinte e sete milhões. Vinte e dois jogadores.
+close emo=triste env=cadeiras | Na saída do salão, a música de quermesse continua tocando. Alegre. Como se nada tivesse acontecido. Você nunca mais vai conseguir ouvir aquela música.
+
+## DIA 17
+titulo dia=17 hora=10h00 | Dia dezessete.
+close emo=triste env=dormitorio com=kaua | O dormitório parece um ginásio vazio. Vinte e duas pessoas espalhadas em trezentas camas. Ninguém dorme perto de ninguém.
+dialogo env=dormitorio com=kaua fala=kaua | O Kauá pergunta o que você vai fazer com o dinheiro. Você diz: entregar um cachecol. Ele ri. Diz que é a resposta mais idiota e mais bonita que ele já ouviu.
+
+## DIA 18
+titulo dia=18 hora=16h00 | Dia dezoito.
+monstro m=guarda env=dormitorio modo=anda | Os guardas trazem uma notícia. O próximo jogo será daqui a três dias. E até lá, a comida vai ser cortada pela metade.
+close emo=alerta env=refeitorio | Metade de um ovo. Para vinte e duas pessoas com fome. Você entende. Eles querem mais noites sem luz.
+dialogo env=refeitorio com=kaua fala=kaua | O Kauá divide a metade dele com você. Você divide a sua com ele. Vocês ficam rindo do absurdo de trocar a mesma metade de ovo.
+
+## DIA 19
+titulo dia=19 hora=02h00 | Dia dezenove. Duas da manhã.
+lanterna env=dormitorio_noite | Mas dessa vez, ninguém ataca. Os vinte e dois jogadores sentam no chão do dormitório, no escuro. E conversam.
+dialogo env=dormitorio_noite com=kaua fala=kaua | O Kauá propõe uma votação. Regra número dois. Se a maioria votar para sair, o jogo acaba. Dividido por vinte e dois, ainda é mais de um milhão pra cada.
+close emo=alerta env=dormitorio_noite | Doze votam para sair. Dez para ficar. Maioria. Vocês chamam os guardas.
+dialogo env=dormitorio com=guarda fala=guarda | A resposta vem pelo alto-falante. A votação só vale com o prêmio dividido entre os vivos se ninguém mais for eliminado. Senão, ninguém leva nada.
+close emo=confuso env=dormitorio | Na mesma noite, alguém derruba o jogador número um da escada. Agora são vinte e um. E a votação não vale mais.
+close emo=triste env=dormitorio com=kaua | O Kauá chuta a parede até a mão sangrar. Era a única saída, ele diz. E alguém fechou de propósito. Alguém que quer o prêmio inteiro.
+
+## DIA 20
+titulo dia=20 hora=11h00 | Dia vinte.
+objeto obj=parede texto="IIIIIIIIIIIIIIIIIIII" | Vinte tracinhos. Você para de riscar a parede. Ver os números só piora.
+close emo=determinado env=dormitorio | Você termina o cachecol. Está torto, com buracos, uma ponta maior que a outra. É a coisa mais bonita que você já fez.
+
+## DIA 21
+titulo dia=21 hora=13h00 | Dia vinte e um.
+paisagem env=labirinto | O quinto jogo é num labirinto escuro de paredes de madeira, cheio de portas. Pique-esconde. Metade dos jogadores esconde. Metade procura. Com uma faca de plástico na mão.
+objeto obj=regra_jogo texto="PIQUE-ESCONDE" | Quem procura precisa achar alguém antes do fim do tempo. Quem esconde precisa sobreviver até lá. A faca de plástico, eles explicam, é só simbólica. O resto não é.
+close emo=medo env=labirinto com=kaua | O sorteio coloca você para esconder. E o Kauá para procurar.
+lanterna env=labirinto m=guarda | Você corre pelo labirinto. Portas. Corredores. Escadas. Atrás de você, passos. Muitos passos.
+close emo=medo env=labirinto | Você ouve um grito em algum lugar do labirinto. Depois, silêncio. Depois, passos de novo. Mais perto.
+esconde env=labirinto obj=armario m=guarda | Você entra num armário e fecha a porta. Pela fresta, você vê alguém passando. É o Kauá. Com a faca na mão. Olhando para o armário.
+close emo=medo env=labirinto | Ele abre a porta. Olha para você. Você olha para ele. Faltam quarenta segundos.
+dialogo env=labirinto com=kaua fala=kaua | O Kauá fecha a porta de novo. Sussurra: regra três. Cabeça ganha. E vai embora.
+close emo=alivio env=labirinto | Ele acha outro jogador nos últimos dez segundos. Você não pergunta quem. O Kauá também não conta.
+dialogo env=dormitorio com=kaua fala=heroi | Naquela noite, você agradece. Ele diz que não fez nada demais. Que só lembrou da Dona Zezé. E que ela ia ficar muito brava se ele te achasse.
+
+## DIA 22
+titulo dia=22 hora=09h00 | Dia vinte e dois.
+objeto obj=placar valor=29 | Vinte e nove milhões. Oito jogadores.
+close emo=triste env=dormitorio com=kaua | O Kauá não fala o dia inteiro. De noite, ele diz: eu não sou mais o mesmo cara que entrou aqui. Você diz que ninguém é.
+
+## DIA 23
+titulo dia=23 hora=15h00 | Dia vinte e três.
+anda env=escadas devagar=1 | Você volta a seguir o guarda jovem pelas escadas azuis. Ele sabe que você está seguindo. Ele deixa.
+dialogo env=escadas com=guarda fala=guarda | Ele para numa curva e tira a máscara. Diz que se chama Jonas. Que também foi jogador, anos atrás. Que perdeu. E que quem perde, mas sobrevive, vira guarda.
+close emo=confuso env=escadas | Você pergunta: e quem vence? Ele não responde. Só olha para cima. Para a escada que ninguém usa.
+
+## DIA 24
+titulo dia=24 hora=11h00 | Dia vinte e quatro.
+close emo=alerta env=refeitorio com=kaua | Oito jogadores comem em silêncio. Cada um olhando para o prato dos outros. Ninguém mais divide nada.
+dialogo env=refeitorio com=kaua fala=heroi | Você conta para o Kauá sobre o Jonas. Sobre os guardas. Ele pergunta se você acha que o Líder também foi jogador. Você diz que acha que o Líder foi vencedor.
+
+## DIA 25
+titulo dia=25 hora=21h00 | Dia vinte e cinco.
+lanterna env=dormitorio_noite | Na última noite sem luz, ninguém se mexe. Oito pessoas, cada uma num canto, acordadas até de manhã. Ninguém confia em ninguém. Nem você.
+
+## DIA 26
+titulo dia=26 hora=14h00 | Dia vinte e seis.
+paisagem env=ponte_vidro | O sexto jogo é num galpão escuro. Uma ponte de vidro sobre um vão sem fundo. Dezoito pares de placas. Em cada par, uma aguenta. A outra, não.
+objeto obj=regra_jogo texto="AMARELINHA DE VIDRO" | Amarelinha de vidro. Vocês sorteiam a ordem. Você é o sétimo. O Kauá, o oitavo. Os últimos.
+close emo=medo env=ponte_vidro com=kaua | O primeiro jogador pula. Placa da esquerda. Aguenta. Ele pula de novo. Direita. E some no escuro com um barulho de vidro.
+paisagem env=ponte_vidro | Um por um, os outros vão. Cada um que cai mostra qual placa não aguenta. Cada um que cai deixa o caminho um pouco mais seguro para quem vem atrás.
+close emo=triste env=ponte_vidro | Você conta. O primeiro tinha filhos, você sabe, ele falava deles no refeitório. O segundo era um estudante. O terceiro nunca disse o nome. Agora nunca vai dizer.
+close emo=determinado env=ponte_vidro | Quando chega a sua vez, faltam três pares. Você olha as placas sob a luz. Uma tem uma marquinha de pó. A outra, não. Alguém pisou numa delas antes. Regra número três.
+anda env=ponte_vidro devagar=1 | Você pisa na que tem pó. Aguenta. Próxima. Aguenta. Última. Você pula. E sente o chão firme do outro lado.
+close emo=medo env=ponte_vidro com=kaua | O Kauá vem atrás. Pisa onde você pisou. Último par. Ele pula. A placa racha.
+corre env=ponte_vidro com=kaua | Você se joga na beirada e agarra o pulso dele. O vidro cai inteiro lá embaixo. Ele fica pendurado. Você puxa. Você puxa com tudo que a Dona Zezé te ensinou.
+close emo=alivio env=ponte_vidro com=kaua | Os dois rolam no chão do outro lado. O tempo acaba. Só vocês dois chegaram.
+close emo=triste env=ponte_vidro com=kaua | Deitado no chão, olhando para o teto escuro, o Kauá diz: a gente tá vivo por causa de seis pessoas que caíram antes. Você diz que sabe. E que nunca vai esquecer nenhuma delas.
+
+## DIA 27
+titulo dia=27 hora=10h00 | Dia vinte e sete.
+objeto obj=placar valor=30 | Trinta milhões. Dois jogadores. Você e o Kauá.
+dialogo env=dormitorio com=guarda fala=guarda | O alto-falante anuncia a final. Daqui a três dias. Um contra um. Só um vence.
+close emo=triste env=dormitorio com=kaua | Vocês ficam sentados na mesma cama. Por muito tempo. Nenhum dos dois quer ser o primeiro a falar.
+objeto obj=parede texto="IIIIIIIIIIIIIIIIIIIIIIIIIII" | Você volta a riscar a parede. Vinte e sete. Você quer lembrar de cada dia. Mesmo dos piores.
+
+## DIA 28
+titulo dia=28 hora=22h00 | Dia vinte e oito.
+dialogo env=dormitorio com=kaua fala=kaua | O Kauá fala primeiro. Regra dois, ele diz. Se a maioria votar para sair, o jogo acaba. Somos dois. Se os dois votarem sair, é maioria.
+close emo=determinado env=dormitorio com=kaua | Ninguém ganha o prêmio inteiro. Mas ninguém é eliminado. E vocês saem juntos.
+objeto obj=urna | Vocês chamam os guardas e pedem a urna.
+close emo=alerta env=dormitorio com=kaua | A urna não vem. Os guardas não respondem. O alto-falante fica mudo. Pela primeira vez, o jogo não tem resposta pronta.
+
+## DIA 29
+titulo dia=29 hora=09h00 | Dia vinte e nove.
+monstro m=lider env=sala_vip modo=revela | A urna não vem. Quem vem é o Líder. Em pessoa. Máscara preta. Passos lentos.
+dialogo env=sala_vip com=lider fala=lider | Ele diz que a votação será amanhã. Na arena da final. Na frente dos convidados. E que, antes de votar, ele quer conversar com você. Sozinho.
+close emo=medo env=dormitorio com=kaua | O Kauá pergunta o que ele pode querer com você. Você não sabe. Mas lembra do Jonas olhando para a escada que ninguém usa.
+
+## DIA 30
+titulo dia=30 hora=12h00 | Dia trinta. Meio-dia.
+paisagem env=quadra | A arena final é uma quadra de terra, debaixo de uma chuva artificial. Lá no alto, atrás de um vidro, os homens de máscara dourada assistem com taças na mão.
+dialogo env=quadra com=lider fala=lider | O Líder para na sua frente. E tira a máscara. Por baixo, um rosto cansado, de uns cinquenta anos. Ele diz: eu venci há vinte anos. Igual a você. E todo vencedor recebe uma escolha.
+dialogo env=quadra com=lider fala=lider | Levar o dinheiro e sair. Ou ficar com a máscara. E nunca mais ter dívida. Nunca mais ter fome. Nunca mais ser o jogador.
+close emo=medo env=quadra | Ele aponta para o vidro, para os convidados dourados. Diz que eles também já foram jogadores um dia. Que todo mundo que manda nesse lugar começou com um número no peito.
+close emo=confuso env=quadra | Você olha para o Kauá, do outro lado da quadra. Encharcado, tremendo, esperando o seu voto.
+objeto obj=urna | A urna acende. Dois botões. Ficar. Sair.
+close emo=determinado env=quadra com=kaua | Você vota sair. O Kauá vota sair. Maioria. O jogo acaba.
+paisagem env=quadra | Os convidados vaiam lá em cima. O Líder coloca a máscara de volta, devagar. E diz uma última frase antes de ir embora. Você ainda vai ligar para aquele número.
+paisagem env=rua_sp | Você acorda num banco de praça em São Paulo, de manhã. No bolso, um cartão de banco com quinze milhões. E um cachecol vermelho, torto, cheio de buracos.
+close emo=alivio env=rua_sp | Naquela tarde, você entrega o cachecol para um menino careca num hospital infantil. Ele diz que a avó dele fazia igualzinho. Você diz que sabe.
+paisagem env=rua_sp | Você paga o tratamento do menino inteiro, sem dizer o seu nome. Paga o aluguel da sua mãe por dez anos. E manda uma moto nova, vermelha, para o endereço que o Kauá te deu.
+objeto obj=cartao | Na saída do hospital, um homem de terno cinza para do seu lado. Sorriso calmo. Uma maleta. E um cartão com um círculo, um triângulo e um quadrado.
+titulo dia=1 hora=19h40 fim=1 | Dia um. O jogo nunca acaba. Ele só muda de jogador. Se você quer saber se eu liguei para aquele número, se inscreve, ativa o sininho, e comenta aqui embaixo qual mundo vem a seguir.
