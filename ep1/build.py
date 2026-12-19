@@ -237,6 +237,37 @@ def build_audio(beats, total):
             x += .025 * (np.sin(2 * np.pi * 220 * tt) + np.sin(2 * np.pi * 277.2 * tt) + np.sin(2 * np.pi * 329.6 * tt)) * (.5 + .5 * np.sin(2 * np.pi * .25 * tt))
         music[a:e] += x
     music = lp(music, 400)  # suaviza emendas
+    # trilha de tensão (bem baixa): cordas dissonantes + pulso grave + trêmulo agudo nos momentos de perigo
+    def tension(b):
+        lvl = int(b.get('chiado', 0) or 0); sh = b['shot']
+        if sh in ('corre',) or (sh == 'monstro' and b.get('modo', 'revela') != 'anda') or lvl >= 2: return 1.0
+        if sh in ('esconde', 'lanterna', 'sirene') or lvl == 1 or sh == 'monstro': return .6
+        if b.get('env', '').endswith('_outro') or b.get('emo') in ('medo', 'alerta'): return .3
+        return 0.0
+    for b in beats:
+        tv = tension(b)
+        if tv <= 0: continue
+        pre, post = 1.2, 1.5
+        s0 = max(0, b['start'] - pre); e0 = min(total, b['start'] + b['dur'] + post)
+        a, e = int(s0 * SR), int(e0 * SR); L = e - a; tt = t[a:e]
+        envl = np.ones(L); fi = int(pre * SR); fo = int(post * SR)
+        envl[:fi] = np.linspace(0, 1, fi) ** 2; envl[-fo:] *= np.linspace(1, 0, fo) ** 2
+        pad = np.zeros(L)
+        for f0 in (73.42, 77.78, 110.0, 116.54):  # cluster dissonante D/D#/A/A#
+            vib = 1 + .004 * np.sin(2 * np.pi * 4.7 * tt + f0)
+            for h in (1, 2, 3):
+                pad += np.sin(2 * np.pi * f0 * h * tt * vib) / (h * h)
+        pad = lp(pad, 12) * (.6 + .4 * np.sin(2 * np.pi * .13 * tt))
+        trem = np.sin(2 * np.pi * 587.3 * tt) * (.5 + .5 * np.sin(2 * np.pi * 7.5 * tt)) * .25 * tv
+        per = .42 if tv >= 1 else .62
+        pulse = np.zeros(L)
+        k0 = int(np.ceil(s0 / per))
+        while k0 * per < e0:
+            st = int((k0 * per - s0) * SR); n = int(.25 * SR); k0 += 1
+            if st + n > L: break
+            ts = np.arange(n) / SR
+            pulse[st:st + n] += np.sin(2 * np.pi * (58 - 20 * ts) * ts) * np.exp(-ts * 14)
+        music[a:e] += (pad * .022 + trem * .02 + pulse * .09) * tv * envl
     for b in beats:
         s0, d = b['start'], b['dur']; lvl = int(b.get('chiado', 0) or 0); sh = b['shot']
         # chiado do rádio

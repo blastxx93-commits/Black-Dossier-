@@ -114,7 +114,14 @@ def draw(c, who, x, y, s, t, mode='idle', facing=1, emo='normal', look=0.0, talk
         if arm_pose == 'up' and front: hx, hy = 30, top - 70
         elif hold and front: hx, hy = 52, top + 52
         elif mode == 'run':
-            a = swing * sgn; hx, hy = math.sin(a) * 70 + 18, top + 16 + 40 - abs(math.sin(a)) * 10
+            # cinemática direta: braço pendular a partir do ombro, cotovelo dobrado ~90°
+            a = math.sin(ph * 2 * math.pi) * .85 * sgn
+            ex, ey = shoulder[0] + math.sin(a) * 46, shoulder[1] + math.cos(a) * 46
+            fa = a + 1.55
+            hx, hy = ex + math.sin(fa) * 44, ey + math.cos(fa) * 44
+            limb(c, [shoulder, (ex, ey), (hx, hy)], 17, rgb(st['jacket'], .78 * k))
+            c.set_source_rgb(.11, .11, .13); c.arc(hx, hy, 10, 0, 2 * math.pi); c.fill()
+            return hx, hy
         else:
             a = swing * sgn + (.22 if not moving else 0); hx, hy = math.sin(a) * 86 + 2, top + 16 + math.cos(a) * 88
         ex, ey = ik(shoulder[0], shoulder[1], hx, hy, 46, 46, bend=-1 if mode != 'run' else 1)

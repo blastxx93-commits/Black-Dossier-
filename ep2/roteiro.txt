@@ -1,0 +1,305 @@
+# EPISÓDIO 2 — SOBREVIVI 30 DIAS NO MUNDO DE THE LAST OF US
+# Formato: tipo chave=valor ... | narração
+# Cenários: zq, zq_noite, cidade, cidade_noite, metro, esgoto, floresta, neve, represa, casa, shopping, hospital_zq
+# Monstros: corredor, estalador, inchado, cacador   |   Companheiros: rafa, celeste
+
+## GANCHO
+monstro m=estalador env=metro modo=ataca chiado=3 | Esse som que parece um estalo de dedos... é a última coisa que muita gente ouviu na vida.
+esconde env=metro m=estalador obj=armario chiado=3 | Ele não tem olhos. A cabeça dele virou um cogumelo. Mas ele escuta até a sua respiração.
+monstro m=corredor env=cidade modo=revela chiado=2 | Esses aqui ainda enxergam. E correm mais rápido que você.
+monstro m=inchado env=metro modo=revela chiado=3 | E esse... esse você não enfrenta. Ninguém enfrenta.
+monstro m=cacador env=cidade modo=revela chiado=1 | Mas o pior monstro desse mundo ainda é humano.
+objeto obj=radio voz=1 chiado=2 | Vinte anos depois do fim do mundo, uma voz no rádio promete uma saída. Represa do norte. Dia trinta. Um comboio. Uma única vez.
+close emo=medo env=cidade | Trinta dias. Seis regras. E uma mordida, uma só, que acaba com tudo.
+close emo=determinado env=zq | Você está pronto? Então respira fundo. Porque isso começa agora.
+
+## DIA 1
+titulo dia=1 hora=05h50 | Dia um. Cinco e cinquenta da manhã.
+paisagem env=zq | Você acorda com um alto-falante gritando o toque de recolher. Muros de concreto. Arame farpado. Torres de vigia. Uma zona de quarentena.
+close emo=confuso env=zq | Você não lembra como chegou aqui. Só sabe que está numa fila. E que todo mundo nessa fila está com medo.
+anda env=zq x=fila | Soldados de máscara examinam pescoço por pescoço, braço por braço, com um aparelho que apita.
+objeto obj=scanner | O aparelho procura uma coisa só. Infecção. Um fungo que entra no corpo e transforma gente em coisa.
+close emo=alerta env=zq | A mulher atrás de você reza baixinho. O menino na frente segura a mão do pai com tanta força que os dedos ficam brancos.
+close emo=medo env=zq | O homem na sua frente apita vermelho. Os soldados levam ele para trás de um muro. Você ouve um tiro. Depois, a fila anda.
+objeto obj=scanner verde=1 | O seu apita verde. Limpo. Por enquanto.
+anda env=zq | Do outro lado do posto, a zona de quarentena. Ruas estreitas, varais de roupa, barracas de lona. Gente vendendo rato assado em espeto.
+close emo=alerta env=zq | Ninguém olha nos seus olhos. Todo mundo anda rápido, de cabeça baixa. Como se estar vivo fosse um segredo.
+paisagem env=zq x=torre | Das torres, soldados vigiam tudo com binóculo. Uma voz no alto-falante lê a lista dos executados da semana. Nome por nome.
+paisagem env=zq x=mural | Num mural, cartazes velhos. Ração de quinta. Proibido sair após as vinte horas. E um rabisco em tinta vermelha: os Faróis vão te libertar.
+objeto obj=radio voz=1 chiado=1 | No bolso do casaco que você está usando, um rádio velho. E, no meio da estática, uma voz. Represa do norte. Dia trinta. Comboio dos Faróis. Quem chegar, sai.
+close emo=determinado env=zq | Uma saída. Pela primeira vez, uma saída. Só que a represa fica do outro lado da cidade. Fora dos muros.
+regra n=1 icone=mordida texto="Uma mordida. Quarenta e oito horas." | Regra número um, que todo mundo aqui sabe de cor. Uma mordida. Quarenta e oito horas. Depois disso, você não é mais você.
+close emo=triste env=zq | Naquela noite, você dorme num colchão no chão de um galpão com outras quarenta pessoas. Alguém chora. Alguém tosse. Ninguém dorme direito.
+
+## DIA 2
+titulo dia=2 hora=22h10 | Dia dois. Dez e dez da noite.
+paisagem env=zq_noite | Na zona de quarentena, tudo se compra. Comida, remédio, bala. E uma passagem pelo muro.
+anda env=zq_noite | Você atravessa o mercado noturno. Lampiões de óleo, barracas de lona, gente trocando cigarro por comprimido. Um soldado finge que não vê nada.
+dialogo env=zq_noite com=rafa fala=rafa | Quem vende a passagem é uma garota de dezesseis anos, de boné e chave de fenda no bolso. Rafa. Ela cobra seu relógio, sua jaqueta e suas botas.
+dialogo env=zq_noite com=rafa fala=heroi | Você oferece outra coisa. A frequência do rádio. Ela para. Ela também já ouviu falar do comboio.
+dialogo env=zq_noite com=rafa fala=rafa | Fechado, ela diz. Eu te tiro daqui. Você me leva junto.
+close emo=alerta env=zq_noite com=rafa | Ela diz que a passagem abre só uma vez por noite, na troca de guarda. Vinte minutos. Se vocês se atrasarem, ficam presos do lado de fora. Com o que estiver lá.
+anda env=esgoto com=rafa lanterna=1 | A passagem é um cano de esgoto por baixo do muro. Escuro, apertado, com água até o joelho.
+close emo=alerta env=esgoto com=rafa | No fim do cano, uma grade enferrujada. E, do outro lado, o mundo de verdade.
+close emo=determinado env=esgoto com=rafa | A Rafa enfia a chave de fenda no cadeado e gira. Crack. A grade abre com um rangido que parece um grito no silêncio.
+
+## DIA 3
+titulo dia=3 hora=07h30 | Dia três. Sete e meia da manhã.
+paisagem env=cidade | A cidade lá fora não morreu. Ela foi engolida. Prédios cobertos de trepadeira. Árvores crescendo no meio da avenida. Carros enterrados no mato.
+paisagem env=cidade x=cervos | E no meio da rua, um bando de cervos. Pastando. Como se o asfalto fosse campo.
+close emo=alerta env=cidade com=rafa | Um dos cervos levanta a cabeça e olha para vocês. Depois olha para o fim da rua. E sai correndo. Animal não foge à toa.
+close emo=alivio env=cidade com=rafa | Por um segundo, é bonito. Silencioso. Verde. A Rafa sorri. Ela nunca tinha saído da zona.
+anda env=cidade com=rafa | Vocês seguem para o norte pelas avenidas. Rafa vai na frente, com um mapa desenhado à mão.
+paisagem env=cidade x=carros | Os carros na avenida ainda têm as malas no teto. Brinquedos no banco de trás. A cidade inteira tentou fugir ao mesmo tempo, vinte anos atrás. Ninguém conseguiu.
+objeto obj=mapa | Represa do norte. Vinte e oito quilômetros. Pelo centro, pelo metrô, pela ponte do rio e pela floresta.
+dialogo env=cidade com=rafa fala=rafa | A Rafa conta que o mapa foi do pai dela. Ele saiu da zona para procurar os Faróis quando ela tinha doze anos. Nunca voltou. O mapa voltou, num bolso de um contrabandista.
+mapa foco=represa | Vinte e oito quilômetros, num mundo onde cada quarteirão pode ser o último.
+objeto obj=radio chiado=1 | Na esquina da quinta avenida, o rádio dá um estalo. Pequeno.
+monstro m=corredor env=cidade modo=revela chiado=2 | Três pessoas paradas no meio da rua. Ou o que um dia foram pessoas. A pele cheia de manchas brancas, os olhos leitosos, a cabeça tremendo.
+close emo=medo env=cidade com=rafa | Um deles vira a cabeça. Olha direto para vocês. E grita.
+corre env=cidade m=corredor com=rafa chiado=2 | Corredores. Eles disparam na sua direção, se debatendo, rápido como cachorro.
+esconde env=cidade m=corredor obj=carro com=rafa chiado=2 | Vocês se enfiam dentro de um ônibus tombado. Rafa segura a porta. Os corredores batem no vidro, babando, gritando.
+close emo=determinado env=cidade | Você acerta o primeiro com um cano. O segundo com uma tábua. O terceiro, a Rafa derruba com um tijolo na cabeça.
+close emo=medo env=cidade com=rafa | Depois, vocês ficam sentados no chão do ônibus, sem ar. As suas mãos tremem. A Rafa olha os seus braços. Procura mordida. Não tem.
+regra n=2 icone=olho texto="Corredores enxergam. Quebre a linha de visão." | Regra número dois. Os corredores ainda enxergam. Se eles te virem, quebre a linha de visão. Esquina, porta, carro. Qualquer coisa.
+objeto obj=caderno texto="DIA 3/Corredores = enxergam/3 derrubados/Sem mordida/Faltam 27 dias" | No fim do dia, vocês contam as balas. Nenhuma. Contam a comida. Duas latas. E contam os dias. Vinte e sete.
+
+## DIA 4
+titulo dia=4 hora=09h00 | Dia quatro.
+objeto obj=caderno texto="DIA 4/Regra 1: mordida = 48h/Regra 2: quebrar a visão/Rafa: 16 anos/Faltam 26 dias" | Você começa um diário num caderno de escola que achou numa mochila. A Rafa ri. Diz que ninguém escreve mais nada nesse mundo.
+paisagem env=casa | Vocês passam a noite numa casa abandonada. Porta-retratos na parede. Brinquedos no chão. Um calendário parado num mês de vinte anos atrás.
+dialogo env=casa com=rafa fala=rafa | Rafa conta que nasceu dentro da zona. Nunca viu um supermercado aberto. Nunca viu o mar. Nunca comeu sorvete.
+close emo=triste env=casa | Você tenta lembrar do mar. Do gosto do sorvete. Do barulho de um supermercado cheio. Nada vem. É como se a sua vida tivesse começado naquela fila.
+dialogo env=casa com=rafa fala=heroi | Você promete que, se o comboio for de verdade, a primeira coisa que vocês vão fazer é tomar um sorvete. Ela diz que você é ridículo. Mas sorri.
+paisagem env=casa | Num quarto de criança, uma parede cheia de desenhos. Num deles, uma família de quatro pessoas embaixo de um sol amarelo. Ninguém voltou para buscar.
+
+## DIA 5
+titulo dia=5 hora=13h20 | Dia cinco.
+anda env=cidade com=rafa | O caminho pelo centro está bloqueado por um prédio desabado. A única passagem é por baixo. O metrô.
+paisagem env=metro | A escada desce para o escuro. E lá de baixo sobe um cheiro doce. Mofado. E um som que parece uma torneira pingando. Clic. Clic. Clic.
+close emo=medo env=metro | Você nunca ouviu aquele som antes. Mas alguma coisa dentro de você, alguma coisa antiga, grita para você subir a escada de volta.
+close emo=alerta env=metro com=rafa | A Rafa amarra um pano no rosto. Você faz o mesmo. Lá embaixo, o ar brilha na luz da lanterna. Esporos.
+paisagem env=metro | Nas paredes, cartazes de vinte anos atrás. Propaganda de celular, de pasta de dente, de um show de rock que nunca aconteceu. Cobertos de fungo.
+regra n=3 icone=mascara texto="Nunca respire os esporos." | Regra número três. Nunca respire os esporos. Onde o ar brilha, o fungo já tomou conta.
+lanterna env=metro m=estalador chiado=2 | No fim da plataforma, três silhuetas. Paradas. Balançando. E aquele som. Clic. Clic. Clic.
+monstro m=estalador env=metro modo=revela chiado=3 | Estaladores. A cabeça deles explodiu em placas de fungo. Eles não enxergam mais nada. Eles se guiam pelo som, como morcegos.
+close emo=medo env=metro com=rafa | A Rafa pisa num caco de vidro. Um estalo mínimo. As três cabeças viram ao mesmo tempo.
+lanterna env=metro m=estalador apagada=1 chiado=3 | Vocês congelam. Um deles passa a meio metro da Rafa. Ela fecha os olhos. Prende a respiração. Ele segue em frente.
+regra n=4 icone=ouvido texto="Estaladores são cegos. Mas ouvem tudo." | Regra número quatro. Os estaladores são cegos. Mas ouvem tudo. Ande devagar. Não fale. Não corra.
+anda env=metro com=rafa devagar=1 lanterna=1 | Vocês levam quarenta minutos para atravessar uma estação. Passo, pausa. Passo, pausa. Até a escada do outro lado.
+close emo=medo env=metro com=rafa | No meio do caminho, um vagão tombado bloqueia os trilhos. A única passagem é por dentro dele. E dentro do vagão, as paredes respiram. Fungo do chão ao teto.
+anda env=metro com=rafa devagar=1 lanterna=1 | Vocês atravessam o vagão de lado, prendendo a respiração, o pano no rosto já úmido. Lá no fundo, uma coisa presa na parede, coberta de fungo. Ela mexe os dedos.
+
+## DIA 6
+titulo dia=6 hora=08h40 | Dia seis.
+close emo=alivio env=cidade com=rafa | Do lado de fora do metrô, a Rafa arranca o pano do rosto e vomita. Depois ri. Diz que nunca mais entra num buraco desses. Ela vai entrar.
+objeto obj=caderno texto="DIA 6/Estaladores = cegos, ouvem tudo/Metrô = nunca mais/Faltam 24 dias" | Você anota tudo sobre os estaladores. Quantos eram, como andavam, quanto tempo levaram para virar a cabeça. Um dia, isso pode salvar a sua vida.
+anda env=cidade com=rafa | Vocês chegam num bairro de casas grandes. Garagens, piscinas verdes, cercas caídas.
+paisagem env=cidade x=placa_ajuda | Num muro, pintado em letras enormes: Vocês estão a salvo. Venham. E uma flecha apontando para um shopping.
+close emo=confuso env=cidade com=rafa | Rafa quer ir. Comida, abrigo, gente. Você não gosta. Gente que pinta convite em muro, nesse mundo, quer alguma coisa.
+dialogo env=cidade com=rafa fala=rafa | Ela diz que você é paranoico. Que nem todo mundo é ruim. Que a mãe dela era boa. Você não discute. Mas segura o cano com mais força.
+
+## DIA 7
+titulo dia=7 hora=16h00 | Dia sete.
+paisagem env=shopping | O shopping está fortificado. Carrinhos empilhados, arame, tambores com fogo. E lá dentro, música. Uma vitrola tocando.
+dialogo env=shopping com=celeste fala=celeste | Quem recebe vocês é uma mulher de uns sessenta anos, de jaleco velho. Dona Celeste. Enfermeira antes do fim do mundo. Hoje, cuida de uma comunidade de doze pessoas.
+dialogo env=shopping com=celeste fala=celeste | Ela olha os seus braços, o seu pescoço, os da Rafa. Limpos. Ela sorri. Sejam bem-vindos. Aqui ninguém passa fome.
+paisagem env=shopping | Lá dentro, as lojas viraram quartos. Lençóis pendurados, colchões, crianças brincando de pega-pega no corredor da praça de alimentação.
+close emo=alerta env=shopping | E é verdade. Tem sopa quente. Tem pão. Tem colchão. E todo mundo ali está gordo demais para quem vive no fim do mundo.
+dialogo env=shopping com=celeste fala=celeste | A Celeste conta histórias de antes. De como era o hospital, o trânsito, os sábados na praia. As crianças da comunidade ouvem de boca aberta.
+close emo=alerta env=shopping com=rafa | A Rafa adora a Celeste. Ela não tira os olhos dela a noite inteira. E a Celeste não tira os olhos do braço da Rafa.
+
+## DIA 8
+titulo dia=8 hora=02h30 | Dia oito. Duas e meia da manhã.
+anda env=shopping devagar=1 | Você não consegue dormir. Anda pelos corredores do shopping. Escuta vozes no estacionamento de baixo.
+esconde env=shopping obj=balcao m=cacador chiado=1 | Homens armados descarregando uma caminhonete. Mochilas, botas, roupas. Roupas de gente que chegou ao shopping antes de vocês.
+close emo=medo env=shopping | Um deles diz: os dois novos estão no segundo andar. Amanhã é a vez deles.
+regra n=5 icone=pessoa texto="Nunca confie em quem está bem alimentado." | Regra número cinco. Nunca confie em quem está bem alimentado.
+close emo=medo env=shopping | Lá embaixo, num freezer industrial, ganchos de açougue. Você não olha uma segunda vez. Você nunca vai esquecer o que viu na primeira.
+corre env=shopping com=rafa m=cacador chiado=2 | Você acorda a Rafa sem dizer uma palavra. Vocês descem pela escada de incêndio. Um alarme toca. Lanternas, gritos, tiros.
+esconde env=cidade_noite m=cacador obj=carro com=rafa chiado=2 | Vocês passam a noite dentro de uma piscina vazia, cobertos de folha seca, enquanto os caçadores varrem o bairro de lanterna.
+close emo=medo env=cidade_noite com=rafa | Uma lanterna passa por cima da piscina. Para. Volta. E segue em frente. Você sente o coração da Rafa batendo contra o seu braço.
+
+## DIA 9
+titulo dia=9 hora=06h10 | Dia nove.
+paisagem env=cidade | De manhã, eles desistem. Vocês saem da piscina tremendo de frio.
+close emo=triste env=cidade com=rafa | A Rafa não fala o dia inteiro. Depois diz baixinho: a sopa era boa. Você não sabe se ri ou se chora.
+dialogo env=cidade com=rafa fala=rafa | Ela pergunta como você soube. Você diz que ninguém fica gordo no fim do mundo sem um motivo. Ela diz que vai lembrar disso pra sempre.
+objeto obj=caderno texto="DIA 9/Shopping = caçadores/Celeste??/Faltam 21 dias" | No caderno, você escreve o nome da Celeste com um ponto de interrogação. Ela parecia tão gentil.
+
+## DIA 10
+titulo dia=10 hora=11h00 | Dia dez.
+anda env=cidade com=rafa | Vocês acham um posto de gasolina saqueado. Mas no fundo de uma geladeira quebrada, três latas de feijão e uma de pêssego.
+close emo=alivio env=cidade com=rafa | Vocês comem o pêssego primeiro. Com os dedos. Sentados no chão. A melhor refeição da vida da Rafa.
+dialogo env=cidade com=rafa fala=rafa | Ela lambe a calda da lata e diz que, quando ela tiver a oficina de moto, vai ter um pé de pêssego na porta. Você diz que pêssego não dá em qualquer lugar. Ela diz que vai dar no dela.
+objeto obj=radio voz=1 chiado=1 | O rádio volta a falar. A mesma voz. Represa do norte. Dia trinta. Comboio dos Faróis. Mas dessa vez, no fim, uma frase nova. Tragam os imunes.
+close emo=confuso env=cidade com=rafa | Imunes. Você nunca ouviu falar de imune. A Rafa olha para o chão e não diz nada.
+
+## DIA 11
+titulo dia=11 hora=15h30 | Dia onze.
+paisagem env=cidade x=ponte_rio | A ponte do rio aparece no meio do mato. Metade dela caiu. A outra metade está tomada por carros e por um silêncio estranho.
+close emo=alerta env=cidade com=rafa | A Rafa diz que o pai dela contava que a ponte era a parte mais perigosa do caminho. Ela não diz por quê. Talvez ele também não soubesse.
+anda env=cidade com=rafa devagar=1 | Vocês atravessam pelo meio dos carros. O rádio quieto. A Rafa quieta. Só o vento.
+objeto obj=radio chiado=3 | E então o rádio grita.
+monstro m=inchado env=cidade modo=revela chiado=3 | Do meio de um caminhão tombado sai uma coisa enorme. Um corpo inchado, coberto de placas de fungo como uma armadura. Dois metros e meio de altura.
+close emo=medo env=cidade com=rafa | Ele arranca um pedaço do próprio corpo e joga. A bola de fungo explode no asfalto numa nuvem amarela.
+regra n=6 icone=nuvem texto="O Inchado não se enfrenta. Fuja." | Regra número seis. O Inchado não se enfrenta. Não se esconde dele. Você só tem uma opção. Fugir.
+corre env=cidade m=inchado com=rafa chiado=3 | Vocês correm pela ponte, pulando de capô em capô, com as nuvens de esporo explodindo atrás de vocês.
+close emo=alivio env=cidade com=rafa | Do outro lado, vocês se jogam no mato e rolam ribanceira abaixo. Ele não segue. Ele é pesado demais para descer.
+close emo=triste env=cidade com=rafa | No pé da ribanceira, a Rafa segura o braço esquerdo com força. Diz que machucou na queda. Você não pergunta mais nada. Devia ter perguntado.
+
+## DIA 12
+titulo dia=12 hora=07h00 | Dia doze.
+close emo=medo env=floresta com=rafa | De manhã, você vê. A Rafa está com o braço enrolado num pano. Tem sangue no pano.
+dialogo env=floresta com=rafa fala=rafa | Ela desenrola devagar. Uma mordida. Antiga. Cicatrizada. Foi há três semanas, ela diz. Dentro da zona. Eu devia ter virado em dois dias. Não virei.
+close emo=confuso env=floresta | Três semanas. Regra número um. Quarenta e oito horas. E ela está aqui. Viva. Normal.
+dialogo env=floresta com=rafa fala=rafa | Tragam os imunes, ela repete. Eu sou o motivo do comboio, entende? Eles querem estudar alguém como eu. Fazer uma cura.
+close emo=determinado env=floresta com=rafa | Agora você entende por que a Rafa queria tanto sair. E por que tanta gente vai querer impedir que ela chegue.
+close emo=triste env=floresta | Você passa a noite pensando em quantas pessoas, nesse mundo, matariam por uma garota como ela. E em quantas morreriam por ela.
+
+## DIA 13
+titulo dia=13 hora=10h00 | Dia treze.
+paisagem env=floresta | A floresta é outro mundo. Silenciosa. Cheia de pássaros. Sem estaladores, sem corredores. Por enquanto.
+close emo=alivio env=floresta com=rafa | A Rafa tira o boné e deixa o sol bater no rosto. Diz que dentro da zona o céu era sempre cinza de fumaça. Ela não sabia que existia tanto azul.
+anda env=floresta com=rafa | Vocês seguem a linha de transmissão de energia para o norte. As torres de metal apontam o caminho.
+paisagem env=floresta x=cervos | Num clarão, uma manada de cavalos selvagens. Dezenas deles, correndo livres pelo campo, com a crina voando. A Rafa fica parada, de boca aberta, por cinco minutos inteiros.
+close emo=alivio env=floresta com=rafa | Ela diz que agora pode morrer feliz. Você diz que ela não vai morrer. Ela diz que é modo de falar.
+objeto obj=caderno texto="DIA 13/RAFA É IMUNE/Ninguém pode saber/Faltam 17 dias" | No caderno, você escreve em letras grandes. Rafa é imune. E embaixo: ninguém pode saber.
+paisagem env=floresta x=rio | À tarde, vocês acham um riacho limpo. A Rafa entra de roupa e tudo. Grita de frio. Depois ri. Você entra também.
+
+## DIA 14
+titulo dia=14 hora=18h40 | Dia catorze. Metade do caminho.
+paisagem env=floresta x=fogueira | Vocês fazem a primeira fogueira em duas semanas. Peixe pescado com a mão. A Rafa conta piada ruim. Você ri mesmo assim.
+dialogo env=floresta com=rafa fala=rafa | Ela pergunta o que você vai fazer quando tudo isso acabar. Você não sabe. Ela diz que quer ver o mar. E abrir uma oficina de moto.
+close emo=triste env=floresta | E você percebe que não lembra de nada da sua vida antes da zona. Nem do seu nome completo. Você só lembra da Rafa. E das regras.
+
+## DIA 15
+titulo dia=15 hora=05h20 | Dia quinze.
+close emo=alerta env=floresta | Você acorda com um galho estalando. E não é um estalador. É uma bota.
+monstro m=cacador env=floresta modo=revela chiado=1 | Homens de máscara, com rifles. E na frente deles, a Dona Celeste.
+dialogo env=floresta com=celeste fala=celeste | Ela fala com a voz mais doce do mundo. Eu ouvi o rádio também, querido. E eu vi o braço dela no shopping. Me dá a menina, e você vai embora vivo.
+close emo=determinado env=floresta com=rafa | Você olha para a Rafa. Ela olha para você. Regra da Rafa, ela tinha dito uma vez. A gente não se separa.
+corre env=floresta m=cacador com=rafa chiado=2 | Você derruba a fogueira em cima das folhas secas. Fumaça. Gritos. Vocês correm para o rio no escuro, com tiros passando entre as árvores.
+close emo=medo env=floresta com=rafa | Uma bala arranca a casca de uma árvore do lado da sua cabeça. A Rafa tropeça. Você puxa ela pelo capuz. Não para. Não olha pra trás.
+
+## DIA 16
+titulo dia=16 hora=09h00 | Dia dezesseis.
+paisagem env=floresta x=rio | Vocês atravessam o rio agarrados num tronco. A água gelada corta a respiração. Do outro lado, ninguém segue.
+close emo=triste env=floresta com=rafa | A Rafa treme a noite inteira. Febre. Não é infecção. É frio. Você dá o seu casaco. E fica acordado vigiando.
+objeto obj=caderno texto="DIA 16/Celeste nos seguiu/Fugimos pelo rio/Rafa com frio/Faltam 14 dias" | No caderno, a sua letra está tremida de frio. Faltam catorze dias. Vocês perderam a mochila no rio. Comida, nenhuma.
+
+## DIA 17
+titulo dia=17 hora=12h00 | Dia dezessete.
+paisagem env=neve | O inverno chega de uma vez. Neve até o joelho. Uma cidadezinha de montanha, vazia, com as casas fechadas e as chaminés frias.
+close emo=triste env=neve com=rafa | A Rafa nunca viu neve. Mesmo com febre, ela estica a mão para pegar os flocos. Diz que parece cinza, só que limpa.
+anda env=neve com=rafa | Vocês acham um hotel de esqui abandonado. Lareira, cobertores, latas de sopa no porão. Um milagre.
+paisagem env=neve x=fogueira | Na lareira do hotel, vocês queimam cadeiras, mesas, livros. A Rafa lê em voz alta um livro de piadas antes de jogar cada página no fogo.
+objeto obj=caderno texto="DIA 17/Hotel na neve/Rafa com febre/Faltam 13 dias" | Faltam treze dias. E o rádio, há três dias, não fala mais nada.
+
+## DIA 18
+titulo dia=18 hora=14h00 | Dia dezoito.
+close emo=triste env=neve com=rafa | A febre da Rafa piora. Ela precisa de remédio. Você sai sozinho pela cidade, atrás de uma farmácia.
+dialogo env=neve com=rafa fala=rafa | Antes de você sair, ela segura a sua mão e diz: se você não voltar, eu vou te buscar. Com febre e tudo. Você diz que volta.
+anda env=neve x=farmacia | A farmácia está no fim da rua principal. A porta, arrombada. As prateleiras, quase vazias.
+lanterna env=neve m=estalador chiado=3 | No porão, o antibiótico. E em volta dele, quatro estaladores dormindo em pé, encostados na parede.
+close emo=medo env=neve | Você tira as botas. Anda de meia sobre o chão gelado. Um passo. Uma pausa. Regra número quatro.
+close emo=medo env=neve | O chão do porão está coberto de vidro quebrado. Cada passo, você testa com a ponta do pé antes de apoiar. Clic, faz um deles. Clic. Clic.
+lanterna env=neve m=estalador apagada=1 chiado=3 | Você pega a caixa de remédio. Ela faz um barulhinho de plástico. Um dos estaladores estala. Vira. Você não respira. Ele vira de volta.
+corre env=neve chiado=2 | Você sobe a escada do porão de meia, com as botas na mão, e só para de correr quando chega no hotel. Os seus pés estão roxos. Você não sente nada.
+
+## DIA 19
+titulo dia=19 hora=08h00 | Dia dezenove.
+close emo=alivio env=neve com=rafa | O antibiótico funciona. A Rafa abre os olhos e a primeira coisa que ela diz é: você foi lá sozinho, seu idiota? Você diz que sim. Ela diz obrigada.
+
+## DIA 20
+titulo dia=20 hora=10h30 | Dia vinte.
+paisagem env=neve | Vocês ficam no hotel mais dois dias. A neve cai sem parar. O mundo, lá fora, branco e quieto.
+objeto obj=caderno texto="DIA 20/Rafa melhor/Rádio consertado/Faltam 10 dias" | Você aproveita para atualizar o caderno. Vinte dias. Seis regras. Zero mordidas em você. Uma mordida na Rafa que não conta.
+dialogo env=neve com=rafa fala=rafa | A Rafa ensina você a desmontar o rádio. Ela acha um fio solto. Conserta. E o rádio volta a falar.
+objeto obj=radio voz=1 chiado=1 | Comboio dos Faróis. Represa do norte. Dia trinta. Ao meio-dia. Tragam os imunes.
+close emo=alivio env=neve com=rafa | A Rafa dá um pulo e grita. Depois tapa a boca, com medo do barulho. Depois ri. Ao meio-dia. Agora vocês têm uma hora.
+
+## DIA 21
+titulo dia=21 hora=06h00 | Dia vinte e um.
+anda env=neve com=rafa | Vocês saem do hotel de madrugada. A represa fica a nove quilômetros, depois do vale.
+objeto obj=radio chiado=1 | O rádio estala de leve. Atrás de vocês, pegadas na neve. Pegadas que não são de vocês.
+monstro m=cacador env=neve modo=anda chiado=1 | Os caçadores da Celeste. Eles não desistiram. Eles seguiram vocês por cinco dias.
+close emo=medo env=neve com=rafa | A Rafa olha para trás e fica branca. Ela reconhece um deles. O homem que serviu a sopa no shopping.
+
+## DIA 22
+titulo dia=22 hora=17h00 | Dia vinte e dois.
+esconde env=neve m=cacador obj=carro com=rafa chiado=2 | Vocês se escondem num ônibus enterrado na neve. Os caçadores passam a dez metros. Um deles chuta a porta do ônibus. Não entra.
+close emo=medo env=neve com=rafa | Você escuta um deles dizer: a velha quer a menina viva. O resto, tanto faz. Você olha para a Rafa. Ela ouviu também.
+close emo=determinado env=neve | Você entende que não dá para fugir deles para sempre. Eles conhecem a região. Eles têm cavalos. Vocês têm um ao outro.
+
+## DIA 23
+titulo dia=23 hora=19h20 | Dia vinte e três.
+paisagem env=neve | Você tem uma ideia. Uma ideia horrível. No vale, uma estação de esqui tomada pelos infectados. Um ninho.
+dialogo env=neve com=rafa fala=heroi | Você explica para a Rafa. A gente leva os caçadores até o ninho. E deixa o barulho fazer o resto.
+dialogo env=neve com=rafa fala=rafa | Ela diz que é o plano mais idiota que ela já ouviu. E que topa.
+close emo=triste env=neve | Naquela noite, você não dorme. Você nunca planejou a morte de ninguém. Mas eles nunca vão parar. E a Rafa é a cura.
+
+## DIA 24
+titulo dia=24 hora=05h00 | Dia vinte e quatro.
+anda env=neve com=rafa devagar=1 | Antes do amanhecer, vocês descem até a estação de esqui. Vocês deixam pegadas bem visíveis na neve. Para eles seguirem.
+lanterna env=neve m=estalador chiado=3 | Lá dentro, dezenas de estaladores e corredores, dormindo em pé no salão principal. Um mar de cabeças de fungo.
+close emo=medo env=neve com=rafa | Vocês saem pela porta dos fundos e se escondem na encosta. E esperam.
+monstro m=cacador env=neve modo=anda chiado=2 | Os caçadores chegam. Seguindo as pegadas. Armados. Confiantes. A Celeste na frente.
+paisagem env=neve | Um deles chuta a porta da estação.
+monstro m=estalador env=neve modo=ataca chiado=3 | E a estação inteira acorda.
+corre env=neve com=rafa chiado=3 | Vocês correm encosta acima, sem olhar para trás, enquanto os tiros viram gritos e os gritos viram estalos.
+close emo=triste env=neve com=rafa | Os gritos duram muito tempo. A Rafa tapa os ouvidos. Você não consegue tapar os seus.
+
+## DIA 25
+titulo dia=25 hora=09h30 | Dia vinte e cinco.
+close emo=triste env=neve | Vocês não falam do que aconteceu. Nunca vão falar. Você só escreve no caderno: Celeste. E não escreve mais nada.
+objeto obj=caderno texto="DIA 25/Celeste/Faltam 5 dias" | Faltam cinco dias.
+
+## DIA 26
+titulo dia=26 hora=12h00 | Dia vinte e seis.
+paisagem env=represa | Do alto do morro, vocês veem. A represa. Uma muralha de concreto gigante atravessando o vale. E em cima dela, luzes. Gente.
+close emo=alivio env=represa | Você fecha os olhos e respira fundo. Vinte e seis dias atrás, você não sabia nem o próprio nome. Agora sabe uma coisa: você chegou longe demais para parar.
+close emo=alivio env=neve com=rafa | A Rafa aperta o seu braço. É de verdade, ela diz. É de verdade.
+objeto obj=caderno texto="DIA 26/A REPRESA EXISTE/Luzes no topo/Faltam 4 dias" | No caderno, você escreve em letras enormes. A represa existe. E desenha, do lado, uma lata de pêssego.
+
+## DIA 27
+titulo dia=27 hora=15h00 | Dia vinte e sete.
+anda env=represa com=rafa | O caminho até a represa passa por uma cidadezinha no vale. Vazia. Quieta demais.
+objeto obj=radio chiado=2 | O rádio começa a chiar e não para mais.
+monstro m=corredor env=cidade modo=anda chiado=2 | A cidadezinha está cheia. Corredores em cada esquina. Estaladores dentro das casas. Uma horda inteira entre vocês e a represa.
+close emo=medo env=cidade com=rafa | A Rafa conta os infectados nos dedos e desiste no vinte. Diz que é impossível. Você diz que ontem também era.
+
+## DIA 28
+titulo dia=28 hora=10h00 | Dia vinte e oito.
+esconde env=cidade obj=carro m=corredor com=rafa chiado=2 | Vocês passam o dia inteiro num sótão, olhando pela janelinha, contando os infectados. Cento e doze. Você para de contar.
+dialogo env=casa com=rafa fala=rafa | A Rafa olha o mapa. O rio passa por baixo da cidade, num túnel de escoamento, até o pé da represa. Esgoto de novo, ela diz. Eu odeio esse mundo.
+close emo=determinado env=casa | Você pega o último pedaço de pão da mochila. Divide em dois. Vocês comem em silêncio, olhando para a represa pela janelinha do sótão.
+
+## DIA 29
+titulo dia=29 hora=22h00 | Dia vinte e nove.
+anda env=esgoto com=rafa lanterna=1 | Vocês entram no túnel à noite. Água até a cintura. Escuro total. Só a lanterna.
+lanterna env=esgoto m=estalador chiado=3 | No meio do túnel, um estalador. Sozinho. Parado no caminho. Não tem como passar sem encostar nele.
+close emo=medo env=esgoto com=rafa | A Rafa segura a sua manga. Você sente a mão dela tremendo. Ou é a sua. Vocês estão tão encharcados que não dá pra saber.
+close emo=determinado env=esgoto com=rafa | Você entrega a lanterna para a Rafa. Pega o cano. E pede para ela fechar os olhos.
+monstro m=estalador env=esgoto modo=ataca chiado=3 | Um golpe. Dois. Três. O estalo para.
+close emo=alivio env=esgoto com=rafa | Vocês saem do túnel no pé da represa às quatro da manhã. Encharcados, congelados. Vivos.
+
+## DIA 30
+titulo dia=30 hora=11h40 | Dia trinta. Onze e quarenta da manhã.
+paisagem env=represa | Vinte minutos para o meio-dia. Vocês sobem a escadaria de concreto da represa. Mil degraus.
+objeto obj=radio chiado=3 | E aí, o rádio grita. Atrás de vocês, a horda da cidadezinha. Atraída pelo barulho do comboio.
+corre env=represa com=rafa m=corredor chiado=3 | Vocês correm escada acima. Corredores logo atrás. Os pulmões queimando. Quinhentos degraus. Trezentos. Cem.
+close emo=medo env=represa com=rafa | A Rafa escorrega num degrau molhado. Um corredor agarra o tornozelo dela. Você puxa com toda a força que sobrou. Ela solta. Vocês continuam.
+monstro m=inchado env=represa modo=revela chiado=3 | E no último lance, bloqueando a escada, um Inchado.
+close emo=determinado env=represa com=rafa | Regra número seis. Não se enfrenta. Mas não tem para onde fugir.
+close emo=medo env=represa com=rafa | O Inchado levanta o braço gigante e arranca uma placa de fungo do próprio peito. A Rafa grita o seu nome.
+paisagem env=represa x=comboio | Lá de cima, um tiro. Dois. Dez. Soldados dos Faróis atirando do alto da represa. O Inchado cai rolando escada abaixo, levando os corredores junto.
+close emo=alivio env=represa com=rafa | Mãos puxam vocês para cima. Cobertores, água, gente gritando. Meio-dia em ponto. Vocês chegaram.
+close emo=alerta env=represa com=rafa | Um médico dos Faróis pergunta quem é o imune. A Rafa levanta a manga. Ele sorri. E pergunta, olhando para você: e ele?
+close emo=confuso env=represa | Você diz que não é imune. Você nunca foi mordido. O médico pede para ver o seu braço mesmo assim.
+objeto obj=scanner verde=2 | Ele passa o aparelho no seu pulso. E o aparelho não apita nem verde nem vermelho. Apita amarelo. Uma cor que você nunca viu.
+close emo=medo env=represa | O médico fica pálido. Chama alguém pelo rádio. E diz uma frase que você não entende. Achamos o segundo.
+close emo=confuso env=represa com=rafa | A Rafa olha pra você. Você olha pra ela. Nenhum dos dois entende. Mas ela segura a sua mão e não solta mais.
+paisagem env=represa x=comboio | O comboio parte ao meio-dia. Você e a Rafa estão dentro. Indo para um lugar que ninguém sabe onde fica. Para virar a cura de um mundo que acabou.
+close emo=triste env=represa com=rafa | Pela janela do caminhão, a Rafa olha a represa sumindo. Ela tira do bolso uma lata vazia de pêssego. Guardou o caminho inteiro. Diz que vai plantar a semente no lugar novo.
+titulo dia=30 hora=12h00 fim=1 | Você sobreviveu trinta dias. Mas o que é você, afinal? Essa história continua. Se inscreve, ativa o sininho, e me fala nos comentários qual mundo eu devo sobreviver no próximo episódio.
